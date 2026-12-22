@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Official Privacy Policy for VERISTOCK PRO: Complete disclosures on offline SQLCipher encryption, Firebase Auth, Google Drive backup, permissions, and Google Play Data Safety compliance.">
+  <meta name="description" content="Official Privacy Policy for VERISTOCK PRO: Complete disclosures on offline SQLCipher encryption, Firebase Auth, Google Drive backup, Google AdMob advertising, optional ₹500/year Ad-Free plan, permissions, and Google Play Data Safety compliance.">
   <meta name="keywords" content="VeriStock Pro Privacy Policy, Data Safety, Offline ERP Security, SQLCipher encryption, Google Play compliance, SM Technologies">
   <meta name="author" content="SM Technologies">
   <meta name="robots" content="index, follow">
@@ -35,7 +35,7 @@
       "email": "smtechie7@gmail.com",
       "url": "https://veristockpro.com"
     },
-    "dateModified": "2026-08-19"
+    "dateModified": "2026-12-23"
   }
   </script>
 
@@ -197,7 +197,7 @@
   <div class="legal-page-header">
     <div class="container">
       <h1>Privacy Policy & Security Disclosures</h1>
-      <p>Official Legal Document | Last Updated: July 20, 2026</p>
+      <p>Official Legal Document | Last Updated: December 23, 2026</p>
     </div>
   </div>
 
@@ -222,6 +222,7 @@
         <li><a href="#sqlcipher" class="toc-link">12. Local SQLCipher Storage</a></li>
         <li><a href="#cloud-sync" class="toc-link">13. Cloud Sync & Backups</a></li>
         <li><a href="#third-parties" class="toc-link">14. Third-Party Services</a></li>
+        <li><a href="#advertising" class="toc-link">14A. Advertising &amp; Ad-Free Plan</a></li>
         <li><a href="#permissions" class="toc-link">15. Permissions Used</a></li>
         <li><a href="#security" class="toc-link">16. Data Security</a></li>
         <li><a href="#retention" class="toc-link">17. Data Retention</a></li>
@@ -247,22 +248,25 @@
 
       <!-- Section 2 -->
       <h2 id="data-collected" class="legal-h2">2. Information We Collect</h2>
-      <p class="legal-p">We strictly limit data collection to what is necessary for managing account authentication, multi-user store synchronization, app performance diagnostics, and subscription licensing:</p>
+      <p class="legal-p">We strictly limit data collection to what is necessary for managing account authentication, multi-user store synchronization, app performance diagnostics, free-tier advertising, and optional Ad-Free plan entitlements:</p>
       <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 16px; font-size: 0.9375rem; line-height: 1.6;">
-        <li><strong>Account & Profile Identifiers:</strong> Name, Email Address, Mobile Phone Number, Business Name, and Staff Role (Owner, Manager, Biller, Technician, CA Auditor).</li>
-        <li><strong>Transactional Records for Cloud Sync:</strong> Encrypted transaction outbox payloads (Sales, Purchases, Repair Jobs, Expenses) synchronized to private multi-tenant Firestore security rules (`businesses/{bizId}/shops/{shopId}/*`).</li>
+        <li><strong>Account &amp; Profile Identifiers:</strong> Name, Email Address, Mobile Phone Number, Business Name, and Staff Role (Owner, Manager, Biller, Technician, CA Auditor).</li>
+        <li><strong>Transactional Records for Cloud Sync:</strong> Encrypted transaction outbox payloads (Sales, Purchases, Repair Jobs, Expenses) synchronized to private multi-tenant Firestore security rules (<code>businesses/{bizId}/shops/{shopId}/*</code>).</li>
         <li><strong>Device Identifiers:</strong> Firebase Installation ID, Android OS Version, Device Model (used for sync conflict resolution and security logging).</li>
-        <li><strong>Diagnostic & Performance Logs:</strong> Anonymized app crash logs, stack traces, and feature performance metrics via Firebase Crashlytics.</li>
+        <li><strong>Diagnostic &amp; Performance Logs:</strong> Anonymized app crash logs, stack traces, and feature performance metrics via Firebase Crashlytics.</li>
+        <li><strong>Advertising Signals (Free Tier Only):</strong> When using the free ad-supported tier, third-party ad partners (Google AdMob) may process Google Advertising ID (<code>AD_ID</code>), approximate IP-based location, device/OS metadata, and ad impression/click events. <strong>Merchant business records (sales, GST, inventory, customer khata, KYC) are NEVER shared with ad networks.</strong></li>
+        <li><strong>Ad-Free Plan Entitlement Metadata:</strong> If you purchase the optional ₹500/year Ad-Free Annual Plan via Google Play Billing, we store only non-sensitive status metadata (plan active flag, expiry date, order reference ID) — never raw card or bank details.</li>
       </ul>
 
       <!-- Section 3 -->
       <h2 id="how-used" class="legal-h2">3. How Information Is Used</h2>
       <p class="legal-p">Your information is used strictly to provide and improve the VeriStock Pro application:</p>
       <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 16px; font-size: 0.9375rem; line-height: 1.6;">
-        <li>To authenticate your user session and manage multi-device licensing.</li>
+        <li>To authenticate your user session and manage multi-device access and optional Ad-Free Annual Plan entitlements.</li>
         <li>To send push notifications for low-stock alerts, repair status milestones, and payment reminders.</li>
         <li>To diagnose software crashes and maintain high stability on budget Android hardware.</li>
         <li>To enable user-initiated Google Drive encrypted database backups.</li>
+        <li>To display non-intrusive advertisements on the Free tier (which keeps core ERP &amp; POS free at ₹0) and to suppress all ads for active ₹500/year Ad-Free Annual Plan subscribers.</li>
       </ul>
 
       <!-- Section 4 -->
@@ -348,17 +352,42 @@
             <td>On-Device Barcode Recognition</td>
             <td>100% On-Device Local Camera Frames (No Cloud Upload)</td>
           </tr>
+          <tr>
+            <td><strong>Google AdMob (Mobile Ads SDK)</strong></td>
+            <td>Serving ads on the Free tier (disabled on ₹500/yr Ad-Free Plan)</td>
+            <td>Advertising ID (<code>AD_ID</code>), device/OS info, approximate IP location, ad engagement events (zero business/financial data)</td>
+          </tr>
+          <tr>
+            <td><strong>Google User Messaging Platform (UMP)</strong></td>
+            <td>Ad privacy consent management (GDPR / regional rules)</td>
+            <td>User consent preferences and privacy choices</td>
+          </tr>
+          <tr>
+            <td><strong>Google Play Billing</strong></td>
+            <td>Optional ₹500/year Ad-Free Annual Plan checkout &amp; restore</td>
+            <td>Order/receipt ID and entitlement status only (no raw card/bank details)</td>
+          </tr>
         </tbody>
       </table>
 
+      <!-- Section 14A -->
+      <h2 id="advertising" class="legal-h2">14A. Advertising &amp; Optional Ad-Free Plan (₹500/Year)</h2>
+      <p class="legal-p">VeriStock Pro is <strong>free to download and use with non-intrusive advertisements</strong> so every shopkeeper can access complete POS, GST billing, inventory, repair, and khata features at ₹0. Users may optionally pay <strong>₹500 per year (12 months)</strong> via Google Play Billing to remove all advertisements across the app.</p>
+      <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 16px; font-size: 0.9375rem; line-height: 1.6;">
+        <li><strong>Third-Party Advertising Partner:</strong> Ads in the Free tier are delivered by <strong>Google AdMob</strong> (Google Mobile Ads SDK, Publisher ID: <code>pub-4552029108024043</code>). Google and its ad partners may collect your Google Advertising ID (<code>AD_ID</code>), approximate IP-based location, device model/OS version, and ad interaction events (impressions/clicks) to serve ads, cap frequency, measure performance, and prevent fraud.</li>
+        <li><strong>Strict Business Data Isolation:</strong> Your local SQLCipher encrypted database, sales/purchase invoices, GSTIN, profit margins, IMEI/serial numbers, customer phone numbers, khata balances, supplier ledgers, and statutory KYC ID proofs are <strong>NEVER</strong> shared with, sold to, or accessible by ad networks.</li>
+        <li><strong>Ad-Free Annual Plan (₹500/Year) &amp; Payments:</strong> Purchases of the optional Ad-Free Annual Plan are processed securely through <strong>Google Play Billing</strong>. VeriStock Pro stores only non-sensitive entitlement metadata (active status, validity/expiry timestamp, order reference ID) and never receives or stores your raw debit/credit card, bank, or UPI credentials. If the plan expires without renewal, the app automatically reverts to the Free (ad-supported) tier with zero loss of business data.</li>
+        <li><strong>Your Privacy Controls &amp; Opt-Out:</strong> You can reset or delete your Advertising ID or opt out of personalized advertising anytime in Android <strong>Settings → Google → Ads</strong>, adjust consent choices via the in-app Privacy Options dialog (where applicable), review Google's advertising policies at <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a>, or disable all ads completely with the optional ₹500/year Ad-Free Annual Plan.</li>
+      </ul>
+
       <!-- Section 15 -->
-      <h2 id="permissions" class="legal-h2">15. Permissions & Workforce Location Policy</h2>
-      <p class="legal-p">Every Android permission declared in <code>AndroidManifest.xml</code> serves an explicit operational purpose strictly aligned with business management workflows:</p>
+      <h2 id="permissions" class="legal-h2">15. Permissions &amp; Workforce Location Policy</h2>
+      <p class="legal-p">Every Android permission declared in <code>AndroidManifest.xml</code> serves an explicit operational purpose strictly aligned with business management workflows. VeriStock Pro uses the <strong>Android System Photo Picker (<code>PickVisualMedia</code>)</strong> and explicitly removes broad gallery/media permissions (zero broad storage permissions).</p>
       <ul style="color: var(--text-secondary); margin-left: 20px; margin-bottom: 16px; font-size: 0.875rem; line-height: 1.6;">
         <li><code>android.permission.CAMERA</code>: Barcode scanning for fast billing &amp; customer ID proof/device photo intake for KYC and repair claims.</li>
         <li><code>android.permission.ACCESS_FINE_LOCATION</code> &amp; <code>ACCESS_COARSE_LOCATION</code>: Geotagging store location, customer KYC records, and clock-in attendance validation.</li>
-        <li><code>android.permission.ACCESS_BACKGROUND_LOCATION</code> &amp; <code>android.permission.FOREGROUND_SERVICE_LOCATION</code>: Automated employee work-shift attendance verification and real-time field presence monitoring (detailed below).</li>
-        <li><code>android.permission.READ_MEDIA_IMAGES</code>: Importing business logos, authorized signatures, and product batch documentation.</li>
+        <li><code>com.google.android.gms.permission.AD_ID</code>: Used by Google AdMob on the Free (ad-supported) tier for ad delivery, measurement, and fraud prevention; subject to Android OS privacy settings and opt-out controls.</li>
+        <li><code>com.android.vending.BILLING</code>: Used for the optional ₹500/year Ad-Free Annual Plan purchase and restore via Google Play Billing.</li>
         <li><code>android.permission.POST_NOTIFICATIONS</code>: Dispatching low-stock alerts, active shift status, repair deadlines, and due payment reminders.</li>
         <li><code>android.permission.BLUETOOTH_CONNECT</code> &amp; <code>BLUETOOTH_SCAN</code>: Discovering and printing invoices on ESC/POS thermal printers.</li>
       </ul>
