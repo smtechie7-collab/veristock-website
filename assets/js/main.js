@@ -413,25 +413,35 @@ function initVerticalsArchitectureHub() {
   let activeVerticalKey = 'MOBILE_SHOP';
   let activeDnaFilter = 'ALL';
 
-  // 1. Render all 18 vertical chips
+  // 1. Render all vertical chips (v1 Launch: only MOBILE_SHOP active; others Coming Soon)
   function renderChips() {
     chipsContainer.innerHTML = '';
     Object.values(VERTICAL_ARCHETYPES).forEach(v => {
       const isVisible = activeDnaFilter === 'ALL' || v.dna === activeDnaFilter;
+      const isLaunchEnabled = v.id === 'MOBILE_SHOP';
       const chip = document.createElement('button');
       chip.className = `v-chip-btn ${v.id === activeVerticalKey ? 'active' : ''}`;
       chip.style.display = isVisible ? 'inline-flex' : 'none';
       chip.dataset.vkey = v.id;
       chip.setAttribute('role', 'tab');
       chip.setAttribute('aria-selected', v.id === activeVerticalKey);
-      chip.innerHTML = `<span>${v.icon}</span> <span>${v.name}</span> <span class="v-chip-code">${v.badge}</span>`;
-      chip.addEventListener('click', () => selectVertical(v.id, true));
+      if (!isLaunchEnabled) {
+        chip.disabled = true;
+        chip.style.opacity = '0.45';
+        chip.style.cursor = 'not-allowed';
+        chip.title = 'Coming Soon in v2';
+      }
+      chip.innerHTML = `<span>${v.icon}</span> <span>${v.name}</span> <span class="v-chip-code">${isLaunchEnabled ? v.badge : 'Coming Soon'}</span>`;
+      if (isLaunchEnabled) {
+        chip.addEventListener('click', () => selectVertical(v.id, true));
+      }
       chipsContainer.appendChild(chip);
     });
   }
 
   // 2. Select & Render a vertical into the 5-tab Explorer Deck
   function selectVertical(key, shouldScroll = false) {
+    if (key !== 'MOBILE_SHOP') return;
     const v = VERTICAL_ARCHETYPES[key];
     if (!v) return;
     activeVerticalKey = key;
