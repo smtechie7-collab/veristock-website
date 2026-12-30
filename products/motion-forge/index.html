@@ -598,10 +598,43 @@
 
         <div class="mf-download-hold" role="note">
           <div class="mf-download-hold-text">
-            <strong>Direct Public Download Disabled &mdash; Contact for Early Access</strong>
-            <p>A signed commercial Windows installer with final FFmpeg redistribution clearance is not yet published for open download. Message us on WhatsApp or register below for Early Access notifications.</p>
+            <strong>Internal Preview &mdash; Access by Approval (v0.1.0 &bull; 2026-12-30) &mdash; Direct Public Download Disabled</strong>
+            <p>Direct public download is <strong>disabled</strong>. The current Windows build (<code>0.1.0</code>, 64-bit) is an <strong>unsigned Level 1 internal release build</strong> with compliant FFmpeg 7.1.6 (LGPLv3). Authenticode signing, clean Windows 10/11 acceptance, Founder interactive auth verification, and legal counsel review remain open before public release. Request approved internal access via WhatsApp.</p>
           </div>
-          <a href="https://wa.me/919925811505?text=Hello%2C%20I%20am%20interested%20in%20Motion%20Forge%20Early%20Access%20and%20release%20availability." class="mf-btn mf-btn-whatsapp mf-btn-sm" target="_blank" rel="noopener">Contact for Early Access</a>
+          <a href="https://wa.me/919925811505?text=Hello%2C%20I%20would%20like%20to%20request%20approved%20access%20to%20the%20Motion%20Forge%20v0.1.0%20Internal%20Preview." class="mf-btn mf-btn-whatsapp mf-btn-sm" target="_blank" rel="noopener">Request Access</a>
+        </div>
+
+        <div class="mf-table-wrap">
+          <table class="mf-table" aria-label="Internal Preview 0.1.0 release notes, installation steps, and known limitations">
+            <thead>
+              <tr>
+                <th>Release Detail</th>
+                <th>Current Internal Preview (v0.1.0)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Release Status &amp; Date</td>
+                <td><strong>Internal Preview &mdash; Access by Approval</strong> (<code>0.1.0</code>, built <code>2026-12-30</code>) &bull; Not commercially approved</td>
+              </tr>
+              <tr>
+                <td>Installer Signing Status</td>
+                <td><strong>Unsigned</strong> (no Authenticode certificate yet). Approved testers receive a SHA-256 checksum to verify with <code>Get-FileHash</code> before launching. Never disable Windows Defender or antivirus.</td>
+              </tr>
+              <tr>
+                <td>Installation Summary</td>
+                <td>Per-user Windows 10/11 (64-bit) install to <code>%LOCALAPPDATA%\MotionForge Studio</code> (no admin required). Edge WebView2 auto-bootstraps if absent. Uninstall preserves user project folders.</td>
+              </tr>
+              <tr>
+                <td>Known Limitations</td>
+                <td>Unsigned publisher warning expected; clean Windows 10/11 VM matrix pending; Founder live GUI auth pending; legal counsel review of MPL-2.0 crates &amp; EULA pending; Windows 64-bit only.</td>
+              </tr>
+              <tr>
+                <td>Public Download Link</td>
+                <td><strong>None published.</strong> No public installer or public Google Drive link is active.</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
@@ -742,7 +775,7 @@
               <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </button>
             <div id="mf-faq-7" class="mf-faq-panel" hidden>
-              A public code-signed Windows installer is not yet published. We intentionally avoid placeholder download buttons. Register below in Early Access to be notified once public early access builds open.
+              Public download is disabled because a digitally signed commercial installer is not yet published. Internal Preview <code>v0.1.0</code> (unsigned Level 1 build) is available strictly by approval via WhatsApp (<strong>+91 99258 11505</strong>) with SHA-256 verification instructions. No public installer or Drive link is active.
             </div>
           </div>
 
