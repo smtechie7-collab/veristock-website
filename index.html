@@ -202,21 +202,28 @@
     <!-- Main Navigation Bar -->
     <div class="nav-bar-wrapper">
       <div class="container nav-container">
-        <a href="#" class="logo-link" aria-label="VeriStock Pro Home">
-          <!-- SVG Logo -->
-          <svg viewBox="0 0 108 108" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="headerLogoGrad" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#1A3FDB" />
-                <stop offset="100%" stop-color="#4F46E5" />
-              </linearGradient>
-            </defs>
-            <path fill="url(#headerLogoGrad)" d="M 54, 20 C 54, 20  33, 25  27, 32 L 27, 58 C 27, 73  40, 83  54, 90 C 68, 83  81, 73  81, 58 L 81, 32 C 75, 25  54, 20  54, 20 Z" />
-            <path fill="#FFFFFF" d="M 34, 35 L 42, 35 L 54, 62 L 66, 35 L 74, 35 L 57, 70 C 57, 70  55.5, 73  54, 73 C 52.5, 73  51, 70  51, 70 Z" />
-            <path stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M 64, 40 L 68, 45 L 76, 36" />
-          </svg>
-          <span>VERISTOCK PRO</span>
-        </a>
+        <div class="brand-stack">
+          <a href="#" class="logo-link" aria-label="VeriStock Pro Home">
+            <!-- SVG Logo -->
+            <svg viewBox="0 0 108 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="headerLogoGrad" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#1A3FDB" />
+                  <stop offset="100%" stop-color="#4F46E5" />
+                </linearGradient>
+              </defs>
+              <path fill="url(#headerLogoGrad)" d="M 54, 20 C 54, 20  33, 25  27, 32 L 27, 58 C 27, 73  40, 83  54, 90 C 68, 83  81, 73  81, 58 L 81, 32 C 75, 25  54, 20  54, 20 Z" />
+              <path fill="#FFFFFF" d="M 34, 35 L 42, 35 L 54, 62 L 66, 35 L 74, 35 L 57, 70 C 57, 70  55.5, 73  54, 73 C 52.5, 73  51, 70  51, 70 Z" />
+              <path stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M 64, 40 L 68, 45 L 76, 36" />
+            </svg>
+            <span>VERISTOCK PRO</span>
+          </a>
+          <a href="products/motion-forge/index.html" class="mf-brand-gate" id="header-motion-forge-gate" aria-label="Open Motion Forge — Desktop Video Editor">
+            <img src="assets/images/motion-forge/motion-forge-logo.svg" alt="" width="16" height="16" aria-hidden="true">
+            <span>Motion Forge</span>
+            <span class="mf-gate-arrow" aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
 
         <!-- Desktop Navigation Menu -->
         <nav aria-label="Main Navigation">

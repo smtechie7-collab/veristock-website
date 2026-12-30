@@ -415,6 +415,91 @@ header.scrolled .top-announcement-bar {
   height: 32px;
 }
 
+/* Stacked Brand + Motion Forge Direct Gate (Homepage) */
+.brand-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.brand-stack .logo-link {
+  gap: 8px;
+  font-size: 1.05rem;
+  line-height: 1.05;
+}
+
+.brand-stack .logo-link svg {
+  width: 24px;
+  height: 24px;
+}
+
+.mf-brand-gate {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px 2px 4px;
+  margin-left: 32px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #0F172A, #111827);
+  border: 1px solid rgba(20, 184, 166, 0.45);
+  color: #5EEAD4;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.14);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.mf-brand-gate img {
+  width: 15px;
+  height: 15px;
+  border-radius: 4px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.mf-brand-gate .mf-gate-arrow {
+  font-size: 0.72rem;
+  color: #93C5FD;
+  line-height: 1;
+}
+
+.mf-brand-gate:hover {
+  transform: translateY(-1px);
+  border-color: #2DD4BF;
+  box-shadow: 0 4px 12px rgba(20, 184, 166, 0.25);
+  color: #99F6E4;
+}
+
+.mf-brand-gate:focus-visible {
+  outline: 2px solid #14B8A6;
+  outline-offset: 2px;
+}
+
+body.dark .mf-brand-gate {
+  background: linear-gradient(135deg, rgba(20, 184, 166, 0.16), rgba(26, 86, 219, 0.18));
+  border-color: rgba(45, 212, 191, 0.45);
+  color: #5EEAD4;
+}
+
+@media (max-width: 480px) {
+  .brand-stack .logo-link {
+    font-size: 0.96rem;
+    gap: 6px;
+  }
+  .mf-brand-gate {
+    margin-left: 30px;
+    font-size: 0.65rem;
+    padding: 2px 7px 2px 4px;
+  }
+}
+
 .nav-menu {
   display: flex;
   align-items: center;

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Motion Forge logo">
+  <defs>
+    <linearGradient id="mfBadgeGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A56DB"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#mfBadgeGrad)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="13.25" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- M monogram -->
+  <path d="M13 43V21h6.2l6.1 10.6L31.4 21h6.1v22h-5.6V30.5L26.5 39h-2.6l-5.3-8.5V43H13Z" fill="#FFFFFF"/>
+  <!-- F monogram -->
+  <path d="M40.5 43V21H52v5.1h-6v4.1h5.2v4.9H46V43h-5.5Z" fill="#E0F2FE"/>
+  <!-- Subtle timeline playhead accent -->
+  <rect x="13" y="47.5" width="39" height="3" rx="1.5" fill="#0F172A" fill-opacity="0.35"/>
+  <rect x="13" y="47.5" width="22" height="3" rx="1.5" fill="#5EEAD4"/>
+</svg>
