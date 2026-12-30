@@ -1413,4 +1413,169 @@ body.mf-no-scroll { overflow: hidden; }
   .mf-btn-row .mf-btn {
     width: 100%;
   }
+
+  /* Prevent floating WhatsApp FAB from overlapping form consent / card buttons */
+  .mf-page footer {
+    padding-bottom: 92px;
+  }
+
+  .mf-page .whatsapp-float {
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .mf-page .whatsapp-float-btn {
+    width: 46px;
+    height: 46px;
+  }
+
+  .mf-page .whatsapp-float-tooltip {
+    display: none;
+  }
+
+  .mf-page .mf-form-shell {
+    padding-right: 22px;
+  }
+}
+
+/* ── WhatsApp Sales Actions, Order Flow & Legal Document Layouts ─────── */
+.mf-sales-band {
+  margin-top: 28px;
+  padding: 24px;
+  border-radius: var(--mf-radius);
+  border: 1px solid rgba(34, 197, 94, 0.32);
+  background: linear-gradient(135deg, rgba(22, 163, 74, 0.1), rgba(20, 184, 166, 0.08));
+}
+
+.mf-sales-band h3 {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.mf-sales-band p {
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.mf-order-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.mf-step-card {
+  background: var(--mf-surface);
+  border: 1px solid var(--mf-border);
+  border-radius: var(--mf-radius-sm);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mf-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: var(--mf-cyan-soft);
+  color: var(--mf-cyan);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.mf-download-hold {
+  margin-top: 24px;
+  padding: 20px 24px;
+  border-radius: var(--mf-radius);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  background: var(--mf-amber-soft);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.mf-download-hold-text {
+  max-width: 680px;
+}
+
+.mf-download-hold-text strong {
+  color: var(--mf-text);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.mf-download-hold-text p {
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+.mf-legal-shell {
+  max-width: 860px;
+  margin: 0 auto;
+  background: var(--mf-surface);
+  border: 1px solid var(--mf-border);
+  border-radius: var(--mf-radius);
+  padding: 36px 40px;
+}
+
+.mf-legal-shell h2 {
+  margin-top: 28px;
+  margin-bottom: 10px;
+  font-size: 1.25rem;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--mf-border);
+}
+
+.mf-legal-shell h3 {
+  margin-top: 18px;
+  margin-bottom: 6px;
+  font-size: 1rem;
+}
+
+.mf-legal-shell p,
+.mf-legal-shell li {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--mf-text-secondary);
+}
+
+.mf-legal-shell ul,
+.mf-legal-shell ol {
+  margin: 10px 0 16px 22px;
+}
+
+.mf-legal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 14px;
+  font-size: 0.85rem;
+  color: var(--mf-text-muted);
+}
+
+.mf-notice-box {
+  margin: 20px 0;
+  padding: 14px 18px;
+  border-radius: var(--mf-radius-sm);
+  border: 1px solid rgba(245, 158, 11, 0.38);
+  background: var(--mf-amber-soft);
+  font-size: 0.92rem;
+  color: var(--mf-text);
+}
+
+@media (max-width: 768px) {
+  .mf-order-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .mf-legal-shell {
+    padding: 24px 20px;
+  }
 }
