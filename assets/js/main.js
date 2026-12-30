@@ -246,7 +246,8 @@ function initContactForms() {
       const name = document.getElementById('contact-name').value.trim();
       const email = document.getElementById('contact-email').value.trim();
       const phone = document.getElementById('contact-phone') ? document.getElementById('contact-phone').value.trim() : '';
-      const vertical = document.getElementById('contact-vertical') ? document.getElementById('contact-vertical').value : 'GENERAL';
+      const verticalEl = document.getElementById('contact-business') || document.getElementById('contact-vertical');
+      const vertical = verticalEl && verticalEl.value ? verticalEl.value : 'GENERAL';
       const message = document.getElementById('contact-message').value.trim();
       const submitBtn = contactForm.querySelector('button[type="submit"]');
       const originalBtnText = submitBtn ? submitBtn.textContent : 'Send Message';
@@ -283,11 +284,11 @@ function initContactForms() {
           contactAlert.textContent = 'Thank you! Your message has been sent successfully. We will respond back within 24 hours.';
           contactForm.reset();
         } else {
-          contactAlert.textContent = 'Request noted! You can also reach our team immediately on WhatsApp at +91 99258 11505.';
+          contactAlert.textContent = 'Submission failed (HTTP ' + response.status + '). Your message was NOT sent. Please try again or reach us directly on WhatsApp at +91 99258 11505 or email smtechie7@gmail.com.';
         }
       } catch (err) {
         contactAlert.style.display = 'block';
-        contactAlert.textContent = 'Thank you! We received your request. For immediate assistance, chat with us on WhatsApp at +91 99258 11505.';
+        contactAlert.textContent = 'Submission failed due to a network error. Your message was NOT sent. Please try again or chat with us directly on WhatsApp at +91 99258 11505 or email smtechie7@gmail.com.';
       } finally {
         if (submitBtn) {
           submitBtn.disabled = false;
@@ -326,7 +327,7 @@ function initContactForms() {
       }
 
       try {
-        await fetch('https://formsubmit.co/ajax/smtechie7@gmail.com', {
+        const response = await fetch('https://formsubmit.co/ajax/smtechie7@gmail.com', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -342,11 +343,15 @@ function initContactForms() {
         });
 
         deletionAlert.style.display = 'block';
-        deletionAlert.textContent = 'Account deletion request received. Our compliance desk will execute the cloud purge within 7 business days as per Google Play Developer Policy.';
-        deletionForm.reset();
+        if (response.ok) {
+          deletionAlert.textContent = 'Account deletion request received. Our compliance desk will execute the cloud purge within 7 business days as per Google Play Developer Policy.';
+          deletionForm.reset();
+        } else {
+          deletionAlert.textContent = 'Submission failed (HTTP ' + response.status + '). Your deletion request was NOT sent. Please try again or email smtechie7@gmail.com directly for processing.';
+        }
       } catch (err) {
         deletionAlert.style.display = 'block';
-        deletionAlert.textContent = 'Account deletion request recorded. If needed, you may also email smtechie7@gmail.com directly for expedited processing.';
+        deletionAlert.textContent = 'Submission failed due to a network error. Your deletion request was NOT sent. Please retry or email smtechie7@gmail.com directly for expedited processing.';
       } finally {
         if (submitBtn) {
           submitBtn.disabled = false;
