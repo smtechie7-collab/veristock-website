@@ -1,0 +1,445 @@
+{
+  "timestamp": "2026-12-31T17:15:35.330Z",
+  "browser": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "pages": {
+    "home": {
+      "title": "Motion Forge Studio — AI Creates. Humans Control. | Windows Desktop Video Editor",
+      "description": "Meet Motion Forge Studio — a local-first Windows 64-bit desktop video editing environment connecting MCP AI agents with human approval, 6-bus audio DSP, and LGPLv3 FFmpeg export.",
+      "canonical": "https://veristockpro.com/products/motion-forge/",
+      "ogTitle": "Motion Forge Studio — AI Creates. Humans Control.",
+      "h1Count": 1,
+      "h1Text": "AI creates. Humans control.",
+      "fcpMs": 2116,
+      "lcpMs": 2128,
+      "domContentLoadedMs": 2030,
+      "domNodes": 620,
+      "scrollHeight1440": 7451,
+      "totalImgs": 13,
+      "brokenImgs": [],
+      "unlabeledInputs": [],
+      "cspViolations": [],
+      "consoleErrors": [],
+      "pageExceptions": []
+    },
+    "features": {
+      "title": "Features & Technology — Motion Forge Studio | Desktop Video Editing Architecture",
+      "description": "Explore Motion Forge Studio features and technology: rational-time Rust multi-track timeline, 107-tool MCP AI server, FDR-05 human approval queue, 6-bus 48 kHz audio DSP, native transitions, and LGPLv3 FFmpeg 7.1.6 export.",
+      "canonical": "https://veristockpro.com/products/motion-forge/features/",
+      "ogTitle": "Features & Technology — Motion Forge Studio | SM Technologies",
+      "h1Count": 1,
+      "h1Text": "Engineered for frame accuracy, broadcast sound, and governed AI.",
+      "fcpMs": 588,
+      "lcpMs": 588,
+      "domContentLoadedMs": 544,
+      "domNodes": 599,
+      "scrollHeight1440": 10242,
+      "totalImgs": 13,
+      "brokenImgs": [],
+      "unlabeledInputs": [],
+      "cspViolations": [],
+      "consoleErrors": [],
+      "pageExceptions": []
+    },
+    "pricing": {
+      "title": "Pricing & Windows Download — Motion Forge Studio | Free & Pro Editions",
+      "description": "Download Motion Forge Studio for Windows 10/11 (64-bit) and compare Free Starter, 30-Minute 4K Pro Trial, and Pro Ed25519 licensed editions by SM Technologies.",
+      "canonical": "https://veristockpro.com/products/motion-forge/pricing/",
+      "ogTitle": "Pricing & Windows Download — Motion Forge Studio | SM Technologies",
+      "h1Count": 1,
+      "h1Text": "Start editing free on Windows. Upgrade to 4K Pro when ready.",
+      "fcpMs": 132,
+      "lcpMs": 132,
+      "domContentLoadedMs": 186,
+      "domNodes": 577,
+      "scrollHeight1440": 7237,
+      "totalImgs": 3,
+      "brokenImgs": [],
+      "unlabeledInputs": [],
+      "cspViolations": [],
+      "consoleErrors": [],
+      "pageExceptions": []
+    }
+  },
+  "viewports": {
+    "home": {
+      "360x800": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 12651,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": 71
+      },
+      "390x844": {
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 12355,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": 115
+      },
+      "430x932": {
+        "clientWidth": 430,
+        "scrollWidth": 430,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 11701,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": 229
+      },
+      "768x1024": {
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 9257,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": 505
+      },
+      "1024x768": {
+        "clientWidth": 1024,
+        "scrollWidth": 1024,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 8701,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": 222
+      },
+      "1280x800": {
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 7428,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": 215
+      },
+      "1440x900": {
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 7451,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": 310
+      },
+      "1920x1080": {
+        "clientWidth": 1920,
+        "scrollWidth": 1920,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 7451,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": 490
+      }
+    },
+    "features": {
+      "360x800": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 16304,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "390x844": {
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 16050,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "430x932": {
+        "clientWidth": 430,
+        "scrollWidth": 430,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 16043,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "768x1024": {
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 14128,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "1024x768": {
+        "clientWidth": 1024,
+        "scrollWidth": 1024,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 15153,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "1280x800": {
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 10216,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "1440x900": {
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 10242,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "1920x1080": {
+        "clientWidth": 1920,
+        "scrollWidth": 1920,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 10242,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      }
+    },
+    "pricing": {
+      "360x800": {
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 12842,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "390x844": {
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 12358,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "430x932": {
+        "clientWidth": 430,
+        "scrollWidth": 430,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 11913,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "768x1024": {
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 9348,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "1024x768": {
+        "clientWidth": 1024,
+        "scrollWidth": 1024,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 9067,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "1280x800": {
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 7224,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "1440x900": {
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 7237,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      },
+      "1920x1080": {
+        "clientWidth": 1920,
+        "scrollWidth": 1920,
+        "overflow": false,
+        "escapingBoxes": [],
+        "scrollHeight": 7237,
+        "minPrimaryBtnHeight": 48,
+        "heroWinVisiblePxAboveFold": null
+      }
+    }
+  },
+  "interactions": {
+    "home": {
+      "tab4Ok": true,
+      "tab5ArrowOk": true,
+      "gatedAtStep5": true,
+      "approvedAtStep6": true,
+      "refinedAtStep7": true,
+      "rejectedAtStep6": true,
+      "lbOpened": true,
+      "lbClosedAndFocused": true
+    },
+    "mobileMenu": {
+      "opened": true,
+      "closedOnEsc": true
+    },
+    "pricing": {
+      "filenameExactMatch": true,
+      "hasWrongLegacyFilename": false,
+      "sha256ExactMatch": true,
+      "dlPointsToDriveId": true,
+      "driveViewPointsToDriveId": true,
+      "proCtaLabel": "CLAIM PRO OFFER",
+      "proPointsToFounderWa": true,
+      "freeDirectToDownload": true,
+      "hasContradictoryTBA": false,
+      "faqOpened": true,
+      "faqClosed": true,
+      "emptyNameBlocked": true,
+      "unconsentedBlocked": true
+    },
+    "legacyHashRedirect": {
+      "from": "/products/motion-forge/#download",
+      "to": "/products/motion-forge/pricing/#download",
+      "passed": true
+    },
+    "reducedMotion": {
+      "meterAnimationName": "none",
+      "passed": true
+    }
+  },
+  "regressions": {
+    "/": {
+      "title": "VERISTOCK PRO - Run Your Business. Not Your Problems. | Hybrid Cloud ERP India (18 Verticals)",
+      "overflow": false,
+      "hasMfGate": true,
+      "brokenImgs": 2,
+      "consoleErrors": [
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED (https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)"
+      ],
+      "pageExceptions": []
+    },
+    "/products/": {
+      "title": "Products & Software — VERISTOCK PRO | Digital Products by SM Technologies",
+      "overflow": false,
+      "hasMfGate": true,
+      "brokenImgs": 0,
+      "consoleErrors": [],
+      "pageExceptions": []
+    },
+    "/products/motion-forge/privacy.html": {
+      "title": "Motion Forge Privacy Policy — SM Technologies | VERISTOCK PRO",
+      "overflow": false,
+      "hasMfGate": true,
+      "brokenImgs": 0,
+      "consoleErrors": [],
+      "pageExceptions": []
+    },
+    "/products/motion-forge/terms.html": {
+      "title": "Motion Forge Terms & Licensing Policy — SM Technologies | VERISTOCK PRO",
+      "overflow": false,
+      "hasMfGate": true,
+      "brokenImgs": 0,
+      "consoleErrors": [],
+      "pageExceptions": []
+    },
+    "/privacy.html": {
+      "title": "Privacy Policy - VERISTOCK PRO",
+      "overflow": false,
+      "hasMfGate": false,
+      "brokenImgs": 0,
+      "consoleErrors": [],
+      "pageExceptions": []
+    },
+    "/terms.html": {
+      "title": "Terms & Conditions - VERISTOCK PRO",
+      "overflow": false,
+      "hasMfGate": false,
+      "brokenImgs": 0,
+      "consoleErrors": [],
+      "pageExceptions": []
+    },
+    "/account-deletion/": {
+      "title": "Account Deletion Request - VERISTOCK PRO",
+      "overflow": false,
+      "hasMfGate": false,
+      "brokenImgs": 0,
+      "consoleErrors": [],
+      "pageExceptions": []
+    }
+  },
+  "screenshots": [
+    {
+      "filename": "01-home-1440-hero.png",
+      "bytes": 622333
+    },
+    {
+      "filename": "02-home-1440-showcase.png",
+      "bytes": 170219
+    },
+    {
+      "filename": "03-home-1440-ai-simulator.png",
+      "bytes": 119334
+    },
+    {
+      "filename": "06-home-360-mobile.png",
+      "bytes": 600785
+    },
+    {
+      "filename": "05-home-768-tablet.png",
+      "bytes": 404603
+    },
+    {
+      "filename": "04-home-1280-hero.png",
+      "bytes": 523527
+    },
+    {
+      "filename": "07-features-1440-top.png",
+      "bytes": 285188
+    },
+    {
+      "filename": "08-features-1440-mcp-arch.png",
+      "bytes": 255346
+    },
+    {
+      "filename": "09-features-1440-status-ledger.png",
+      "bytes": 103218
+    },
+    {
+      "filename": "10-features-390-mobile.png",
+      "bytes": 336035
+    },
+    {
+      "filename": "11-pricing-1440-download.png",
+      "bytes": 266445
+    },
+    {
+      "filename": "12-pricing-1440-plans.png",
+      "bytes": 113602
+    },
+    {
+      "filename": "13-pricing-390-download.png",
+      "bytes": 350072
+    },
+    {
+      "filename": "14-pricing-390-plans.png",
+      "bytes": 168825
+    }
+  ]
+}

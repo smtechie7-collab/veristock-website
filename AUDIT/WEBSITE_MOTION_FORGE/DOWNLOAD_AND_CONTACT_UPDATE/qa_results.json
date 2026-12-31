@@ -1,0 +1,99 @@
+{
+  "consoleErrors": [],
+  "exceptions": [],
+  "links": {
+    "downloadWin": {
+      "href": "https://drive.google.com/uc?export=download&id=1d2a7XWNjSws7iQG6a5NCdu27e0uqP9Oa",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "text": "DOWNLOAD FOR WINDOWS"
+    },
+    "downloadSales": {
+      "href": "#team",
+      "target": null,
+      "rel": null,
+      "text": "CONTACT SALES"
+    },
+    "driveView": {
+      "href": "https://drive.google.com/file/d/1d2a7XWNjSws7iQG6a5NCdu27e0uqP9Oa/view?usp=sharing",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "text": "Open on Google Drive →"
+    },
+    "callFounder": {
+      "href": "tel:+919925811505",
+      "target": null,
+      "rel": null,
+      "text": "Call Founder"
+    },
+    "waFounder": {
+      "href": "https://wa.me/919925811505",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "text": "WhatsApp Founder"
+    },
+    "emailFounder": {
+      "href": "mailto:hasnainrazamemon9@gmail.com",
+      "target": null,
+      "rel": null,
+      "text": "Email Founder"
+    },
+    "callPm": {
+      "href": "tel:+919824069400",
+      "target": null,
+      "rel": null,
+      "text": "Call Product Manager"
+    },
+    "waPm": {
+      "href": "https://wa.me/919824069400",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "text": "WhatsApp Product Manager"
+    },
+    "officeMaps": {
+      "href": "https://www.google.com/maps/search/?api=1&query=Murlidhar+Complex+G-2+Mahendra+Shah+Bhalej+Road+Anand+Gujarat+India",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "text": "Open in Google Maps →"
+    },
+    "pmHasEmail": false,
+    "blankWithoutNoop": [],
+    "orgEmail": "hasnainrazamemon9@gmail.com",
+    "orgPhone": "+91-99258-11505",
+    "orgCity": "Anand"
+  },
+  "viewports": {
+    "1440x900": {
+      "overflow": false,
+      "scrollW": 1425,
+      "innerW": 1440,
+      "brokenImgs": []
+    },
+    "390x844": {
+      "overflow": false,
+      "scrollW": 390,
+      "innerW": 390,
+      "brokenImgs": []
+    },
+    "375x812": {
+      "overflow": false,
+      "scrollW": 375,
+      "innerW": 375,
+      "brokenImgs": []
+    }
+  },
+  "homeCheck": {
+    "1440x900": {
+      "overflow": false,
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=Murlidhar+Complex+G-2+Mahendra+Shah+Bhalej+Road+Anand+Gujarat+India"
+    },
+    "390x844": {
+      "overflow": false,
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=Murlidhar+Complex+G-2+Mahendra+Shah+Bhalej+Road+Anand+Gujarat+India"
+    },
+    "375x812": {
+      "overflow": false,
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=Murlidhar+Complex+G-2+Mahendra+Shah+Bhalej+Road+Anand+Gujarat+India"
+    }
+  }
+}

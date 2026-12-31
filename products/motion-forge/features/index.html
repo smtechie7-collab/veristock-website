@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none';">
+  <meta name="description" content="Explore Motion Forge Studio features and technology: rational-time Rust multi-track timeline, 107-tool MCP AI server, FDR-05 human approval queue, 6-bus 48 kHz audio DSP, native transitions, and LGPLv3 FFmpeg 7.1.6 export.">
+  <meta name="keywords" content="Motion Forge features, MCP video editor architecture, Rust video editor, 6-bus audio DSP, sandboxed HTML titles, LGPLv3 FFmpeg 7.1.6">
+  <meta name="author" content="SM Technologies">
+  <meta name="theme-color" content="#07090E">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://veristockpro.com/products/motion-forge/features/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Features &amp; Technology — Motion Forge Studio | SM Technologies">
+  <meta property="og:description" content="Deep-dive into Motion Forge Studio's 7-crate Rust media engine, 107 MCP AI tools, FDR-05 approval queue, 6-bus broadcast audio DSP, and multi-codec export workstation.">
+  <meta property="og:image" content="https://veristockpro.com/assets/images/motion-forge/motion-forge-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://veristockpro.com/products/motion-forge/features/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Veristock Pro">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Features &amp; Technology — Motion Forge Studio">
+  <meta name="twitter:description" content="Rational-time Rust timeline, 107 MCP AI tools with human approval, 6-bus audio DSP, and LGPLv3 FFmpeg 7.1.6 export.">
+  <meta name="twitter:image" content="https://veristockpro.com/assets/images/motion-forge/motion-forge-og.png">
+
+  <title>Features &amp; Technology — Motion Forge Studio | Desktop Video Editing Architecture</title>
+
+  <link rel="stylesheet" href="../../../assets/css/motion-forge-studio.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/images/logo.svg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "VeriStock Pro", "item": "https://veristockpro.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://veristockpro.com/products/" },
+      { "@type": "ListItem", "position": 3, "name": "Motion Forge Studio", "item": "https://veristockpro.com/products/motion-forge/" },
+      { "@type": "ListItem", "position": 4, "name": "Features & Technology", "item": "https://veristockpro.com/products/motion-forge/features/" }
+    ]
+  }
+  </script>
+</head>
+<body class="mfs-body dark">
+  <a href="#main-content" class="mfs-skip-link">Skip to main content</a>
+
+  <div id="mfs-playhead" class="mfs-playhead" data-pct="0" aria-hidden="true">
+    <div class="mfs-playhead-fill"></div>
+  </div>
+
+  <!-- GLOBAL NAVIGATION -->
+  <header class="mfs-header">
+    <div class="mfs-container mfs-nav-bar">
+      <div class="mfs-brand-group">
+        <a href="../../../index.html" class="mfs-veristock-brand" id="feat-nav-veristock" aria-label="VeriStock Pro Global Home">
+          <svg viewBox="0 0 108 108" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="mfsFeatLogoGrad" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1A3FDB"></stop>
+                <stop offset="100%" stop-color="#4F46E5"></stop>
+              </linearGradient>
+            </defs>
+            <path fill="url(#mfsFeatLogoGrad)" d="M 54, 20 C 54, 20 33, 25 27, 32 L 27, 58 C 27, 73 40, 83 54, 90 C 68, 83 81, 73 81, 58 L 81, 32 C 75, 25 54, 20 54, 20 Z"></path>
+            <path fill="#FFFFFF" d="M 34, 35 L 42, 35 L 54, 62 L 66, 35 L 74, 35 L 57, 70 C 57, 70 55.5, 73 54, 73 C 52.5, 73 51, 70 51, 70 Z"></path>
+            <path stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M 64, 40 L 68, 45 L 76, 36"></path>
+          </svg>
+          <span>VERISTOCK PRO</span>
+        </a>
+        <span class="mfs-brand-sep" aria-hidden="true"></span>
+        <a href="../index.html" class="mfs-product-gate" id="feat-nav-gate" aria-label="Motion Forge Studio Home">
+          <img src="../../../assets/images/motion-forge/motion-forge-logo.svg" alt="" width="22" height="22" aria-hidden="true">
+          <span class="mfs-product-gate-label">Motion Forge</span>
+        </a>
+      </div>
+
+      <nav id="mfs-nav" class="mfs-nav" aria-label="Motion Forge Navigation">
+        <ul class="mfs-nav-list">
+          <li><a href="../index.html" class="mfs-nav-link" id="feat-nav-home">Home</a></li>
+          <li><a href="index.html" class="mfs-nav-link" id="feat-nav-features" aria-current="page">Features</a></li>
+          <li><a href="../pricing/index.html" class="mfs-nav-link" id="feat-nav-pricing">Pricing &amp; Download</a></li>
+          <li><a href="../../../pages/support/index.html" class="mfs-nav-link" id="feat-nav-support">Support</a></li>
+          <li><a href="../pricing/index.html#contact-team" class="mfs-nav-link" id="feat-nav-contact">Contact</a></li>
+          <li class="mfs-nav-mobile-cta">
+            <a href="../pricing/index.html#download" class="mfs-btn mfs-btn-primary mfs-btn-full" id="feat-nav-mobile-dl">Download Motion Forge</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="mfs-header-actions">
+        <button id="theme-toggle" class="mfs-icon-btn" type="button" aria-label="Toggle Light and Dark Theme">
+          <svg class="mfs-moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="mfs-sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+        <a href="../pricing/index.html#download" class="mfs-btn mfs-btn-primary mfs-btn-sm mfs-header-cta-desktop" id="feat-nav-desktop-dl">Download</a>
+        <button id="mfs-menu-toggle" class="mfs-icon-btn mfs-menu-toggle" type="button" aria-label="Open Motion Forge navigation menu" aria-expanded="false" aria-controls="mfs-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- PAGE HERO -->
+    <section class="mfs-page-hero" aria-labelledby="feat-hero-heading">
+      <div class="mfs-container">
+        <nav class="mfs-breadcrumb" aria-label="Breadcrumb">
+          <a href="../../../index.html">VeriStock Pro</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../index.html">Products</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html">Motion Forge Studio</a>
+          <span aria-hidden="true">/</span>
+          <span>Features &amp; Technology</span>
+        </nav>
+
+        <div class="mfs-eyebrow">
+          <span class="mfs-eyebrow-dot" aria-hidden="true"></span>
+          <span>7-Crate Rust Engine &bull; Tauri v2 &bull; MCP 2024-11-05</span>
+        </div>
+        <h1 id="feat-hero-heading">Engineered for frame accuracy, broadcast sound, and governed AI.</h1>
+        <p>Every subsystem documented on this page is verified directly against the Motion Forge Studio v0.1.0 desktop codebase, with transparent status badges distinguishing shipping systems from active development.</p>
+        <div class="mfs-btn-row mfs-mt-24">
+          <a href="../pricing/index.html#download" class="mfs-btn mfs-btn-primary" id="feat-hero-dl">Download Motion Forge</a>
+          <a href="#ai-mcp-architecture" class="mfs-btn mfs-btn-secondary" id="feat-hero-mcp">MCP &amp; AI Architecture &darr;</a>
+          <a href="#status-ledger" class="mfs-btn mfs-btn-ghost" id="feat-hero-ledger">Status Classification &darr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.1 WORKSPACE OVERVIEW -->
+    <section id="workspace-overview" class="mfs-section" aria-labelledby="ws-heading">
+      <div class="mfs-container">
+        <div class="mfs-split mfs-reveal">
+          <div>
+            <div class="mfs-eyebrow">01 &bull; Workspace Overview</div>
+            <h2 id="ws-heading">Four ergonomic zones with live storage and bridge telemetry.</h2>
+            <p>Motion Forge avoids floating window clutter by organizing editing, monitoring, timeline arrangement, and cache governance into a unified dark-room desktop shell.</p>
+            <ul class="mfs-check-list mfs-mt-16">
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Left Creative Bin:</strong> Unified access to Project Media, Audio Mixer, WYSIWYG Titles, Transitions, and Visual Effects.</span></li>
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Center Preview Monitor:</strong> Proxy/Original switching, half/auto resolution scaling, frame guides, scopes, and pop-out display.</span></li>
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Bottom Multi-Track Deck:</strong> Dedicated HTML VFX, Video, and Audio lanes with Live Bridge status and AI Auto-Follow controls.</span></li>
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Right Project &amp; Cache Inspector:</strong> Project specs (16:9 / 9:16), Revisions intelligence, RAM/disk hit ratios, and one-click cache cleanup.</span></li>
+            </ul>
+          </div>
+
+          <div class="mfs-shot">
+            <button type="button" class="mfs-shot-btn" id="feat-zoom-workspace"
+              data-lightbox-src="../../../assets/images/motion-forge/studio-workspace.webp"
+              data-lightbox-title="Motion Forge Studio — Full 4-Zone Interface"
+              data-lightbox-alt="Motion Forge Studio desktop interface displaying left bin, center preview monitor, multi-track timeline, and right inspector with storage telemetry"
+              data-lightbox-caption="Authentic Windows 64-bit Studio workspace capture.">
+              <img src="../../../assets/images/motion-forge/studio-workspace.webp" alt="Motion Forge Studio 4-zone Windows workspace" width="1360" height="840" fetchpriority="high" decoding="async">
+              <span class="mfs-zoom-pill">Inspect full screen</span>
+            </button>
+            <div class="mfs-shot-caption">
+              <h3>Authentic Windows 64-bit Interface</h3>
+              <p>Tauri v2 WebView2 frontend communicating over native IPC with the Rust media, compositor, audio, and timeline crates.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.2 TIMELINE ENGINE -->
+    <section id="timeline-engine" class="mfs-section mfs-section-alt" aria-labelledby="tl-heading">
+      <div class="mfs-container">
+        <div class="mfs-split mfs-split-reverse mfs-reveal">
+          <div class="mfs-shot">
+            <button type="button" class="mfs-shot-btn" id="feat-zoom-timeline"
+              data-lightbox-src="../../../assets/images/motion-forge/crop-timeline-toolbar.webp"
+              data-lightbox-title="Multi-Track Timeline &amp; Tool Deck"
+              data-lightbox-alt="Zoomed capture of Motion Forge Timeline toolbar, Live Bridge indicator, AI Auto-Follow toggle, and FX, Video 1, Audio 1 tracks"
+              data-lightbox-caption="Zoomed authentic capture of the Motion Forge timeline toolbar and track headers.">
+              <img src="../../../assets/images/motion-forge/crop-timeline-toolbar.webp" alt="Motion Forge timeline toolbar and track headers" width="1040" height="396" loading="lazy">
+              <span class="mfs-zoom-pill">Expand</span>
+            </button>
+            <div class="mfs-shot-caption">
+              <h3>Unified Command Bus Execution</h3>
+              <p>Every mouse edit and approved AI command commits through the same atomic undo/redo command bus.</p>
+            </div>
+          </div>
+
+          <div>
+            <div class="mfs-eyebrow">02 &bull; Timeline Engine</div>
+            <h2 id="tl-heading">Rational-time Rust editing math &mdash; zero frame drift.</h2>
+            <p>Built on the dedicated <code>motionforge_time</code> and <code>motionforge_timeline</code> crates, clip positions and cuts are stored in exact rational numbers rather than lossy floating-point seconds.</p>
+            <div class="mfs-chip-row mfs-mt-16">
+              <span class="mfs-chip">Trim &amp; Split</span>
+              <span class="mfs-chip">Slip &amp; Slide</span>
+              <span class="mfs-chip">Ripple Delete</span>
+              <span class="mfs-chip">J / L Cuts</span>
+              <span class="mfs-chip">Freeze Frame</span>
+              <span class="mfs-chip">Replace Clip Asset</span>
+              <span class="mfs-chip">Markers &amp; Flags</span>
+            </div>
+            <ul class="mfs-check-list mfs-mt-24">
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Non-destructive asset swap:</strong> <code>timeline.replace_clip_asset</code> swaps underlying footage while preserving transforms, fades, and color grades.</span></li>
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Track governance:</strong> Per-track visibility, mute, solo, and lock flags across Video, Audio, and HTML FX lanes.</span></li>
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Transaction groups:</strong> Group multi-clip operations (<code>tx.begin</code> / <code>tx.commit</code>) for clean multi-step undo and selective rollback.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.3 MEDIA INTELLIGENCE -->
+    <section id="media-intelligence" class="mfs-section" aria-labelledby="media-heading">
+      <div class="mfs-container">
+        <div class="mfs-split mfs-reveal">
+          <div>
+            <div class="mfs-eyebrow">03 &bull; Media Intelligence &amp; Caching</div>
+            <h2 id="media-heading">Local asset verification, proxy workflows, and controlled scratch budgets.</h2>
+            <p>Source footage remains untouched in its original folders. Motion Forge indexes metadata locally via FFprobe, generates editing proxies, and gives you transparent visibility into RAM and disk scratch consumption.</p>
+            <ul class="mfs-check-list mfs-mt-16">
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Pre-flight link verification:</strong> <code>media.verify</code> confirms every referenced video, audio, and graphic file exists on disk before playback or export.</span></li>
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Structured timeline assembly:</strong> <code>project.import_timeline</code> and <code>director.compile</code> assemble multi-track rough cuts from verified shot-list JSON manifests.</span></li>
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Real-time cache telemetry:</strong> Monitor free disk space, thumbnail/waveform/proxy footprint, 72 MiB LRU RGBA frame cache hit ratio, and active decoder counts.</span></li>
+            </ul>
+          </div>
+
+          <div class="mfs-shot">
+            <button type="button" class="mfs-shot-btn" id="feat-zoom-inspector"
+              data-lightbox-src="../../../assets/images/motion-forge/crop-inspector-cache.webp"
+              data-lightbox-title="Project Inspector &amp; Storage Cache Telemetry"
+              data-lightbox-alt="Zoomed capture of Motion Forge Project Inspector showing resolution, frame rate, Rec.709 color space, free disk, cache usage, hit ratio, and Clean Cache button"
+              data-lightbox-caption="Authentic Windows capture of the Project Inspector and live Storage & Cache telemetry panel.">
+              <img src="../../../assets/images/motion-forge/crop-inspector-cache.webp" alt="Motion Forge Project Inspector and Storage Cache telemetry" width="320" height="770" loading="lazy">
+              <span class="mfs-zoom-pill">Expand</span>
+            </button>
+            <div class="mfs-shot-caption">
+              <h3>Transparent Storage &amp; Decoder Telemetry</h3>
+              <p>Set custom scratch budgets in megabytes and purge recoverable preview caches in one click.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.4 EFFECTS, TRANSITIONS, TITLES & COLOR -->
+    <section id="effects-transitions" class="mfs-section mfs-section-alt" aria-labelledby="vfx-heading">
+      <div class="mfs-container">
+        <div class="mfs-section-head mfs-reveal">
+          <div class="mfs-eyebrow">04 &bull; Effects, Transitions, Titles &amp; Color</div>
+          <h2 id="vfx-heading">Deterministic native compositing paired with sandboxed kinetic HTML.</h2>
+          <p>Motion Forge prioritizes shared preview/export parity for native transitions and color looks while unlocking rich typographic layouts &mdash; including right-to-left Arabic cards &mdash; inside CSP-isolated HTML overlays.</p>
+        </div>
+
+        <div class="mfs-grid-3 mfs-reveal">
+          <article class="mfs-shot">
+            <button type="button" class="mfs-shot-btn" id="feat-zoom-transitions"
+              data-lightbox-src="../../../assets/images/motion-forge/transitions-panel.webp"
+              data-lightbox-title="10 Native A/B Transitions (Full Studio View)"
+              data-lightbox-alt="Motion Forge Transitions panel displaying Cross Dissolve, Dip to Black, Dip to White, Fade Color, Push Left/Right, Slide Left/Right, and Zoom In"
+              data-lightbox-caption="Authentic capture: 10 shared preview/export A/B transitions with configurable duration, easing, and one-click Dissolve All Cuts.">
+              <img src="../../../assets/images/motion-forge/crop-transitions-bin.png" alt="Zoomed Motion Forge Transitions bin" width="476" height="376" loading="lazy">
+              <span class="mfs-zoom-pill">Full window</span>
+            </button>
+            <div class="mfs-shot-caption">
+              <h3>10 Native A/B Transitions + Light Leaks</h3>
+              <p>Cross Dissolve, Dip to Black/White, Fade Color, Push, Slide, Zoom, plus 6 cinematic light leaks and 47&deg; Hyperlapse Mirror-Wipe reveals.</p>
+            </div>
+          </article>
+
+          <article class="mfs-shot">
+            <button type="button" class="mfs-shot-btn" id="feat-zoom-effects"
+              data-lightbox-src="../../../assets/images/motion-forge/effects-panel.webp"
+              data-lightbox-title="Visual Overlays &amp; Color Looks (Full Studio View)"
+              data-lightbox-alt="Motion Forge Effects panel showing 2.39:1 Cinema Bars, Dark Vignette Frame, Golden Lens Bloom, Cool Cyan Mist, Archival Doc Frame, and REC Viewfinder HUD"
+              data-lightbox-caption="Authentic capture: built-in visual overlay presets alongside 10 color looks and 3D .cube LUT grading.">
+              <img src="../../../assets/images/motion-forge/crop-effects-bin.png" alt="Zoomed Motion Forge Effects bin" width="476" height="376" loading="lazy">
+              <span class="mfs-zoom-pill">Full window</span>
+            </button>
+            <div class="mfs-shot-caption">
+              <h3>Visual Overlays, Color Looks &amp; 3D LUTs</h3>
+              <p>Cinema Bars, Dark Vignette, Golden Lens Bloom, REC HUD, 10 built-in color looks (Teal &amp; Orange, Filmic Contrast, Noir B&amp;W), and <code>.cube</code> LUTs.</p>
+            </div>
+          </article>
+
+          <article class="mfs-shot">
+            <button type="button" class="mfs-shot-btn" id="feat-zoom-titles"
+              data-lightbox-src="../../../assets/images/motion-forge/titles-panel.webp"
+              data-lightbox-title="WYSIWYG Titles &amp; Arabic RTL Cards (Full Studio View)"
+              data-lightbox-alt="Motion Forge Titles panel displaying Lower Third, Hero Center, Gold Chapter, Top Callout, Kinetic Bold, Quran Ayah Plate, Arabic RTL Lower, and Subtitle Pill"
+              data-lightbox-caption="Authentic capture: Latin and right-to-left Arabic title templates rendered via deterministic frame-seeked HTML overlays.">
+              <img src="../../../assets/images/motion-forge/crop-titles-bin.png" alt="Zoomed Motion Forge Titles bin" width="476" height="376" loading="lazy">
+              <span class="mfs-zoom-pill">Full window</span>
+            </button>
+            <div class="mfs-shot-caption">
+              <h3>WYSIWYG Titles &amp; Native Arabic RTL</h3>
+              <p>Lower thirds, chapter plates, kinetic callouts, subtitle pills, and native Arabic RTL cards seeked deterministically via <code>window.__MF_SEEK(t)</code>.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.5 AUDIO DSP -->
+    <section id="audio-dsp" class="mfs-section" aria-labelledby="audio-heading">
+      <div class="mfs-container">
+        <div class="mfs-section-head mfs-section-head-center mfs-reveal">
+          <div class="mfs-eyebrow">05 &bull; 6-Bus Rust Audio DSP</div>
+          <h2 id="audio-heading">Broadcast loudness, auto-ducking, and stem mastering built in.</h2>
+          <p>Motion Forge routes every audio clip through six purpose-built 48 kHz Rust DSP buses &mdash; delivering clean dialogue intelligibility and compliant loudness targets without round-tripping to an external DAW.</p>
+        </div>
+
+        <div class="mfs-bus-grid mfs-reveal" aria-label="Six dedicated 48 kHz audio buses">
+          <div class="mfs-bus-card">
+            <div class="mfs-bus-meters" aria-hidden="true"><span class="mfs-meter-bar"></span><span class="mfs-meter-bar mfs-meter-bar-2"></span><span class="mfs-meter-bar mfs-meter-bar-3"></span><span class="mfs-meter-bar mfs-meter-bar-4"></span></div>
+            <span class="mfs-bus-id">B1_DIALOGUE</span>
+            <span class="mfs-bus-role">Speech &amp; Voiceover</span>
+          </div>
+          <div class="mfs-bus-card">
+            <div class="mfs-bus-meters" aria-hidden="true"><span class="mfs-meter-bar mfs-meter-bar-3"></span><span class="mfs-meter-bar"></span><span class="mfs-meter-bar mfs-meter-bar-4"></span><span class="mfs-meter-bar mfs-meter-bar-2"></span></div>
+            <span class="mfs-bus-id">B2_SACRED_FEATURE</span>
+            <span class="mfs-bus-role">Featured Recitation / Solo</span>
+          </div>
+          <div class="mfs-bus-card">
+            <div class="mfs-bus-meters" aria-hidden="true"><span class="mfs-meter-bar mfs-meter-bar-2"></span><span class="mfs-meter-bar mfs-meter-bar-4"></span><span class="mfs-meter-bar"></span><span class="mfs-meter-bar mfs-meter-bar-3"></span></div>
+            <span class="mfs-bus-id">B3_SCORE_BED</span>
+            <span class="mfs-bus-role">Auto-Ducked Music Bed</span>
+          </div>
+          <div class="mfs-bus-card">
+            <div class="mfs-bus-meters" aria-hidden="true"><span class="mfs-meter-bar mfs-meter-bar-4"></span><span class="mfs-meter-bar mfs-meter-bar-2"></span><span class="mfs-meter-bar mfs-meter-bar-3"></span><span class="mfs-meter-bar"></span></div>
+            <span class="mfs-bus-id">B4_SCORE_STINGERS</span>
+            <span class="mfs-bus-role">Musical Accents &amp; Hits</span>
+          </div>
+          <div class="mfs-bus-card">
+            <div class="mfs-bus-meters" aria-hidden="true"><span class="mfs-meter-bar"></span><span class="mfs-meter-bar mfs-meter-bar-3"></span><span class="mfs-meter-bar mfs-meter-bar-2"></span><span class="mfs-meter-bar mfs-meter-bar-4"></span></div>
+            <span class="mfs-bus-id">B5_ATMOSPHERE</span>
+            <span class="mfs-bus-role">Room Tone &amp; Ambience</span>
+          </div>
+          <div class="mfs-bus-card">
+            <div class="mfs-bus-meters" aria-hidden="true"><span class="mfs-meter-bar mfs-meter-bar-2"></span><span class="mfs-meter-bar"></span><span class="mfs-meter-bar mfs-meter-bar-4"></span><span class="mfs-meter-bar mfs-meter-bar-3"></span></div>
+            <span class="mfs-bus-id">B6_FOLEY_IMPACT</span>
+            <span class="mfs-bus-role">Risers, Booms &amp; Foley</span>
+          </div>
+        </div>
+
+        <div class="mfs-split mfs-mt-32 mfs-reveal">
+          <div class="mfs-shot">
+            <button type="button" class="mfs-shot-btn" id="feat-zoom-audio"
+              data-lightbox-src="../../../assets/images/motion-forge/audio-mixer-panel.webp"
+              data-lightbox-title="6-Bus Broadcast Audio Mixer (Full Studio View)"
+              data-lightbox-alt="Motion Forge 6-Bus Broadcast Audio Mixer showing -14 LUFS mastering target, Norm ON, Limiter ON, Speech-Pause Auto-Duck, Broadcast QA Audit, and 24-bit stem export"
+              data-lightbox-caption="Authentic Windows capture of the 6-Bus Broadcast Audio Mixer tab.">
+              <img src="../../../assets/images/motion-forge/crop-audio-mixer.png" alt="Motion Forge 6-Bus Broadcast Audio Mixer" width="476" height="376" loading="lazy">
+              <span class="mfs-zoom-pill">Full window</span>
+            </button>
+            <div class="mfs-shot-caption">
+              <h3>Integrated Loudness &amp; Stem Export</h3>
+              <p>One-click normalization, true-peak limiter, Speech-Pause Auto-Duck, and Broadcast QA Audit.</p>
+            </div>
+          </div>
+
+          <div class="mfs-grid-2">
+            <article class="mfs-card">
+              <h3>5 LUFS Mastering Targets</h3>
+              <p>YouTube Documentary (<code>-14 LUFS</code>), Shorts/Reels (<code>-13 LUFS</code>), Cinematic Trailer (<code>-12 LUFS</code>), Voiceover/Podcast (<code>-16 LUFS</code>), and Broadcast EBU R128 (<code>-23 LUFS</code>).</p>
+            </article>
+            <article class="mfs-card">
+              <h3>DSP Chain &amp; Beat Sync</h3>
+              <p>Per-bus Biquad EQ, dynamic compression, impulse-response convolution, beat detection (<code>audio.detect_beats</code>), and clipping/silence QA analysis.</p>
+            </article>
+            <article class="mfs-card">
+              <h3>Offline SFX Synthesizer</h3>
+              <p>Generate 48 kHz stereo assets locally in pure Rust: <code>sub_boom</code>, <code>riser</code>, <code>whoosh</code>, <code>room_tone</code>, <code>drone</code>, and <code>rain_ambience</code>.</p>
+            </article>
+            <article class="mfs-card">
+              <h3>24-Bit Stems &amp; REAPER</h3>
+              <p>Export sample-aligned 24-bit WAV bus stems alongside a ready-to-open multitrack REAPER project file (<code>.RPP</code>).</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.6 AI AND MCP ARCHITECTURE -->
+    <section id="ai-mcp-architecture" class="mfs-section mfs-section-alt" aria-labelledby="mcp-heading">
+      <div class="mfs-container">
+        <div class="mfs-section-head mfs-reveal">
+          <div class="mfs-eyebrow">06 &bull; AI &amp; MCP Security Architecture</div>
+          <h2 id="mcp-heading"><span data-mf-text="mcp-tools">107</span> structured MCP tools. Hard human execution boundaries.</h2>
+          <p>Motion Forge ships no black-box cloud LLM vendor lock-in inside its core (<code>NullOfflineProvider</code> by default). Instead, it bundles a standard <strong>Model Context Protocol (<code>MCP 2024-11-05</code>)</strong> server executable (<code>motionforge.exe mcp</code>) so your chosen desktop AI agent collaborates safely through strict concurrency and cryptographic checks.</p>
+        </div>
+
+        <!-- Real 5-Stage Architectural Illustration -->
+        <div class="mfs-arch-flow mfs-reveal" aria-label="Verified 5-stage MCP to Human Approval architecture">
+          <article class="mfs-arch-node">
+            <span class="mfs-arch-step">01 &bull; External Agent</span>
+            <h3>MCP Client</h3>
+            <p>Antigravity, Claude Desktop, Cursor, or custom MCP client communicates over JSON-RPC 2.0 stdio.</p>
+          </article>
+          <article class="mfs-arch-node">
+            <span class="mfs-arch-step">02 &bull; Bundled Binary</span>
+            <h3><code>motionforge.exe mcp</code></h3>
+            <p>Exposes <span data-mf-text="mcp-tools">107</span> typed tools &amp; <span data-mf-text="mcp-resources">6</span> live resources; reads user-ACL <code>live_bridge.json</code>.</p>
+          </article>
+          <article class="mfs-arch-node">
+            <span class="mfs-arch-step">03 &bull; Loopback Bridge</span>
+            <h3><code>127.0.0.1</code> + Token</h3>
+            <p>Ephemeral localhost port guarded by 256-bit <code>X-MF-Token</code>, <code>icacls</code> current-user SID, &amp; SSE <code>GET /events</code>.</p>
+          </article>
+          <article class="mfs-arch-node">
+            <span class="mfs-arch-step">04 &bull; Command Bus</span>
+            <h3>Risk &amp; Revision Check</h3>
+            <p>Enforces <code>expected_revision</code> &amp; canonical SHA-256 <code>params_hash</code>; blocks direct unapproved mutations.</p>
+          </article>
+          <article class="mfs-arch-node mfs-arch-node-gate">
+            <span class="mfs-arch-step">05 &bull; FDR-05 Human Gate</span>
+            <h3>Approval Queue</h3>
+            <p>Human inspects before/after diff table &amp; clicks <strong>Approve &amp; Execute</strong> or <strong>Reject</strong>; logged to Audit Log.</p>
+          </article>
+        </div>
+
+        <div class="mfs-grid-3 mfs-mt-32 mfs-reveal">
+          <article class="mfs-shot">
+            <button type="button" class="mfs-shot-btn" id="feat-zoom-ai-pending"
+              data-lightbox-src="../../../assets/images/motion-forge/ai-approval-queue.webp"
+              data-lightbox-title="FDR-05 Approval Queue — Pending Review"
+              data-lightbox-alt="Motion Forge AI Proposal Approval Queue showing pending proposal, actor, revision binding, SHA-256 hash, and parameter diff table"
+              data-lightbox-caption="Authentic desktop capture: pending AI proposal held for human approval.">
+              <img src="../../../assets/images/motion-forge/crop-ai-queue-modal.png" alt="Pending AI proposal in FDR-05 Approval Queue" width="916" height="466" loading="lazy">
+              <span class="mfs-zoom-pill">Full capture</span>
+            </button>
+            <div class="mfs-shot-caption">
+              <h3>1. Pending Human Inspection</h3>
+              <p>Displays proposing actor, expected revision, SHA-256 hash, normalized JSON, and field-by-field diff.</p>
+            </div>
+          </article>
+
+          <article class="mfs-shot">
+            <button type="button" class="mfs-shot-btn" id="feat-zoom-ai-exec"
+              data-lightbox-src="../../../assets/images/motion-forge/ai-approval-executed.webp"
+              data-lightbox-title="FDR-05 Approval Queue — Approved &amp; Audited"
+              data-lightbox-alt="Motion Forge AI Proposal Approval Queue showing EXECUTED proposal and Recent AI Audit Log"
+              data-lightbox-caption="Authentic desktop acceptance capture: approved mutation executed atomically and recorded in the AI Audit Log.">
+              <img src="../../../assets/images/motion-forge/ai-approval-executed.webp" alt="Executed AI proposal with Recent AI Audit Log" width="1360" height="840" loading="lazy">
+              <span class="mfs-zoom-pill">Inspect</span>
+            </button>
+            <div class="mfs-shot-caption">
+              <h3>2. Atomic Execution &amp; Audit Log</h3>
+              <p>Approved edits execute on the Unified Command Bus with full undo/redo support and sequence logging.</p>
+            </div>
+          </article>
+
+          <article class="mfs-shot">
+            <button type="button" class="mfs-shot-btn" id="feat-zoom-revisions"
+              data-lightbox-src="../../../assets/images/motion-forge/revisions-panel.webp"
+              data-lightbox-title="Revision Intelligence &amp; Feedback Provenance"
+              data-lightbox-alt="Motion Forge Revisions tab displaying Storage Healthy status, Revision Intelligence scene matching, Batch Correction preview, and Record Feedback form"
+              data-lightbox-caption="Authentic desktop capture: Revision Intelligence, dry-run batch corrections, and Taste Memory feedback provenance.">
+              <img src="../../../assets/images/motion-forge/crop-revisions-panel.png" alt="Zoomed Motion Forge Revision Intelligence panel" width="324" height="720" loading="lazy">
+              <span class="mfs-zoom-pill">Full window</span>
+            </button>
+            <div class="mfs-shot-caption">
+              <h3>3. Taste Memory &amp; Provenance</h3>
+              <p>Human overrides and <code>collab.teach_rule</code> entries persist across sessions while shadow recovery protects <code>.mforge.json</code>.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.7 EXPORT ENGINE -->
+    <section id="export-engine" class="mfs-section" aria-labelledby="export-heading">
+      <div class="mfs-container">
+        <div class="mfs-split mfs-reveal">
+          <div>
+            <div class="mfs-eyebrow">07 &bull; Export Engine</div>
+            <h2 id="export-heading">Packaged LGPLv3 FFmpeg 7.1.6 with hardware &amp; archival codecs.</h2>
+            <p>Motion Forge v0.1.0 bundles shared-library <strong>FFmpeg 7.1.6</strong> built under strict LGPLv3 configuration (<code>--enable-version3 --enable-shared --disable-gpl --disable-nonfree</code>) paired with Direct3D 11 compute detection and 6-bus audio mastering.</p>
+            <ul class="mfs-check-list mfs-mt-16">
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Hardware &amp; OS Encoders:</strong> Intel QuickSync H.264 (<code>h264_qsv</code>), Windows Media Foundation H.264 &amp; HEVC (<code>h264_mf</code>, <code>hevc_mf</code>), and <code>mpeg4</code>.</span></li>
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Mezzanine &amp; Lossless Archival:</strong> Apple ProRes 422 (<code>prores_ks</code> <code>.mov</code>) and lossless archival <code>ffv1</code> (<code>.mkv</code>).</span></li>
+              <li><span class="mfs-check-mark" aria-hidden="true">&#10003;</span><span><strong>Entitlement Resolution Gate:</strong> Free Starter exports up to <strong>720p (1280&times;720)</strong> with watermark; the 30-Minute Pro Trial and Pro Edition unlock up to <strong>4K UHD (2160p)</strong> watermark-free rendering.</span></li>
+            </ul>
+          </div>
+
+          <div class="mfs-shot">
+            <button type="button" class="mfs-shot-btn" id="feat-zoom-export"
+              data-lightbox-src="../../../assets/images/motion-forge/export-workstation.webp"
+              data-lightbox-title="Export Studio — LGPL FFmpeg + 6-Bus Mastering"
+              data-lightbox-alt="Motion Forge Export Studio modal showing Direct3D 11 GPU lock, export profile, H.264 Intel QuickSync selector, custom bitrate, output path, and job status"
+              data-lightbox-caption="Authentic Windows capture of the Export Studio modal.">
+              <img src="../../../assets/images/motion-forge/crop-export-modal.png" alt="Motion Forge Export Studio modal" width="764" height="560" loading="lazy">
+              <span class="mfs-zoom-pill">Full capture</span>
+            </button>
+            <div class="mfs-shot-caption">
+              <h3>Verified Export Workstation</h3>
+              <p>Includes readiness pre-check, retiming mode selection, custom video bitrate override, and render job history.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.8 FEATURE STATUS CLASSIFICATION -->
+    <section id="status-ledger" class="mfs-section mfs-section-alt" aria-labelledby="ledger-heading">
+      <div class="mfs-container">
+        <div class="mfs-section-head mfs-reveal">
+          <div class="mfs-eyebrow">08 &bull; Transparent Engineering Status</div>
+          <h2 id="ledger-heading">Feature status classification ledger.</h2>
+          <p>We never advertise planned capabilities as finished software. Every major subsystem is classified below using four explicit release states.</p>
+        </div>
+
+        <div class="mfs-table-wrap mfs-reveal">
+          <table class="mfs-table" aria-label="Motion Forge feature status classification table">
+            <thead>
+              <tr>
+                <th>Subsystem / Capability</th>
+                <th>Status</th>
+                <th>Verified Engineering Detail</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Rational-Time Multi-Track Timeline &amp; Command Bus</td>
+                <td><span class="mfs-badge mfs-badge-implemented">&#10003; Implemented</span></td>
+                <td>Video, Audio &amp; HTML FX tracks, trim/split/slip/slide/ripple, markers, asset swap, transaction rollback.</td>
+              </tr>
+              <tr>
+                <td>Bundled MCP Server &amp; Loopback Live Bridge</td>
+                <td><span class="mfs-badge mfs-badge-implemented">&#10003; Implemented</span></td>
+                <td><code>motionforge.exe mcp</code> (107 tools, 6 resources), <code>127.0.0.1</code> + <code>X-MF-Token</code> + <code>icacls</code> ACL + SSE events.</td>
+              </tr>
+              <tr>
+                <td>FDR-05 AI Proposal Approval Queue &amp; Shadow Recovery</td>
+                <td><span class="mfs-badge mfs-badge-implemented">&#10003; Implemented</span></td>
+                <td>SHA-256 parameter hash binding, expected revision checks, diff inspection, isolated shadow recovery saves.</td>
+              </tr>
+              <tr>
+                <td>6-Bus 48 kHz Audio DSP, Auto-Duck &amp; REAPER Stems</td>
+                <td><span class="mfs-badge mfs-badge-implemented">&#10003; Implemented</span></td>
+                <td>6 Rust buses, 5 LUFS profiles, true-peak limiter, offline SFX synth, 24-bit WAV stems + <code>.RPP</code> export.</td>
+              </tr>
+              <tr>
+                <td>Native Transitions, Color Looks, 3D LUTs &amp; HTML/RTL Titles</td>
+                <td><span class="mfs-badge mfs-badge-implemented">&#10003; Implemented</span></td>
+                <td>10 A/B transitions, 6 light leaks, 10 color looks, <code>.cube</code> LUTs, Photo Montage, 47&deg; Mirror Reveal, CSP HTML cards.</td>
+              </tr>
+              <tr>
+                <td>Ed25519 Licensing, 30-Min Trial &amp; Windows DPAPI</td>
+                <td><span class="mfs-badge mfs-badge-implemented">&#10003; Implemented</span></td>
+                <td>Firebase Auth, verify-only public key (<code>mf-prod-k1</code>), <code>MFLIC1</code>/<code>MFREV1</code>, 1-day Pro offline lease.</td>
+              </tr>
+              <tr>
+                <td>Windows 64-bit NSIS Installer &amp; Shared FFmpeg 7.1.6 (LGPLv3)</td>
+                <td><span class="mfs-badge mfs-badge-preview">&#9670; Available in Preview</span></td>
+                <td>Unsigned v0.1.0 preview installer available for Windows 10/11; formal external legal counsel review scheduled pre-GA.</td>
+              </tr>
+              <tr>
+                <td>Offline Speech-to-Text (Whisper Integration Hook)</td>
+                <td><span class="mfs-badge mfs-badge-preview">&#9670; Available in Preview</span></td>
+                <td>Supported via external optional <code>whisper-cli.exe</code> + GGML model runtime (not bundled inside the base installer).</td>
+              </tr>
+              <tr>
+                <td>Sustained 60 FPS Full HD Zero-Readback GPU Preview</td>
+                <td><span class="mfs-badge mfs-badge-dev">&#9679; In Development</span></td>
+                <td>Eliminating remaining D3D11 GPU-to-CPU staging readbacks across diverse Windows GPU hardware.</td>
+              </tr>
+              <tr>
+                <td>Native Visual Scene-Cut Helper &amp; Built-In LLM Adapter</td>
+                <td><span class="mfs-badge mfs-badge-dev">&#9679; In Development</span></td>
+                <td>Core currently uses <code>NullOfflineProvider</code>; AI reasoning runs through external connected MCP agents today.</td>
+              </tr>
+              <tr>
+                <td>Authenticode Code-Signed Installer &amp; Auto-Updater</td>
+                <td><span class="mfs-badge mfs-badge-planned">&#9675; Planned</span></td>
+                <td>Planned for public commercial GA following certificate issuance and multi-PC Windows hardware floor QA.</td>
+              </tr>
+              <tr>
+                <td>Automated Online Checkout &amp; Instant License Fulfillment</td>
+                <td><span class="mfs-badge mfs-badge-planned">&#9675; Planned</span></td>
+                <td>Server-verified payment webhook pipeline planned; Pro orders currently use assisted SM Technologies verification.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.9 FEATURE PAGE CTA -->
+    <section class="mfs-section" aria-labelledby="feat-cta-heading">
+      <div class="mfs-container">
+        <div class="mfs-cta-band mfs-reveal">
+          <div class="mfs-eyebrow">Ready to Test on Windows</div>
+          <h2 id="feat-cta-heading">Experience the studio on your own footage.</h2>
+          <p>Download Motion Forge Studio for Windows 10/11 (64-bit), compare Free and Pro capabilities, or speak directly with SM Technologies engineering and sales.</p>
+          <div class="mfs-hero-ctas">
+            <a href="../pricing/index.html#download" class="mfs-btn mfs-btn-primary" id="feat-cta-dl">Download Motion Forge</a>
+            <a href="../pricing/index.html#plans" class="mfs-btn mfs-btn-teal" id="feat-cta-compare">Compare Editions</a>
+            <a href="../pricing/index.html#contact-team" class="mfs-btn mfs-btn-secondary" id="feat-cta-support">Contact Support</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mfs-footer">
+    <div class="mfs-container">
+      <div class="mfs-footer-grid">
+        <div>
+          <a href="../../../index.html" class="mfs-footer-brand">
+            <svg viewBox="0 0 108 108" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="mfsFootGrad2" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#1A3FDB"></stop>
+                  <stop offset="100%" stop-color="#4F46E5"></stop>
+                </linearGradient>
+              </defs>
+              <path fill="url(#mfsFootGrad2)" d="M 54, 20 C 54, 20 33, 25 27, 32 L 27, 58 C 27, 73 40, 83 54, 90 C 68, 83 81, 73 81, 58 L 81, 32 C 75, 25 54, 20 54, 20 Z"></path>
+              <path fill="#FFFFFF" d="M 34, 35 L 42, 35 L 54, 62 L 66, 35 L 74, 35 L 57, 70 C 57, 70 55.5, 73 54, 73 C 52.5, 73 51, 70 51, 70 Z"></path>
+              <path stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M 64, 40 L 68, 45 L 76, 36"></path>
+            </svg>
+            <span>VERISTOCK PRO</span>
+          </a>
+          <p><strong>Motion Forge Studio</strong> &mdash; &ldquo;AI creates. Humans control.&rdquo; Local-first Windows 64-bit creative software engineered by SM Technologies.</p>
+        </div>
+
+        <div>
+          <h3>Motion Forge</h3>
+          <ul>
+            <li><a href="../index.html">Product Overview</a></li>
+            <li><a href="index.html">Features &amp; Technology</a></li>
+            <li><a href="../pricing/index.html">Pricing &amp; Editions</a></li>
+            <li><a href="../pricing/index.html#download">Download for Windows</a></li>
+            <li><a href="../pricing/index.html#requirements">System Requirements</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Ecosystem &amp; Legal</h3>
+          <ul>
+            <li><a href="../../index.html">All SM Technologies Products</a></li>
+            <li><a href="../../../index.html">VeriStock Pro ERP</a></li>
+            <li><a href="../privacy.html">Motion Forge Privacy Policy</a></li>
+            <li><a href="../terms.html">Motion Forge Terms &amp; Licensing</a></li>
+            <li><a href="../../../privacy.html">VeriStock ERP Privacy Policy</a></li>
+            <li><a href="../../../account-deletion/index.html">Account Deletion Portal</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>SM Technologies</h3>
+          <p>Murlidhar Complex, G-2, Mahendra Shah, Bhalej Road, Anand, Gujarat, India</p>
+          <p class="mfs-mt-16">
+            Founder: <a href="tel:+919925811505">+91 99258 11505</a><br>
+            Product Manager: <a href="tel:+919824069400">+91 98240 69400</a><br>
+            Email: <a href="mailto:hasnainrazamemon9@gmail.com">hasnainrazamemon9@gmail.com</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="mfs-footer-bottom">
+        <span>&copy; 2024&ndash;2026 SM Technologies. All Rights Reserved.</span>
+        <span>Windows 10/11 (64-bit) &bull; Built in India</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Dialog -->
+  <div id="mfs-lightbox" class="mfs-lightbox" role="dialog" aria-modal="true" aria-labelledby="mfs-lightbox-title" hidden>
+    <div class="mfs-lightbox-dialog">
+      <div class="mfs-lightbox-top">
+        <span id="mfs-lightbox-title" class="mfs-lightbox-title">Motion Forge Studio Capture</span>
+        <div class="mfs-lightbox-actions">
+          <button type="button" id="mfs-lightbox-prev" class="mfs-lightbox-btn" aria-label="Previous screenshot">&larr;</button>
+          <button type="button" id="mfs-lightbox-next" class="mfs-lightbox-btn" aria-label="Next screenshot">&rarr;</button>
+          <button type="button" id="mfs-lightbox-close" class="mfs-lightbox-btn" aria-label="Close screenshot viewer">&times;</button>
+        </div>
+      </div>
+      <img id="mfs-lightbox-img" class="mfs-lightbox-img" src="../../../assets/images/motion-forge/studio-workspace.webp" alt="Motion Forge screenshot preview" width="1360" height="840">
+      <div id="mfs-lightbox-caption" class="mfs-lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Support -->
+  <div class="mfs-wa-float">
+    <a href="https://wa.me/919925811505?text=Hello%20SM%20Technologies%2C%20I%20have%20a%20question%20about%20Motion%20Forge%20Studio%20features%20and%20MCP%20capabilities." data-mf-href="request-demo" class="mfs-wa-btn" id="feat-float-wa" target="_blank" rel="noopener noreferrer" aria-label="Chat with SM Technologies about Motion Forge on WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path>
+      </svg>
+    </a>
+  </div>
+
+  <script src="../../../assets/js/motion-forge-config.js" defer></script>
+  <script src="../../../assets/js/motion-forge-studio.js" defer></script>
+</body>
+</html>
