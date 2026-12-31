@@ -1,0 +1,28 @@
+{
+  "desktop": {
+    "scores": {
+      "performance": 95,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "fcp": "1.1 s",
+    "lcp": "1.1 s",
+    "cls": "0.004",
+    "tbt": "0 ms",
+    "si": "1.2 s"
+  },
+  "mobile": {
+    "scores": {
+      "performance": 91,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "fcp": "2.6 s",
+    "lcp": "2.9 s",
+    "cls": "0",
+    "tbt": "0 ms",
+    "si": "2.6 s"
+  }
+}

@@ -1,7 +1,7 @@
 /*
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
   VERISTOCK PRO — Multi-Product Hub & Motion Forge Interactivity
-  Pure Vanilla ES6 JS • Zero innerHTML with dynamic data • Honest errors
+  Pure Vanilla ES6 JS • Zero innerHTML • Zero Inline Styles • Strict CSP
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 */
 
@@ -27,16 +27,28 @@
     }
   }
 
-  // Run immediately once script executes (deferred, DOM parsed)
+  // Enable progressive-enhancement reveal class only when JS runs
+  function enableMotionFlag() {
+    if (document.body.classList.contains('mf-cinematic')) {
+      document.body.classList.add('mfc-js');
+    }
+  }
+
   applyDefaultDarkTheme();
+  enableMotionFlag();
 
   document.addEventListener('DOMContentLoaded', () => {
-    // Re-confirm after main.js DOMContentLoaded listener runs
     window.setTimeout(applyDefaultDarkTheme, 0);
     initFaqAccordion();
     initLightbox();
     initEarlyAccessForm();
     initCopyLinkButton();
+    initScrollReveals();
+    initPlayheadProgress();
+    initSubnavSpy();
+    initWorkspaceTour();
+    initCompareSlider();
+    initRoleChips();
   });
 
   /* ── 1. Accessible FAQ Accordion ───────────────────────────────────── */
@@ -130,27 +142,25 @@
   /* ── 3. Honest Early Access Form Handler ───────────────────────────── */
   function showFormAlert(alertEl, type, messageText, includeFallbackLinks) {
     alertEl.className = 'mf-alert ' + type;
-    // Safely clear existing nodes without innerHTML
     while (alertEl.firstChild) {
       alertEl.removeChild(alertEl.firstChild);
     }
 
-    const msgNode = document.createTextNode(messageText);
-    alertEl.appendChild(msgNode);
+    alertEl.appendChild(document.createTextNode(messageText));
 
     if (includeFallbackLinks) {
       alertEl.appendChild(document.createTextNode(' '));
       const waLink = document.createElement('a');
       waLink.setAttribute('href', WHATSAPP_MF_URL);
       waLink.setAttribute('target', '_blank');
-      waLink.setAttribute('rel', 'noopener');
+      waLink.setAttribute('rel', 'noopener noreferrer');
       waLink.textContent = 'Message us on WhatsApp (+91 99258 11505)';
       alertEl.appendChild(waLink);
 
       alertEl.appendChild(document.createTextNode(' or email '));
       const mailLink = document.createElement('a');
-      mailLink.setAttribute('href', 'mailto:smtechie7@gmail.com?subject=Motion%20Forge%20Early%20Access');
-      mailLink.textContent = 'smtechie7@gmail.com';
+      mailLink.setAttribute('href', 'mailto:hasnainrazamemon9@gmail.com?subject=Motion%20Forge%20Early%20Access');
+      mailLink.textContent = 'hasnainrazamemon9@gmail.com';
       alertEl.appendChild(mailLink);
       alertEl.appendChild(document.createTextNode('.'));
     }
@@ -171,7 +181,6 @@
       event.preventDefault();
       alertEl.hidden = true;
 
-      // Honeypot bot guard
       const honey = form.querySelector('input[name="_honey"]');
       if (honey && honey.value.trim() !== '') {
         return;
@@ -180,6 +189,7 @@
       const name = (document.getElementById('mf-name')?.value || '').trim();
       const email = (document.getElementById('mf-email')?.value || '').trim();
       const whatsapp = (document.getElementById('mf-whatsapp')?.value || '').trim();
+      const role = (document.getElementById('mf-role-input')?.value || '').trim();
       const usage = (document.getElementById('mf-usage')?.value || '').trim();
       const consent = Boolean(document.getElementById('mf-consent')?.checked);
 
@@ -222,6 +232,7 @@
             name: name,
             email: email,
             whatsapp: whatsapp || 'Not provided',
+            creator_role: role || 'Not specified',
             intended_usage: usage || 'Not provided',
             privacy_consent: 'ACCEPTED',
             source_url: CANONICAL_MF_URL,
@@ -249,6 +260,9 @@
             false
           );
           form.reset();
+          document.querySelectorAll('.mfc-role-chip').forEach((chip) => {
+            chip.setAttribute('aria-pressed', 'false');
+          });
         } else {
           const statusDetail = response.ok ? 'unexpected server response' : 'HTTP ' + response.status;
           showFormAlert(
@@ -272,7 +286,7 @@
     });
   }
 
-  /* ── 4. Copy Canonical URL (QR / Social Share Utility) ─────────────── */
+  /* ── 4. Copy Canonical URL ─────────────────────────────────────────── */
   function initCopyLinkButton() {
     const btn = document.getElementById('mf-copy-link-btn');
     const status = document.getElementById('mf-copy-status');
@@ -292,6 +306,162 @@
       window.setTimeout(() => {
         status.textContent = '';
       }, 4500);
+    });
+  }
+
+  /* ── 5. Progressive-Enhancement Scroll Reveals ─────────────────────── */
+  function initScrollReveals() {
+    const els = Array.from(document.querySelectorAll('.mfc-reveal'));
+    if (!els.length) return;
+
+    const prefersReduced =
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced || !('IntersectionObserver' in window)) {
+      els.forEach((el) => el.classList.add('is-visible'));
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
+    );
+
+    els.forEach((el) => observer.observe(el));
+  }
+
+  /* ── 6. Timeline Playhead Scroll Progress (Zero Inline Styles) ─────── */
+  function initPlayheadProgress() {
+    const bar = document.getElementById('mfc-playhead-bar');
+    if (!bar) return;
+
+    // Skip JS fallback when native CSS scroll-driven animations are supported
+    if (window.CSS && CSS.supports && CSS.supports('animation-timeline', 'scroll()')) {
+      return;
+    }
+
+    let ticking = false;
+    function update() {
+      const top = window.scrollY || document.documentElement.scrollTop;
+      const total = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const pct = total > 0 ? Math.min(100, Math.max(0, Math.round((top / total) * 20) * 5)) : 0;
+      bar.setAttribute('data-pct', String(pct));
+      ticking = false;
+    }
+
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (!ticking) {
+          window.requestAnimationFrame(update);
+          ticking = true;
+        }
+      },
+      { passive: true }
+    );
+    update();
+  }
+
+  /* ── 7. Sticky Sub-Nav Active Chapter Highlight ────────────────────── */
+  function initSubnavSpy() {
+    const links = Array.from(document.querySelectorAll('.mfc-subnav-link'));
+    if (!links.length || !('IntersectionObserver' in window)) return;
+
+    const map = new Map();
+    links.forEach((link) => {
+      link.addEventListener('click', () => {
+        links.forEach((l) => l.classList.remove('is-active'));
+        link.classList.add('is-active');
+      });
+      const href = link.getAttribute('href') || '';
+      if (href.startsWith('#')) {
+        const target = document.getElementById(href.slice(1));
+        if (target) map.set(target, link);
+      }
+    });
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const activeLink = map.get(entry.target);
+            if (!activeLink) return;
+            links.forEach((l) => l.classList.remove('is-active'));
+            activeLink.classList.add('is-active');
+          }
+        });
+      },
+      { threshold: 0.2, rootMargin: '-120px 0px -55% 0px' }
+    );
+
+    map.forEach((_, section) => observer.observe(section));
+  }
+
+  /* ── 8. Chapter 03 Sticky Workspace Tour Switcher ──────────────────── */
+  function initWorkspaceTour() {
+    const buttons = Array.from(document.querySelectorAll('.mfc-tour-step'));
+    const panes = Array.from(document.querySelectorAll('.mfc-tour-pane'));
+    if (!buttons.length || !panes.length) return;
+
+    function activate(stepId) {
+      buttons.forEach((btn) => {
+        const match = btn.getAttribute('data-tour') === stepId;
+        btn.classList.toggle('is-active', match);
+        btn.setAttribute('aria-pressed', String(match));
+      });
+      panes.forEach((pane) => {
+        const match = pane.getAttribute('data-tour-pane') === stepId;
+        pane.classList.toggle('is-active', match);
+      });
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-tour');
+        if (id) activate(id);
+      });
+    });
+  }
+
+  /* ── 9. Accessible Before/After Color Look Comparison Slider ───────── */
+  function initCompareSlider() {
+    const range = document.getElementById('mfc-compare-range');
+    const stage = document.getElementById('mfc-compare-stage');
+    const readout = document.getElementById('mfc-compare-readout');
+    if (!range || !stage) return;
+
+    range.addEventListener('input', () => {
+      const snapped = Math.min(90, Math.max(10, Math.round(Number(range.value) / 10) * 10));
+      stage.setAttribute('data-split', String(snapped));
+      if (readout) {
+        readout.textContent = 'Preview split: ' + snapped + '% graded';
+      }
+    });
+  }
+
+  /* ── 10. Early Access Creator Role Chips ───────────────────────────── */
+  function initRoleChips() {
+    const chips = Array.from(document.querySelectorAll('.mfc-role-chip'));
+    const hiddenInput = document.getElementById('mf-role-input');
+    if (!chips.length || !hiddenInput) return;
+
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const isSelected = chip.getAttribute('aria-pressed') === 'true';
+        chips.forEach((c) => c.setAttribute('aria-pressed', 'false'));
+        if (isSelected) {
+          hiddenInput.value = '';
+        } else {
+          chip.setAttribute('aria-pressed', 'true');
+          hiddenInput.value = chip.getAttribute('data-role') || chip.textContent.trim();
+        }
+      });
     });
   }
 })();

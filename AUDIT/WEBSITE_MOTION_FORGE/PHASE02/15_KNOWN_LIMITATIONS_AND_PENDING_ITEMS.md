@@ -1,0 +1,11 @@
+# 15 — Known Limitations & Pending Items
+
+1. **Populated Desktop Screenshots Pending (Stage 04 Gap):** `studio-workspace.webp` and its 4 zoomed crops come from the clean empty-project baseline capture (`0.00 s`, `0 loaded`). Populated timeline (with clips/waveforms/preview frame), `AiAgentConnectModal`, `AudioMixerPanel`, `Effects/Transitions/Titles`, `ExportWorkstation`, and `RevisionIntelligencePanel` screenshots should be captured from a sample project once Founder wants the next visual upgrade.
+2. **Optional Real Demo Video:** A genuine 30–60s screen recording of Antigravity driving Motion Forge over MCP is not yet recorded; zero simulated video was substituted.
+3. **Lighthouse CLI Not Installed:** Real Chrome CDP Core Web Vitals (`FCP`, `LCP`, `CLS`, `transferBytes`, `DOM nodes`) were measured directly, while Lighthouse 0–100 category scores require running `npx lighthouse` or Chrome DevTools manually on the Founder's machine / post-deploy.
+4. **Live FormSubmit Delivery:** Intentionally aborted during automated QA to prevent spamming `smtechie7@gmail.com`. Run one manual test submission after deployment.
+5. **Cloudflare Production Checks Pending Deployment:** `_headers` live response verification, `www.` → apex `veristockpro.com` 301 redirect check, and live WhatsApp OG card preview must occur after Founder deploys.
+6. **Formal External Legal Counsel Review:** Packaging of FFmpeg 7.1.6 (LGPLv3) is implemented in `v0.1.0`, while formal external legal counsel review of MPL-2.0 crates, third-party notices, and final commercial EULA remains open before public commercial release.
+7. **Authenticode Code Signing & Multi-PC QA:** `v0.1.0` remains an unsigned Level 1 internal preview build (`Minimum Hardware Floor: TBD`); direct public download remains disabled.
+8. **Pre-Existing Homepage `375px` Hero Top Offset (`P2-R02`):** Preserving the existing fixed header & announcement bar height keeps `"Run Your Business."` slightly tucked at the very top edge on `375px` initial load — consider a separate tiny homepage mobile `padding-top` tweak if desired by Founder.
+9. **Local Desktop AI Features Outside Website Scope:** Built-in in-app LLM chat (`NullOfflineProvider`) and native visual scene-cut detection remain future desktop repository enhancements (`Stage 06`).

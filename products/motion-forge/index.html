@@ -3,23 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Meet Motion Forge — a Windows 64-bit desktop video editing environment connecting AI agents with human creative control through structured commands and approval-gated workflows.">
-  <meta name="keywords" content="Motion Forge, desktop video editor, AI human collaboration, approval gated AI editing, Veristock Pro, SM Technologies, Windows video editor">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none';">
+  <meta name="description" content="Meet Motion Forge — a Windows 64-bit desktop video editing environment connecting MCP AI agents with human creative control through structured commands, 6-bus audio DSP, FFmpeg 7.1.6 LGPLv3, and approval-gated workflows.">
+  <meta name="keywords" content="Motion Forge, desktop video editor, MCP AI video editor, approval gated AI editing, Windows video editor, Veristock Pro, SM Technologies">
   <meta name="author" content="SM Technologies">
-  <meta name="theme-color" content="#07090F">
+  <meta name="theme-color" content="#0A0C10">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://veristockpro.com/products/motion-forge/">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap">
 
-  <!-- Open Graph (Instagram / WhatsApp / LinkedIn / Facebook) -->
+  <!-- Open Graph (WhatsApp / Instagram / LinkedIn / Facebook) -->
   <meta property="og:title" content="Meet Motion Forge. AI creates. Humans control.">
-  <meta property="og:description" content="A desktop video editing environment connecting AI agents with human approval and creative control. Built for Windows 64-bit by SM Technologies under Veristock Pro.">
+  <meta property="og:description" content="Windows 64-bit desktop video editing environment connecting MCP AI agents with human approval and creative control. Built by SM Technologies under Veristock Pro.">
   <meta property="og:image" content="https://veristockpro.com/assets/images/motion-forge/motion-forge-og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Motion Forge — AI creates. Humans control. Desktop video editing environment screenshot">
+  <meta property="og:image:alt" content="Motion Forge — AI creates. Humans control. Desktop video editing environment">
   <meta property="og:url" content="https://veristockpro.com/products/motion-forge/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Veristock Pro">
@@ -27,39 +29,104 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Meet Motion Forge. AI creates. Humans control.">
-  <meta name="twitter:description" content="Desktop video editing environment connecting AI agents with human approval and creative control.">
+  <meta name="twitter:description" content="Desktop video editing environment connecting MCP AI agents with human approval and creative control.">
   <meta name="twitter:image" content="https://veristockpro.com/assets/images/motion-forge/motion-forge-og.png">
 
   <title>Motion Forge — AI Creates. Humans Control. | Desktop Video Editor by VERISTOCK PRO</title>
 
   <link rel="stylesheet" href="../../assets/css/style.css">
   <link rel="stylesheet" href="../../assets/css/motion-forge.css">
+  <link rel="stylesheet" href="../../assets/css/motion-forge-cinematic.css">
   <link rel="icon" type="image/svg+xml" href="../../assets/images/logo.svg">
 
-  <!-- Schema.org: SoftwareApplication (no fabricated ratings, reviews, or prices) -->
+  <!-- Schema.org: SoftwareApplication (honest, no fabricated ratings or prices) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Motion Forge",
-    "operatingSystem": "Windows 64-bit",
+    "operatingSystem": "Windows 10/11 64-bit",
+    "softwareVersion": "0.1.0",
     "applicationCategory": "MultimediaApplication",
     "applicationSubCategory": "Video Editor",
-    "description": "A desktop video editing environment connecting AI agents with human creative control through structured editing commands, revision tracking, and approval-gated workflows.",
+    "description": "A local-first Windows 64-bit desktop video editing environment connecting MCP-compatible AI agents with human creative control through 107 structured commands, 6-bus audio DSP, and approval-gated workflows.",
     "url": "https://veristockpro.com/products/motion-forge/",
     "image": "https://veristockpro.com/assets/images/motion-forge/motion-forge-og.png",
-    "screenshot": "https://veristockpro.com/assets/images/motion-forge/studio-workspace.png",
+    "screenshot": "https://veristockpro.com/assets/images/motion-forge/studio-workspace.webp",
     "author": {
       "@type": "Organization",
       "name": "SM Technologies",
-      "email": "smtechie7@gmail.com",
-      "url": "https://veristockpro.com"
+      "email": "hasnainrazamemon9@gmail.com",
+      "telephone": "+91-99258-11505",
+      "url": "https://veristockpro.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Murlidhar Complex, G-2, Mahendra Shah, Bhalej Road",
+        "addressLocality": "Anand",
+        "addressRegion": "Gujarat",
+        "addressCountry": "IN"
+      }
     }
   }
   </script>
+
+  <!-- Schema.org: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Which AI agents can connect to Motion Forge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Motion Forge ships a bundled zero-dependency Model Context Protocol (MCP 2024-11-05) stdio server (motionforge.exe mcp). External MCP-compatible agents such as Antigravity, Claude Desktop, and Cursor can connect to the local desktop app over a secured loopback Live Bridge when enabled by the user."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can an AI agent change or save my project without my permission?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Sensitive and mutating operations require explicit human review in the AI Proposal Approval Queue (ai.propose, ai.approve, ai.execute), bound to the canonical parameter SHA-256 hash and expected project revision. Unapproved AI mutations are isolated in shadow recovery."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What FFmpeg version and export codecs are packaged?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The v0.1.0 internal release packages FFmpeg 7.1.6 built with shared LGPLv3 configuration (--enable-version3 --enable-shared --disable-gpl --disable-nonfree). Export options include H.264 Intel QuickSync, H.264/HEVC Windows Media Foundation, MPEG-4, Apple ProRes 422 (.mov), and FFV1 lossless archival (.mkv)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Motion Forge upload my raw videos to the cloud?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Decoding, timeline editing, audio mixing, previewing, and exports run locally on your Windows PC. Only account authentication identity and a hashed device ID are transmitted for licensing and revocation verification."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where can I download Motion Forge right now?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can download MotionForge_Setup.exe from the official SM Technologies Google Drive link in the Get Motion Forge section of this page. The current internal preview / early-access Windows installer is not claimed to be digitally signed; Windows may show a security warning before running."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
-<body class="mf-page dark">
+<body class="mf-page mf-cinematic dark">
   <a href="#main-content" class="mf-skip-link">Skip to main content</a>
+
+  <!-- Timeline Playhead Scroll Progress Hairline -->
+  <div id="mfc-playhead-bar" class="mfc-playhead-bar" data-pct="0" aria-hidden="true">
+    <div class="mfc-playhead-fill"></div>
+  </div>
 
   <!-- Header -->
   <header class="mf-header">
@@ -113,7 +180,7 @@
             <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
           </svg>
         </button>
-        <a href="#early-access" class="mf-btn mf-btn-primary mf-btn-sm">Join Early Access</a>
+        <a href="#early-access" class="mf-btn mf-btn-primary mf-btn-sm">Request Early Access</a>
       </div>
 
       <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
@@ -127,8 +194,8 @@
   </header>
 
   <main id="main-content">
-    <!-- SECTION 1 — HERO -->
-    <section class="mf-hero" aria-labelledby="mf-hero-heading">
+    <!-- CHAPTER 01 — CINEMATIC HERO -->
+    <section id="hero" class="mfc-hero" aria-labelledby="mf-hero-heading">
       <div class="mf-container">
         <nav class="mf-breadcrumb" aria-label="Breadcrumb">
           <a href="../../index.html">Home</a>
@@ -138,185 +205,776 @@
           <span>Motion Forge</span>
         </nav>
 
-        <div class="mf-hero-grid">
-          <div>
-            <div class="mf-eyebrow">
-              <span class="mf-eyebrow-dot" aria-hidden="true"></span>
-              <span>VERISTOCK PRO &bull; Motion Forge</span>
-            </div>
-            <h1 id="mf-hero-heading" class="mf-hero-title">
-              AI creates.<br>
-              <span class="mf-hero-gradient">Humans control.</span>
-            </h1>
-            <p class="mf-hero-sub">
-              Meet Motion Forge &mdash; a desktop editing environment connecting AI agents with human creative control.
-            </p>
-            <div class="mf-btn-row">
-              <a href="https://wa.me/919925811505?text=Hello%2C%20I%20am%20interested%20in%20purchasing%20Motion%20Forge.%20Please%20share%20the%20current%20commercial%20offer%2C%20installation%20requirements%20and%20payment%20instructions." class="mf-btn mf-btn-whatsapp" target="_blank" rel="noopener">Buy Motion Forge</a>
-              <a href="#features" class="mf-btn mf-btn-primary">Explore Features</a>
-              <a href="https://wa.me/919925811505?text=Hello%2C%20I%20would%20like%20to%20request%20a%20walkthrough%20or%20demo%20of%20Motion%20Forge%20before%20purchasing." class="mf-btn mf-btn-secondary" target="_blank" rel="noopener">Request Demo</a>
-            </div>
-            <div class="mf-hero-meta" aria-label="Product status notes">
-              <span><strong>Platform:</strong> Windows 10/11 64-bit</span>
-              <span><strong>Sales &amp; Support:</strong> WhatsApp (+91 99258 11505)</span>
-              <span><strong>Public installer:</strong> Contact for Early Access</span>
-            </div>
+        <div class="mfc-hero-center">
+          <div class="mf-eyebrow">
+            <span class="mf-eyebrow-dot" aria-hidden="true"></span>
+            <span>MOTION FORGE STUDIO v0.1.0</span>
           </div>
+          <h1 id="mf-hero-heading" class="mfc-hero-title">
+            AI creates.<br>
+            <span class="mf-hero-gradient">Humans control.</span>
+          </h1>
+          <p class="mfc-hero-sub">
+            A local-first Windows desktop video editing environment where MCP-compatible AI agents prepare, organize, and propose structured timeline edits &mdash; while you retain approval and creative control.
+          </p>
+          <div class="mfc-hero-ctas">
+            <a href="#ai-workflow" class="mf-btn mf-btn-primary" id="mf-hero-cta-primary">See AI Workflow &darr;</a>
+            <a href="#early-access" class="mf-btn mf-btn-secondary" id="mf-hero-cta-secondary">Request Early Access / Demo</a>
+          </div>
+          <div class="mfc-hero-meta" aria-label="Product status notes">
+            <span>Windows 10/11 64-bit</span>
+            <span>&bull;</span>
+            <span>Internal Preview &mdash; Access by Approval</span>
+            <span>&bull;</span>
+            <span>Commercial Pricing TBA</span>
+          </div>
+        </div>
 
-          <div class="mf-window">
-            <div class="mf-window-bar">
-              <span class="mf-win-dot mf-win-dot-r" aria-hidden="true"></span>
-              <span class="mf-win-dot mf-win-dot-y" aria-hidden="true"></span>
-              <span class="mf-win-dot mf-win-dot-g" aria-hidden="true"></span>
-              <span class="mf-win-title">Motion Forge Desktop Studio &mdash; Debug Build Capture</span>
+        <div class="mfc-hero-stage">
+          <div class="mfc-win-frame">
+            <div class="mfc-win-bar" aria-hidden="true">
+              <div class="mfc-win-left">
+                <img src="../../assets/images/motion-forge/motion-forge-logo.svg" alt="" width="16" height="16">
+                <span class="mfc-win-title">MotionForge Studio &mdash; Windows 64-bit Desktop Environment</span>
+              </div>
+              <span class="mfc-win-controls">&minus;&nbsp;&nbsp;&#9633;&nbsp;&nbsp;&times;</span>
             </div>
-            <img src="../../assets/images/motion-forge/studio-workspace.png" alt="Real Motion Forge desktop studio workspace showing timeline tracks, preview monitor, inspector panel, and account status" width="1280" height="720">
-            <div class="mf-window-caption">
-              <span>Real desktop capture &mdash; Windows 64-bit studio UI</span>
-              <span>No mockups or fabricated screens</span>
+            <img class="mfc-win-img" src="../../assets/images/motion-forge/studio-workspace.webp" alt="Real Motion Forge Studio desktop workspace on Windows showing Media Bin, Preview Monitor, multi-track timeline, Project Inspector, and Storage Cache telemetry" width="1360" height="840" fetchpriority="high" decoding="async">
+            <div class="mfc-win-footer">
+              <span class="mfc-win-badge">Actual Windows Desktop Capture</span>
+              <span>Clean workspace baseline &bull; Populated timeline capture pending next release kit</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2 — WHAT IS MOTION FORGE? -->
-    <section id="what-is" class="mf-section mf-section-alt" aria-labelledby="what-is-heading">
+    <!-- Sticky Timeline Chapter Sub-Nav -->
+    <nav class="mfc-subnav" aria-label="Chapter Navigation">
+      <div class="mfc-subnav-inner">
+        <span class="mfc-subnav-label">Timeline</span>
+        <a href="#future-editing" class="mfc-subnav-link">Overview</a>
+        <a href="#workspace-tour" class="mfc-subnav-link">Workspace</a>
+        <a href="#ai-workflow" class="mfc-subnav-link">AI Workflow</a>
+        <a href="#timeline-control" class="mfc-subnav-link">Timeline</a>
+        <a href="#vfx-titles" class="mfc-subnav-link">VFX &amp; Color</a>
+        <a href="#audio-dsp" class="mfc-subnav-link">Audio DSP</a>
+        <a href="#architecture" class="mfc-subnav-link">Architecture</a>
+        <a href="#plans" class="mfc-subnav-link">Plans</a>
+        <a href="#download" class="mfc-subnav-link">Download</a>
+        <a href="#team" class="mfc-subnav-link">Team</a>
+        <a href="#faq" class="mfc-subnav-link">FAQ</a>
+        <a href="#early-access" class="mfc-subnav-link">Early Access</a>
+      </div>
+    </nav>
+
+    <!-- CHAPTER 02 — FUTURE OF VIDEO EDITING -->
+    <section id="future-editing" class="mfc-chapter mfc-chapter-alt" aria-labelledby="ch02-heading">
       <div class="mf-container">
-        <div class="mf-section-head">
-          <div class="mf-eyebrow">
-            <span class="mf-eyebrow-dot" aria-hidden="true"></span>
-            <span>What is Motion Forge?</span>
+        <div class="mfc-ch-head mfc-ch-head-center mfc-reveal">
+          <span class="mfc-ch-tag">Chapter 02 &bull; The Shift</span>
+          <h2 id="ch02-heading">Editing shouldn&rsquo;t be all manual clicks or blind automation.</h2>
+        </div>
+
+        <p class="mfc-statement mfc-reveal">
+          <span class="mfc-statement-dim">Traditional editors make you assemble every track by hand.</span>
+          Black-box AI tools overwrite your cut without asking.
+          <span class="mfc-statement-hi">Motion Forge puts human judgment and structured AI agents on one timeline.</span>
+        </p>
+
+        <div class="mf-contrast-box mfc-reveal">
+          <div>
+            <h3>What Motion Forge IS</h3>
+            <ul class="mf-list">
+              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>A local-first Windows desktop NLE built with Tauri v2, React 19, and a 7-crate Rust media engine.</span></li>
+              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>An MCP-ready creative studio letting external AI agents inspect and propose edits while humans approve sensitive actions.</span></li>
+              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>Backed by Ed25519 verify-only licensing, Windows DPAPI storage, and packaged FFmpeg 7.1.6 (LGPLv3).</span></li>
+            </ul>
           </div>
-          <h2 id="what-is-heading">Built for collaborative editing &mdash; not black-box automation.</h2>
-          <p>Motion Forge is a local-first desktop video editor where human editors and connected AI agents operate on the same structured timeline, with explicit approval boundaries protecting your project.</p>
+          <div>
+            <h3>What Motion Forge is NOT</h3>
+            <ul class="mf-list">
+              <li><span class="mf-cross" aria-hidden="true">&times;</span><span>Not a one-click cloud AI generator that silently replaces editorial judgment.</span></li>
+              <li><span class="mf-cross" aria-hidden="true">&times;</span><span>Not a website that remotely connects to or controls your local computer.</span></li>
+              <li><span class="mf-cross" aria-hidden="true">&times;</span><span>Not yet a public commercial installer &mdash; v0.1.0 is an unsigned Internal Preview by approval.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="mfc-timecode-divider" aria-hidden="true">
+      <div class="mfc-timecode-inner">
+        <span>00:00:12:00</span>
+        <span>CH 03 &mdash; WORKSPACE</span>
+        <span>24 FPS &bull; REC.709</span>
+      </div>
+    </div>
+
+    <!-- CHAPTER 03 — STICKY WORKSPACE TOUR -->
+    <section id="workspace-tour" class="mfc-chapter" aria-labelledby="ch03-heading">
+      <div class="mf-container">
+        <div class="mfc-ch-head mfc-reveal">
+          <span class="mfc-ch-tag">Chapter 03 &bull; One Workspace. Multiple Tracks.</span>
+          <h2 id="ch03-heading">Every editing discipline in one focused dark studio.</h2>
+          <p>Select a workspace zone to inspect the corresponding zoomed panel from the real Windows desktop build.</p>
         </div>
 
-        <div class="mf-grid-4">
-          <article class="mf-card">
-            <div class="mf-card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3m0 14v3M4.93 4.93l2.12 2.12m9.9 9.9 2.12 2.12M2 12h3m14 0h3M4.93 19.07l2.12-2.12m9.9-9.9 2.12-2.12"></path></svg>
+        <div class="mfc-tour-grid">
+          <div class="mfc-tour-steps" role="group" aria-label="Workspace zones">
+            <button type="button" class="mfc-tour-step is-active" data-tour="bin" aria-pressed="true">
+              <span class="mfc-tour-step-num">01 / MEDIA &amp; CREATIVE BIN</span>
+              <h3>Media, Audio, Titles, Transitions &amp; Effects</h3>
+              <p>Unified left bin for importing video/audio/image assets, generating color plates, verifying disk links, and accessing built-in effects, titles, and native transitions.</p>
+            </button>
+
+            <button type="button" class="mfc-tour-step" data-tour="player" aria-pressed="false">
+              <span class="mfc-tour-step-num">02 / PREVIEW MONITOR</span>
+              <h3>Proxy-Aware Player, Guides &amp; Scopes</h3>
+              <p>Switch playback resolution (<code>1/2</code>, <code>Auto</code>), toggle Proxy/Original playback, frame guides, scopes, pop-out player, and hybrid preview frame caching.</p>
+            </button>
+
+            <button type="button" class="mfc-tour-step" data-tour="timeline" aria-pressed="false">
+              <span class="mfc-tour-step-num">03 / MULTI-TRACK TIMELINE</span>
+              <h3>Video, Audio &amp; Sandboxed HTML VFX Tracks</h3>
+              <p>Rational-time multi-track timeline with dedicated <code>FX</code> HTML overlay track, <code>Video</code> and <code>Audio</code> lanes, tool toolbar, undo/redo, markers, and live AI bridge status badge.</p>
+            </button>
+
+            <button type="button" class="mfc-tour-step" data-tour="inspector" aria-pressed="false">
+              <span class="mfc-tour-step-num">04 / INSPECTOR &amp; CACHE TELEMETRY</span>
+              <h3>Project Specs, Revisions &amp; Scratch Control</h3>
+              <p>Right inspector houses Project, Media, and Revisions tabs alongside real-time free disk, cache usage, preview hit ratio, decoder counts, and one-click cache cleanup.</p>
+            </button>
+          </div>
+
+          <div class="mfc-tour-sticky">
+            <div class="mfc-tour-viewport">
+              <div class="mfc-tour-pane is-active" data-tour-pane="bin">
+                <img src="../../assets/images/motion-forge/crop-media-bin.webp" alt="Zoomed crop of Motion Forge Media Bin panel showing tabs for Media, Audio, Titles, Transitions, Effects, Color Plates, and Verify Links" width="495" height="380" loading="lazy">
+                <div class="mfc-tour-caption">
+                  <span>Left Bin &bull; Real crop from Windows Studio capture</span>
+                  <span class="mf-status mf-status-implemented">IMPLEMENTED</span>
+                </div>
+              </div>
+
+              <div class="mfc-tour-pane" data-tour-pane="player">
+                <img src="../../assets/images/motion-forge/crop-preview-player.webp" alt="Zoomed crop of Motion Forge Preview Monitor showing resolution selector, Proxy toggle, Guides, Scope, Popout, Cache, and playback controls" width="545" height="380" loading="lazy">
+                <div class="mfc-tour-caption">
+                  <span>Preview Monitor &bull; Real crop from Windows Studio capture</span>
+                  <span class="mf-status mf-status-implemented">IMPLEMENTED</span>
+                </div>
+              </div>
+
+              <div class="mfc-tour-pane" data-tour-pane="timeline">
+                <img src="../../assets/images/motion-forge/crop-timeline-toolbar.webp" alt="Zoomed crop of Motion Forge Multi-Track Timeline showing toolbar, Live Bridge Ready indicator, AI Auto-Follow toggle, and FX, Video 1, and Audio 1 tracks" width="1040" height="396" loading="lazy">
+                <div class="mfc-tour-caption">
+                  <span>Timeline Toolbar &amp; Tracks &bull; Real crop from Windows Studio capture</span>
+                  <span class="mf-status mf-status-implemented">IMPLEMENTED</span>
+                </div>
+              </div>
+
+              <div class="mfc-tour-pane" data-tour-pane="inspector">
+                <img src="../../assets/images/motion-forge/crop-inspector-cache.webp" alt="Zoomed crop of Motion Forge Project Inspector and Storage Cache telemetry showing resolution, framerate, color space, cache budget, and Clean Cache button" width="320" height="770" loading="lazy">
+                <div class="mfc-tour-caption">
+                  <span>Inspector &amp; Telemetry &bull; Real crop from Windows Studio capture</span>
+                  <span class="mf-status mf-status-implemented">IMPLEMENTED</span>
+                </div>
+              </div>
             </div>
-            <h3>AI Agent Collaboration</h3>
-            <p>External AI agents connect via structured IPC/LiveBridge commands rather than guessing screen coordinates or rewriting raw project files blindly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="mfc-timecode-divider" aria-hidden="true">
+      <div class="mfc-timecode-inner">
+        <span>00:00:34:12</span>
+        <span>CH 04 &mdash; MEDIA INTELLIGENCE</span>
+        <span>FFPROBE &bull; PROXIES</span>
+      </div>
+    </div>
+
+    <!-- CHAPTER 04 — INTELLIGENT MEDIA ORGANIZATION -->
+    <section id="media-org" class="mfc-chapter mfc-chapter-alt" aria-labelledby="ch04-heading">
+      <div class="mf-container">
+        <div class="mfc-split mfc-reveal">
+          <div>
+            <span class="mfc-ch-tag">Chapter 04 &bull; Intelligent Media Organization</span>
+            <h2 id="ch04-heading">Turn scattered raw files into verified, timeline-ready assets.</h2>
+            <p>Motion Forge probes media locally via FFprobe (<code>media.import</code> &amp; <code>media.verify</code>), tracks codecs, frame rates, and disk status, builds lightweight playback proxies, and supports structured shot-list manifest imports (<code>project.import_timeline</code>).</p>
+            <div class="mfc-chip-cloud">
+              <span class="mfc-spec-chip">FFprobe Inspection</span>
+              <span class="mfc-spec-chip">Proxy Generation</span>
+              <span class="mfc-spec-chip">Link Verification</span>
+              <span class="mfc-spec-chip">Synthetic Color Plates</span>
+              <span class="mfc-spec-chip">Manifest Import</span>
+              <span class="mfc-spec-chip">Semantic Text Index</span>
+            </div>
+            <div class="mfc-pending-note">
+              <strong>Accuracy Note:</strong> Offline speech-to-text (Whisper) requires an optional external <code>whisper-cli.exe</code> + GGML model (not bundled in the installer). Automated visual shot/scene recognition requires an external vision-capable AI agent.
+            </div>
+          </div>
+
+          <div class="mfc-bento-card">
+            <h3>What Happens on Import</h3>
+            <ul class="mf-list">
+              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span><strong>Non-destructive indexing:</strong> Source footage stays on your drive; Motion Forge never moves or uploads raw video clips.</span></li>
+              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span><strong>Broken-link safety:</strong> <code>Verify Links</code> checks every referenced file on disk before playback or export.</span></li>
+              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span><strong>AI-ready metadata:</strong> Connected MCP agents read <code>inspect.media</code> &amp; <code>semantic.index</code> to match edits against scenes and transcripts.</span></li>
+              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span><strong>Batch manifests:</strong> <code>director.compile</code> &amp; <code>project.import_timeline</code> convert verified shot maps and audio stems into draft timelines.</span></li>
+            </ul>
+            <div class="mf-btn-row mf-mt-8">
+              <span class="mf-status mf-status-implemented">IMPLEMENTED</span>
+              <span class="mf-status mf-status-planned">Optional Whisper Runtime</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="mfc-timecode-divider" aria-hidden="true">
+      <div class="mfc-timecode-inner">
+        <span>00:01:02:18</span>
+        <span>CH 05 &mdash; AI AGENT WORKFLOW</span>
+        <span>MCP 2024-11-05 &bull; FDR-05</span>
+      </div>
+    </div>
+
+    <!-- CHAPTER 05 — INTERACTIVE AI AGENT WORKFLOW SIMULATION -->
+    <section id="ai-workflow" class="mfc-chapter" aria-labelledby="ch05-heading">
+      <div class="mf-container">
+        <div class="mfc-ch-head mfc-ch-head-center mfc-reveal">
+          <span class="mfc-ch-tag">Chapter 05 &bull; AI Agent Collaboration</span>
+          <h2 id="ch05-heading">Watch an AI agent prepare the cut &mdash; while you hold the final click.</h2>
+          <p>Motion Forge ships a real, bundled zero-dependency <strong>MCP stdio server</strong> (<code>motionforge.exe mcp</code>) exposing <strong>107 structured tools</strong> and <strong>6 live resources</strong> over a secured loopback Live Bridge with Server-Sent Events (<code>GET /events</code>). Step through the workflow simulation below.</p>
+        </div>
+
+        <!-- Interactive Browser Simulation -->
+        <div id="mfd-demo" class="mfd-shell mfc-reveal" data-step="1" data-decision="pending" data-refined="false" role="region" aria-label="Interactive AI Agent Workflow Simulation">
+          <div class="mfd-topbar">
+            <span class="mfd-sim-badge">Interactive Workflow Simulation &bull; Mirrors Real MCP + Approval Queue Architecture</span>
+            <div class="mfd-controls">
+              <button type="button" id="mfd-play-btn" class="mfd-btn mfd-btn-teal">Play Walkthrough</button>
+              <button type="button" id="mfd-prev-btn" class="mfd-btn">Prev</button>
+              <button type="button" id="mfd-next-btn" class="mfd-btn">Next</button>
+              <button type="button" id="mfd-reset-btn" class="mfd-btn">Reset</button>
+            </div>
+          </div>
+
+          <div class="mfd-stepper" role="tablist" aria-label="Workflow steps">
+            <button type="button" class="mfd-step-tab" role="tab" aria-selected="true" data-state="active"><strong>01</strong><span>Instruction</span></button>
+            <button type="button" class="mfd-step-tab" role="tab" aria-selected="false" data-state="idle"><strong>02</strong><span>MCP Inspect</span></button>
+            <button type="button" class="mfd-step-tab" role="tab" aria-selected="false" data-state="idle"><strong>03</strong><span>Organize</span></button>
+            <button type="button" class="mfd-step-tab" role="tab" aria-selected="false" data-state="idle"><strong>04</strong><span>Plan Tracks</span></button>
+            <button type="button" class="mfd-step-tab" role="tab" aria-selected="false" data-state="idle"><strong>05</strong><span>Approve</span></button>
+            <button type="button" class="mfd-step-tab" role="tab" aria-selected="false" data-state="idle"><strong>06</strong><span>Execute</span></button>
+            <button type="button" class="mfd-step-tab" role="tab" aria-selected="false" data-state="idle"><strong>07</strong><span>Refine</span></button>
+          </div>
+
+          <div id="mfd-announce" class="mf-honeypot" aria-live="polite"></div>
+
+          <div class="mfd-body">
+            <!-- Left Column: Prompt, Log & Approval Gate -->
+            <div class="mfd-panel">
+              <div class="mfd-panel-title">
+                <span id="mfd-step-title">Step 1 &mdash; User Instruction</span>
+                <span>SIMULATED</span>
+              </div>
+
+              <div class="mfd-prompt-box">
+                &ldquo;Motion Forge me saare raw clips analyze karo, unhe suitable scenes ke hisaab se organize karo, aur timeline par tracks set karo.&rdquo;
+                <span class="mfd-prompt-en">English: &ldquo;Analyze the raw clips in Motion Forge, organize them by suitable scenes, and arrange the tracks on the timeline.&rdquo;</span>
+              </div>
+
+              <p id="mfd-step-note" class="mfd-status-note">Loading workflow step...</p>
+
+              <div id="mfd-log" class="mfd-log" aria-label="Simulated MCP protocol log"></div>
+
+              <div id="mfd-approval-box" class="mfd-approval-box mfd-hidden" data-status="pending">
+                <div class="mfd-panel-title">
+                  <span>FDR-05 Approval Gate Preview</span>
+                  <span id="mfd-approval-status">STATUS: PENDING HUMAN REVIEW</span>
+                </div>
+                <div class="mfd-approval-meta">
+                  Actor: <code>external_ai:mcp</code> &bull; Revision: <code>expected rev 1</code><br>
+                  Hash: <code>sha256: demo_proposal_params_bound</code><br>
+                  Action: <code>timeline.create_track + timeline.add_clip</code> (6 items)
+                </div>
+                <div class="mfd-approval-actions">
+                  <button type="button" id="mfd-approve-btn" class="mfd-btn mfd-btn-teal">Approve &amp; Execute</button>
+                  <button type="button" id="mfd-reject-btn" class="mfd-btn mfd-btn-danger">Reject</button>
+                </div>
+              </div>
+
+              <button type="button" id="mfd-refine-btn" class="mfd-btn mfd-hidden">Simulate -4 dB Music Trim</button>
+            </div>
+
+            <!-- Right Column: Raw Clips Pool & Multi-Track Preview -->
+            <div class="mfd-panel">
+              <div class="mfd-panel-title">
+                <span>Raw Clips &amp; Track Arrangement</span>
+                <span>DEMO LABELS</span>
+              </div>
+
+              <div class="mfd-raw-pool" aria-label="Sample raw media clips">
+                <span class="mfd-clip-chip" data-scene="main">intro_01.mp4</span>
+                <span class="mfd-clip-chip" data-scene="main">interview_a.mp4</span>
+                <span class="mfd-clip-chip" data-scene="broll">broll_drone.mp4</span>
+                <span class="mfd-clip-chip" data-scene="broll">product_shot.mp4</span>
+                <span class="mfd-clip-chip" data-scene="overlay">title_lowerthird.html</span>
+                <span class="mfd-clip-chip" data-scene="audio">voiceover_hi.wav</span>
+                <span class="mfd-clip-chip" data-scene="audio">bg_music.wav</span>
+              </div>
+
+              <div class="mfd-tracks" aria-label="Simulated timeline tracks">
+                <div class="mfd-track">
+                  <span class="mfd-track-label">V1 &bull; Main</span>
+                  <div class="mfd-track-lane">
+                    <span class="mfd-lane-clip" data-kind="v1">intro_01.mp4</span>
+                    <span class="mfd-lane-clip" data-kind="v1">interview_a.mp4</span>
+                  </div>
+                </div>
+                <div class="mfd-track">
+                  <span class="mfd-track-label">V2 &bull; Support</span>
+                  <div class="mfd-track-lane">
+                    <span class="mfd-lane-clip" data-kind="v2">broll_drone.mp4</span>
+                    <span class="mfd-lane-clip" data-kind="v2">product_shot.mp4</span>
+                  </div>
+                </div>
+                <div class="mfd-track">
+                  <span class="mfd-track-label">V3 &bull; Overlays</span>
+                  <div class="mfd-track-lane">
+                    <span class="mfd-lane-clip" data-kind="v3">title_lowerthird.html</span>
+                  </div>
+                </div>
+                <div class="mfd-track">
+                  <span class="mfd-track-label">A1 &bull; Primary</span>
+                  <div class="mfd-track-lane">
+                    <span class="mfd-lane-clip" data-kind="a1">voiceover_hi.wav</span>
+                  </div>
+                </div>
+                <div class="mfd-track">
+                  <span class="mfd-track-label">A2 &bull; Secondary</span>
+                  <div class="mfd-track-lane">
+                    <span class="mfd-lane-clip" data-kind="a2">bg_music.wav (auto-duck)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mfd-disclaimer">
+            <span><strong>Browser Simulation Only:</strong> Does not connect to your PC, start an MCP session, or modify any real Motion Forge project.</span>
+            <span>Real desktop integration uses <code>127.0.0.1</code> + 256-bit <code>X-MF-Token</code> + Windows ACL.</span>
+          </div>
+        </div>
+
+        <!-- Real Desktop Evidence Gallery for Chapter 05 -->
+        <div class="mf-grid-3 mf-mt-8 mfc-reveal">
+          <article class="mf-shot-card">
+            <button type="button" class="mf-shot-trigger"
+              data-full-src="../../assets/images/motion-forge/ai-approval-queue.webp"
+              data-title="AI Proposal Approval Queue (Pending)"
+              data-alt="Real Motion Forge AI Proposal Approval Queue modal displaying proposing actor, revision binding, SHA-256 hash, parameter diff, and Approve or Reject buttons"
+              data-caption="Real Windows desktop capture: pending proposal awaiting human approval with canonical parameter hash and before/after diff table.">
+              <img src="../../assets/images/motion-forge/ai-approval-queue.webp" alt="Motion Forge AI Proposal Approval Queue pending state" width="1360" height="840" loading="lazy">
+              <span class="mf-shot-zoom-badge">View full size</span>
+            </button>
+            <div class="mf-shot-body">
+              <h3>Real Capture: Pending Proposal</h3>
+              <p>Inspect actor, command, revision, SHA-256 hash, and parameter diff before allowing execution.</p>
+            </div>
           </article>
 
-          <article class="mf-card">
-            <div class="mf-card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          <article class="mf-shot-card">
+            <button type="button" class="mf-shot-trigger"
+              data-full-src="../../assets/images/motion-forge/ai-approval-executed.webp"
+              data-title="AI Proposal Executed &amp; Audit Log"
+              data-alt="Real Motion Forge AI Proposal Queue showing an EXECUTED proposal alongside the Recent AI Audit Log"
+              data-caption="Real Windows desktop acceptance capture: executed proposal recorded cleanly in the Recent AI Audit Log with undo/redo metadata.">
+              <img src="../../assets/images/motion-forge/ai-approval-executed.webp" alt="Motion Forge AI Proposal executed with audit log" width="1360" height="840" loading="lazy">
+              <span class="mf-shot-zoom-badge">View full size</span>
+            </button>
+            <div class="mf-shot-body">
+              <h3>Real Capture: Approved &amp; Executed</h3>
+              <p>Approved actions execute atomically and log provenance inside the AI Audit Log.</p>
             </div>
-            <h3>Approval-Gated Actions</h3>
-            <p>Sensitive operations go into a human-reviewed AI Proposal Queue bound to parameter hashes and the expected project revision before execution.</p>
           </article>
 
-          <article class="mf-card">
-            <div class="mf-card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><line x1="7" y1="8" x2="17" y2="8"></line><line x1="7" y1="12" x2="13" y2="12"></line><line x1="7" y1="16" x2="11" y2="16"></line></svg>
+          <article class="mf-shot-card">
+            <button type="button" class="mf-shot-trigger"
+              data-full-src="../../assets/images/motion-forge/ai-approval-rejected.webp"
+              data-title="AI Proposal Rejected"
+              data-alt="Real Motion Forge AI Proposal Queue displaying a REJECTED proposal with zero timeline change"
+              data-caption="Real Windows desktop acceptance capture: rejected proposal recorded with rejection rationale and zero project mutation.">
+              <img src="../../assets/images/motion-forge/ai-approval-rejected.webp" alt="Motion Forge AI Proposal rejected state" width="1360" height="840" loading="lazy">
+              <span class="mf-shot-zoom-badge">View full size</span>
+            </button>
+            <div class="mf-shot-body">
+              <h3>Real Capture: Rejected Safely</h3>
+              <p>Rejected proposals leave your timeline untouched and keep full human audit history.</p>
             </div>
-            <h3>Structured Command Bus</h3>
-            <p>Both human UI actions and authorized AI calls route through the Unified Command Bus with revision checks and undo/redo tracking.</p>
+          </article>
+        </div>
+
+        <div class="mfc-pending-note mfc-reveal">
+          <strong>Media Gap Disclosure:</strong> The <em>AI Proposal Queue</em> captures above are genuine desktop acceptance screenshots. A connected native desktop <code>AiAgentConnectModal</code> capture (live MCP JSON) and an optional recorded Antigravity&harr;MotionForge walkthrough video remain queued for the next authenticated desktop capture session.
+        </div>
+      </div>
+    </section>
+
+    <div class="mfc-timecode-divider" aria-hidden="true">
+      <div class="mfc-timecode-inner">
+        <span>00:01:48:04</span>
+        <span>CH 06 &mdash; TIMELINE ENGINE</span>
+        <span>RATIONAL TIME &bull; UNDO/REDO</span>
+      </div>
+    </div>
+
+    <!-- CHAPTER 06 — MULTI-TRACK TIMELINE CONTROL -->
+    <section id="timeline-control" class="mfc-chapter mfc-chapter-alt" aria-labelledby="ch06-heading">
+      <div class="mf-container">
+        <div class="mfc-ch-head mfc-reveal">
+          <span class="mfc-ch-tag">Chapter 06 &bull; Professional Timeline Control</span>
+          <h2 id="ch06-heading">Frame-accurate Rust editing math &mdash; built for real revision work.</h2>
+          <p>Both human mouse edits and approved AI tool calls execute through the exact same Unified Command Bus onto a rational-time multi-track engine.</p>
+        </div>
+
+        <div class="mfc-bento mfc-reveal">
+          <article class="mfc-bento-card mfc-bento-wide">
+            <span class="mf-status mf-status-implemented">IMPLEMENTED</span>
+            <h3>Non-Destructive Multi-Track Core</h3>
+            <p>Trim, split, slip, slide, ripple-delete, duplicate, freeze-frame, J/L cuts, track mute/solo/lock flags, markers, and non-destructive asset swapping (<code>timeline.replace_clip_asset</code>) that preserves transforms, keyframes, fades, and color looks.</p>
+            <div class="mfc-chip-cloud">
+              <span class="mfc-spec-chip">RationalTime</span>
+              <span class="mfc-spec-chip">Ripple Delete</span>
+              <span class="mfc-spec-chip">Replace Clip Asset</span>
+              <span class="mfc-spec-chip">Freeze Frame</span>
+              <span class="mfc-spec-chip">Undo / Redo History</span>
+            </div>
           </article>
 
-          <article class="mf-card">
-            <div class="mf-card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          <article class="mfc-bento-card">
+            <span class="mf-status mf-status-implemented">IMPLEMENTED</span>
+            <h3>Preview Cache &amp; Proxies</h3>
+            <p>Content-epoch LRU RGBA frame cache (up to 72 MiB RAM budget), proxy media selection, D3D11 compositor with CPU fallback, and dropped-frame telemetry.</p>
+          </article>
+        </div>
+
+        <div class="mfc-pending-note mfc-reveal">
+          <strong>Pending Visual:</strong> Populated multi-track timeline close-up with real video thumbnails and audio waveforms is scheduled for real desktop capture; the cropped empty toolbar view is available in Chapter 03 above.
+        </div>
+      </div>
+    </section>
+
+    <div class="mfc-timecode-divider" aria-hidden="true">
+      <div class="mfc-timecode-inner">
+        <span>00:02:15:10</span>
+        <span>CH 07 &mdash; VFX, TITLES &amp; COLOR</span>
+        <span>SANDBOXED HTML &bull; 3D LUT</span>
+      </div>
+    </div>
+
+    <!-- CHAPTER 07 — VFX, TITLES, TRANSITIONS & COLOR -->
+    <section id="vfx-titles" class="mfc-chapter" aria-labelledby="ch07-heading">
+      <div class="mf-container">
+        <div class="mfc-ch-head mfc-reveal">
+          <span class="mfc-ch-tag">Chapter 07 &bull; VFX, Titles &amp; Transitions</span>
+          <h2 id="ch07-heading">Native compositing first. Sandboxed kinetic HTML when you want more.</h2>
+          <p>Verified capabilities directly from Motion Forge&rsquo;s compositor, Effects, and Transitions engines.</p>
+        </div>
+
+        <div class="mfc-bento mfc-reveal">
+          <article class="mfc-bento-card">
+            <span class="mf-status mf-status-implemented">IMPLEMENTED</span>
+            <h3>10 Native A/B Transitions + Light Leaks</h3>
+            <p>Cross Dissolve, Dip to Black/White, Fade Color, Push/Slide Left &amp; Right, Zoom In/Out, 10 visual transitions, and 6 cinematic light leaks (Warm Amber Flare, Cool Cyan Streak, Arctic Prism Sweep, and more).</p>
+          </article>
+
+          <article class="mfc-bento-card">
+            <span class="mf-status mf-status-implemented">IMPLEMENTED</span>
+            <h3>Montage &amp; Hyperlapse Reveals</h3>
+            <p>Built-in dual-track staggered <strong>Slide Swipe Photo Montage</strong> and 3-layer <strong>Hyperlapse Mirror-Wipe Reveal</strong> with 47&deg; mask angle and matting options (<code>border_saliency</code>, <code>chroma_key</code>, alpha mask).</p>
+          </article>
+
+          <article class="mfc-bento-card">
+            <span class="mf-status mf-status-implemented">IMPLEMENTED</span>
+            <h3>Sandboxed HTML VFX Overlays</h3>
+            <p>Time-seeked HTML/CSS/SVG/RTL Arabic overlays rendered via strict sandboxed iframes and CSP (<code>window.__MF_SEEK(t)</code>) isolating overlay code from host app privileges.</p>
+          </article>
+        </div>
+
+        <!-- Real Desktop Captures: Effects, Transitions & Titles -->
+        <div class="mf-grid-3 mf-mt-8 mfc-reveal">
+          <article class="mf-shot-card">
+            <button type="button" class="mf-shot-trigger"
+              data-full-src="../../assets/images/motion-forge/effects-panel.webp"
+              data-title="Visual Overlay Effects &amp; Color Looks"
+              data-alt="Real Motion Forge Effects panel showing Cinema Bars, Dark Vignette, Golden Lens Bloom, Cool Cyan Mist, Archival Doc Frame, and REC Viewfinder HUD"
+              data-caption="Real Motion Forge Effects bin featuring built-in visual overlay presets and Edge CDP export badges.">
+              <img src="../../assets/images/motion-forge/effects-panel.webp" alt="Motion Forge Effects panel showing visual overlay presets" width="1360" height="840" loading="lazy">
+              <span class="mf-shot-zoom-badge">View full size</span>
+            </button>
+            <div class="mf-shot-body">
+              <h3>Real Capture: Effects Bin</h3>
+              <p>Cinema Bars, Vignette, Golden Lens Bloom, Cool Cyan Mist, and archival frames.</p>
             </div>
+          </article>
+
+          <article class="mf-shot-card">
+            <button type="button" class="mf-shot-trigger"
+              data-full-src="../../assets/images/motion-forge/transitions-panel.webp"
+              data-title="10 Native A/B Transitions"
+              data-alt="Real Motion Forge Transitions panel displaying Cross Dissolve, Dip to Black, Dip to White, Fade Color, Push Left/Right, Slide Left/Right, and Zoom In"
+              data-caption="Real Motion Forge Transitions bin showing shared preview/export native A/B transitions with duration and easing controls.">
+              <img src="../../assets/images/motion-forge/transitions-panel.webp" alt="Motion Forge Transitions panel with 10 native A/B transitions" width="1360" height="840" loading="lazy">
+              <span class="mf-shot-zoom-badge">View full size</span>
+            </button>
+            <div class="mf-shot-body">
+              <h3>Real Capture: Transitions Bin</h3>
+              <p>Drag-to-cut native A/B transitions with Ease In-Out and &ldquo;Dissolve All Cuts&rdquo;.</p>
+            </div>
+          </article>
+
+          <article class="mf-shot-card">
+            <button type="button" class="mf-shot-trigger"
+              data-full-src="../../assets/images/motion-forge/titles-panel.webp"
+              data-title="WYSIWYG Titles &amp; Arabic RTL Cards"
+              data-alt="Real Motion Forge Titles panel showing Lower Third, Hero Center, Gold Chapter, Top Callout, Kinetic Bold, Quran Ayah Plate, Arabic RTL Lower, and Subtitle Pill"
+              data-caption="Real Motion Forge Titles bin supporting Latin and right-to-left Arabic typography cards via sandboxed HTML rendering.">
+              <img src="../../assets/images/motion-forge/titles-panel.webp" alt="Motion Forge Titles panel including Arabic RTL cards" width="1360" height="840" loading="lazy">
+              <span class="mf-shot-zoom-badge">View full size</span>
+            </button>
+            <div class="mf-shot-body">
+              <h3>Real Capture: Titles &amp; RTL Cards</h3>
+              <p>Lower thirds, hero chapters, subtitle pills, and native Arabic RTL plates.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Accessible Conceptual Color Look Preview Slider -->
+        <div class="mfc-compare-box mfc-reveal">
+          <div class="mfd-panel-title">
+            <span>Conceptual Color Look Comparison &bull; Illustrative CSS Preview (Not a Video Frame Capture)</span>
+            <span id="mfc-compare-readout">Preview split: 50% graded</span>
+          </div>
+          <p class="mfd-status-note">Motion Forge ships 10 built-in color look presets including <code>Teal &amp; Orange</code>, <code>Filmic Contrast</code>, <code>Classic Noir B&amp;W</code>, <code>Warm Vintage 70s</code>, <code>Crisp Broadcast</code>, and 3D <code>.cube</code> LUT support.</p>
+          <div id="mfc-compare-stage" class="mfc-compare-stage" data-split="50" role="img" aria-label="Illustrative split comparison between neutral ungraded gradient and warm teal-and-orange color look">
+            <div class="mfc-compare-layer mfc-compare-before">
+              <span class="mfc-compare-pill">Original Neutral</span>
+              <span class="mfc-compare-pill">Original Neutral</span>
+            </div>
+            <div class="mfc-compare-layer mfc-compare-after">
+              <span class="mfc-compare-pill">Teal &amp; Amber Look (Illustrative)</span>
+              <span class="mfc-compare-pill">Teal &amp; Amber Look</span>
+            </div>
+          </div>
+          <label for="mfc-compare-range" class="mf-honeypot">Adjust color comparison split</label>
+          <input id="mfc-compare-range" class="mfc-compare-range" type="range" min="10" max="90" step="10" value="50" aria-label="Drag or use arrow keys to adjust illustrative color comparison split">
+        </div>
+      </div>
+    </section>
+
+    <div class="mfc-timecode-divider" aria-hidden="true">
+      <div class="mfc-timecode-inner">
+        <span>00:02:49:00</span>
+        <span>CH 08 &mdash; AUDIO DSP</span>
+        <span>48 KHZ &bull; 6-BUS MIXER</span>
+      </div>
+    </div>
+
+    <!-- CHAPTER 08 — AUDIO DSP & SYNCHRONIZATION -->
+    <section id="audio-dsp" class="mfc-chapter mfc-chapter-alt" aria-labelledby="ch08-heading">
+      <div class="mf-container">
+        <div class="mfc-ch-head mfc-ch-head-center mfc-reveal">
+          <span class="mfc-ch-tag">Chapter 08 &bull; Audio Editing &amp; Synchronization</span>
+          <h2 id="ch08-heading">Six dedicated Rust DSP audio buses built right into the editor.</h2>
+          <p>Block-streamed 48 kHz mixing with Biquad EQ, compression, IR convolution, lookahead auto-ducking, beat detection, and EBU R128 loudness mastering &mdash; no external DAW required for clean mixes.</p>
+        </div>
+
+        <div class="mfc-audio-grid mfc-reveal" aria-label="Motion Forge 6 audio mixer buses">
+          <div class="mfc-bus-card">
+            <div class="mfc-bus-bars" aria-hidden="true"><span class="mfc-bar"></span><span class="mfc-bar mfc-bar-2"></span><span class="mfc-bar mfc-bar-3"></span><span class="mfc-bar mfc-bar-4"></span></div>
+            <span class="mfc-bus-name">B1_DIALOGUE</span>
+            <span class="mfc-bus-desc">Voiceover &amp; Speech</span>
+          </div>
+          <div class="mfc-bus-card">
+            <div class="mfc-bus-bars" aria-hidden="true"><span class="mfc-bar mfc-bar-3"></span><span class="mfc-bar"></span><span class="mfc-bar mfc-bar-4"></span><span class="mfc-bar mfc-bar-2"></span></div>
+            <span class="mfc-bus-name">B2_SACRED_FEATURE</span>
+            <span class="mfc-bus-desc">Featured Audio</span>
+          </div>
+          <div class="mfc-bus-card">
+            <div class="mfc-bus-bars" aria-hidden="true"><span class="mfc-bar mfc-bar-2"></span><span class="mfc-bar mfc-bar-4"></span><span class="mfc-bar"></span><span class="mfc-bar mfc-bar-3"></span></div>
+            <span class="mfc-bus-name">B3_SCORE_BED</span>
+            <span class="mfc-bus-desc">Auto-Duck Music</span>
+          </div>
+          <div class="mfc-bus-card">
+            <div class="mfc-bus-bars" aria-hidden="true"><span class="mfc-bar mfc-bar-4"></span><span class="mfc-bar mfc-bar-2"></span><span class="mfc-bar mfc-bar-3"></span><span class="mfc-bar"></span></div>
+            <span class="mfc-bus-name">B4_SCORE_STINGERS</span>
+            <span class="mfc-bus-desc">Accents &amp; Hits</span>
+          </div>
+          <div class="mfc-bus-card">
+            <div class="mfc-bus-bars" aria-hidden="true"><span class="mfc-bar"></span><span class="mfc-bar mfc-bar-3"></span><span class="mfc-bar mfc-bar-2"></span><span class="mfc-bar mfc-bar-4"></span></div>
+            <span class="mfc-bus-name">B5_ATMOSPHERE</span>
+            <span class="mfc-bus-desc">Room Tone &amp; Beds</span>
+          </div>
+          <div class="mfc-bus-card">
+            <div class="mfc-bus-bars" aria-hidden="true"><span class="mfc-bar mfc-bar-2"></span><span class="mfc-bar"></span><span class="mfc-bar mfc-bar-4"></span><span class="mfc-bar mfc-bar-3"></span></div>
+            <span class="mfc-bus-name">B6_FOLEY_IMPACT</span>
+            <span class="mfc-bus-desc">Risers &amp; Impacts</span>
+          </div>
+        </div>
+
+        <div class="mf-grid-3 mfc-reveal">
+          <article class="mfc-bento-card">
+            <h3>5 Mastering Profiles</h3>
+            <p>YouTube Documentary (<code>-14 LUFS</code>), Shorts/Reels (<code>-13 LUFS</code>), Cinematic Trailer (<code>-12 LUFS</code>), Voiceover/Podcast (<code>-16 LUFS</code>), and Broadcast EBU R128 (<code>-23 LUFS</code>).</p>
+          </article>
+          <article class="mfc-bento-card">
+            <h3>Pure-Rust SFX Synthesizer</h3>
+            <p>Generate 48 kHz stereo assets offline: <code>sub_boom</code>, <code>riser</code>, <code>whoosh</code>, <code>room_tone</code>, <code>drone</code>, and <code>rain_ambience</code> directly onto the timeline.</p>
+          </article>
+          <article class="mfc-bento-card">
+            <h3>Stem &amp; REAPER Export</h3>
+            <p>Export aligned WAV stems and <code>.RPP</code> multitrack sessions for finishing in REAPER, plus silence/clipping quality audits via <code>audio.analyse_quality</code>.</p>
+          </article>
+        </div>
+
+        <div class="mf-shot-card mf-mt-8 mfc-reveal">
+          <button type="button" class="mf-shot-trigger"
+            data-full-src="../../assets/images/motion-forge/audio-mixer-panel.webp"
+            data-title="6-Bus Broadcast Audio Mixer &amp; Mastering"
+            data-alt="Real Motion Forge 6-Bus Broadcast Mixer showing YouTube Documentary -14 LUFS mastering profile, Norm ON, Limiter ON, Speech-Pause Auto-Duck, Broadcast QA Audit, and stem export"
+            data-caption="Real Motion Forge Audio tab displaying the 6-Bus Broadcast Mixer, -14 LUFS mastering preset, normalization, true-peak limiter, and Speech-Pause Auto-Duck.">
+            <img src="../../assets/images/motion-forge/audio-mixer-panel.webp" alt="Motion Forge 6-Bus Broadcast Audio Mixer interface" width="1360" height="840" loading="lazy">
+            <span class="mf-shot-zoom-badge">View full size</span>
+          </button>
+          <div class="mf-shot-body">
+            <h3>Real Capture: 6-Bus Broadcast Audio Mixer</h3>
+            <p>Integrated loudness targeting, Normalization, Limiter, Speech-Pause Auto-Duck, Broadcast QA Audit, and 24-bit stem export.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="mfc-timecode-divider" aria-hidden="true">
+      <div class="mfc-timecode-inner">
+        <span>00:03:20:06</span>
+        <span>CH 09 &mdash; REVISION INTELLIGENCE</span>
+        <span>TASTE MEMORY &bull; ROLLBACK</span>
+      </div>
+    </div>
+
+    <!-- CHAPTER 09 — REVISION INTELLIGENCE & TASTE MEMORY -->
+    <section id="revision-intelligence" class="mfc-chapter" aria-labelledby="ch09-heading">
+      <div class="mf-container">
+        <div class="mfc-ch-head mfc-reveal">
+          <span class="mfc-ch-tag">Chapter 09 &bull; Advanced Creative Workflow</span>
+          <h2 id="ch09-heading">Every tweak teaches the co-pilot. Every revision stays reversible.</h2>
+          <p>Motion Forge tracks human vs AI edit attribution separately so your style preferences persist and risky edits never trap your project.</p>
+        </div>
+
+        <div class="mf-grid-4 mfc-reveal">
+          <article class="mf-card">
+            <h3>Human + AI Taste Memory</h3>
+            <p>Overrides you make (mix levels, fades, color grades) and explicit rules taught via <code>collab.teach_rule</code> inform future AI suggestions.</p>
+          </article>
+          <article class="mf-card">
             <h3>Shadow Recovery Safety</h3>
-            <p>Unapproved AI mutations are isolated in shadow recovery so your primary project file is never silently overwritten without authorization.</p>
+            <p>Unapproved AI state mutations write to shadow recovery rather than silently overwriting your primary <code>.mforge.json</code> file.</p>
+          </article>
+          <article class="mf-card">
+            <h3>Transaction &amp; Rollback</h3>
+            <p>Group edits into transactions (<code>tx.begin</code> / <code>tx.commit</code>) and run selective field-granular rollbacks preserving unrelated edits.</p>
+          </article>
+          <article class="mf-card">
+            <h3>AI Features Atlas</h3>
+            <p>Built-in Capabilities Hub guides AI agents to use native Motion Forge engines first before falling back to custom HTML overlays.</p>
           </article>
         </div>
 
-        <div class="mf-flow-strip" aria-label="AI proposal approval lifecycle">
+        <div class="mf-flow-strip mfc-reveal" aria-label="AI proposal approval lifecycle">
           <span class="mf-flow-step">ai.propose</span>
           <span class="mf-flow-arrow" aria-hidden="true">&rarr;</span>
-          <span class="mf-flow-step">Human Review (Diff &amp; Hash)</span>
+          <span class="mf-flow-step">Human Review (Hash &amp; Diff)</span>
           <span class="mf-flow-arrow" aria-hidden="true">&rarr;</span>
           <span class="mf-flow-step">ai.approve</span>
           <span class="mf-flow-arrow" aria-hidden="true">&rarr;</span>
           <span class="mf-flow-step">ai.execute</span>
+          <span class="mf-flow-arrow" aria-hidden="true">&rarr;</span>
+          <span class="mf-flow-step">SSE Event + Audit Log</span>
         </div>
 
-        <div class="mf-contrast-box">
-          <div>
-            <h4>What Motion Forge IS</h4>
-            <ul class="mf-list">
-              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>A real desktop video editor with timeline tracks, preview monitoring, audio mixing, and sandboxed HTML VFX overlays.</span></li>
-              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>A controlled bridge letting AI agents assist with structured edits while humans review sensitive changes.</span></li>
-              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>Local-first media processing designed around Windows desktop projects and cryptographically verified licensing.</span></li>
-            </ul>
-          </div>
-          <div>
-            <h4>What Motion Forge is NOT</h4>
-            <ul class="mf-list">
-              <li><span class="mf-cross" aria-hidden="true">&times;</span><span>Not a one-click autonomous AI video generator that replaces editorial judgment.</span></li>
-              <li><span class="mf-cross" aria-hidden="true">&times;</span><span>Not a cloud-only browser toy uploading your raw timeline footage automatically.</span></li>
-              <li><span class="mf-cross" aria-hidden="true">&times;</span><span>Not an unverified public release &mdash; checkout and signed public installers are scheduled for upcoming waves.</span></li>
-            </ul>
+        <div class="mf-shot-card mf-mt-8 mfc-reveal">
+          <button type="button" class="mf-shot-trigger"
+            data-full-src="../../assets/images/motion-forge/revisions-panel.webp"
+            data-title="Revision Intelligence &amp; Feedback Provenance"
+            data-alt="Real Motion Forge Revisions tab showing Storage Healthy indicator, Revision Intelligence scene matching, Batch Correction preview, Transaction Groups, and Record Feedback provenance form"
+            data-caption="Real Motion Forge Revisions tab for matching feedback to scenes, previewing batch corrections, and recording revision provenance.">
+            <img src="../../assets/images/motion-forge/revisions-panel.webp" alt="Motion Forge Revision Intelligence and Feedback Provenance panel" width="1360" height="840" loading="lazy">
+            <span class="mf-shot-zoom-badge">View full size</span>
+          </button>
+          <div class="mf-shot-body">
+            <h3>Real Capture: Revision Intelligence &amp; Provenance</h3>
+            <p>Scene/feedback matching, dry-run batch corrections, transaction group history, and structured feedback provenance.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3 — CORE FEATURES (STRICT STATUS SEPARATION) -->
-    <section id="features" class="mf-section" aria-labelledby="features-heading">
+    <div class="mfc-timecode-divider" aria-hidden="true">
+      <div class="mfc-timecode-inner">
+        <span>00:03:54:19</span>
+        <span>CH 10 &mdash; ARCHITECTURE &amp; STATUS</span>
+        <span>FFMPEG 7.1.6 LGPLV3</span>
+      </div>
+    </div>
+
+    <!-- CHAPTER 10 — PERFORMANCE & HONEST ARCHITECTURE -->
+    <section id="architecture" class="mfc-chapter mfc-chapter-alt" aria-labelledby="ch10-heading">
       <div class="mf-container">
-        <div class="mf-section-head">
-          <div class="mf-eyebrow">
-            <span class="mf-eyebrow-dot" aria-hidden="true"></span>
-            <span>Core Capabilities &amp; Roadmap Transparency</span>
-          </div>
-          <h2 id="features-heading">Verified implemented features, clearly separated from work in progress.</h2>
-          <p>Every item below is classified strictly according to the actual Motion Forge codebase status.</p>
+        <div class="mfc-ch-head mfc-reveal">
+          <span class="mfc-ch-tag">Chapter 10 &bull; Performance &amp; Honest Architecture</span>
+          <h2 id="ch10-heading">Verified implemented systems, clearly separated from work in progress.</h2>
+          <p>Every capability below is classified strictly against the Motion Forge desktop codebase.</p>
         </div>
 
         <!-- Implemented -->
-        <div class="mf-feature-group">
+        <div class="mf-feature-group mfc-reveal">
           <div class="mf-feature-group-head">
-            <h3>Implemented in Current Codebase</h3>
+            <h3>Implemented in Current Codebase (v0.1.0)</h3>
             <span class="mf-status mf-status-implemented">IMPLEMENTED</span>
           </div>
           <div class="mf-grid-3">
             <article class="mf-card">
-              <h3>Desktop Studio Architecture</h3>
-              <p>Tauri v2 desktop shell, React 19 interface, and modular Rust backend with timeline editing, inspector controls, and project persistence.</p>
+              <h3>Desktop Studio Engine</h3>
+              <p>Tauri v2 shell, React 19 UI, and 7-crate Rust backend (<code>app</code>, <code>audio</code>, <code>cli</code>, <code>compositor</code>, <code>media</code>, <code>time</code>, <code>timeline</code>).</p>
             </article>
             <article class="mf-card">
-              <h3>Unified Command Bus &amp; LiveBridge</h3>
-              <p>Structured command execution with origin enforcement, revision binding, undo/redo provenance, and LiveBridge integration for authorized AI workflows.</p>
+              <h3>FFmpeg 7.1.6 LGPLv3 Packaging</h3>
+              <p>Bundled shared-library FFmpeg 7.1.6 (<code>--enable-version3 --enable-shared --disable-gpl --disable-nonfree</code>) with <code>LICENSE-FFMPEG-LGPLv3.txt</code> and <code>THIRD_PARTY_NOTICES.txt</code>. Note: formal external legal counsel review remains scheduled prior to public commercial release.</p>
             </article>
             <article class="mf-card">
-              <h3>AI Proposal &amp; Approval Queue</h3>
-              <p>Dedicated desktop modal displaying actor, canonical command, normalized parameters, diff table, risk level, TTL countdown, and single-use SHA-256 hash approval.</p>
+              <h3>Multi-Codec Export Pipeline</h3>
+              <p>Hardware &amp; OS encoders: <code>h264_qsv</code> (Intel QuickSync), <code>h264_mf</code> / <code>hevc_mf</code> (Media Foundation), <code>mpeg4</code>, Apple <code>prores_ks</code> (<code>.mov</code>), and lossless <code>ffv1</code> (<code>.mkv</code>).</p>
             </article>
             <article class="mf-card">
-              <h3>AI Shadow Recovery Protection</h3>
-              <p>Separates normal human autosave from unapproved AI edits so unauthorized AI state mutations write to shadow recovery instead of overwriting the primary project file.</p>
+              <h3>MCP Server &amp; Live Bridge</h3>
+              <p>Bundled <code>motionforge.exe mcp</code> (107 tools, 6 resources), loopback <code>127.0.0.1</code> bridge, 256-bit <code>X-MF-Token</code>, current-user ACL, and SSE <code>GET /events</code>.</p>
             </article>
             <article class="mf-card">
-              <h3>Preview Cache &amp; Proxy Playback</h3>
-              <p>Hybrid preview frame caching, proxy-aware media selection, D3D11 GPU compositor with CPU fallback, and live dropped-frame / cache telemetry.</p>
+              <h3>Ed25519 Licensing &amp; DPAPI</h3>
+              <p>Firebase Auth (Email/Password + Google Sign-In), verify-only public key (<code>mf-prod-k1</code>), Windows DPAPI encrypted local state, and <code>MFREV1</code> revocation checks.</p>
             </article>
             <article class="mf-card">
-              <h3>Audio Engine &amp; DSP Foundation</h3>
-              <p>Sample-domain audio positioning, multi-track mixing architecture, waveform generation, seek stability, and audio/video synchronization foundations.</p>
-            </article>
-            <article class="mf-card">
-              <h3>Sandboxed HTML VFX Overlays</h3>
-              <p>Strict iframe sandboxing and restrictive Content Security Policy for kinetic HTML overlays to isolate overlay rendering from host app privileges.</p>
-            </article>
-            <article class="mf-card">
-              <h3>Cloud Auth &amp; Ed25519 Licensing</h3>
-              <p>Firebase Authentication (Email/Password + Google Sign-In), Ed25519 verify-only desktop keys (<code>mf-prod-k1</code>), Windows DPAPI storage, and <code>MFREV1</code> revocation checks.</p>
-            </article>
-            <article class="mf-card">
-              <h3>Export Entitlement Enforcement</h3>
-              <p>Server-verified entitlement gating enforcing Free 720p watermarked output vs authorized 4K watermark-free trial/Pro output with isolated caches.</p>
+              <h3>Export Entitlement Gating</h3>
+              <p>Server-verified gating enforcing Free 720p watermarked output vs authorized 4K (2160p) watermark-free trial/Pro output with isolated caches.</p>
             </article>
           </div>
         </div>
 
         <!-- In Development -->
-        <div class="mf-feature-group">
+        <div class="mf-feature-group mfc-reveal">
           <div class="mf-feature-group-head">
             <h3>Actively In Development</h3>
             <span class="mf-status mf-status-dev">IN DEVELOPMENT</span>
@@ -324,17 +982,17 @@
           <div class="mf-grid-2">
             <article class="mf-card">
               <h3>60 FPS Full HD GPU Zero-Readback Preview</h3>
-              <p>Eliminating synchronous D3D11 GPU-to-CPU staging readback bottlenecks to improve sustained Full HD preview smoothness across target desktop hardware.</p>
+              <p>Eliminating synchronous D3D11 GPU-to-CPU staging readback bottlenecks to improve sustained Full HD preview smoothness across target Windows hardware.</p>
             </article>
             <article class="mf-card">
-              <h3>Legal-Cleared FFmpeg Binary Packaging</h3>
-              <p>Completing FFmpeg binary replacement and licensing verification under approved packaging options before public commercial distribution.</p>
+              <h3>Native Scene-Cut &amp; Built-In AI Provider</h3>
+              <p>Today AI runs via external MCP agents (<code>NullOfflineProvider</code> inside core). Future work covers native cut-boundary helpers and optional BYOK/local model adapters.</p>
             </article>
           </div>
         </div>
 
         <!-- Planned -->
-        <div class="mf-feature-group">
+        <div class="mf-feature-group mfc-reveal">
           <div class="mf-feature-group-head">
             <h3>Planned Commercial Launch Waves</h3>
             <span class="mf-status mf-status-planned">PLANNED</span>
@@ -342,132 +1000,69 @@
           <div class="mf-grid-2">
             <article class="mf-card">
               <h3>Verified Online Checkout &amp; Fulfillment</h3>
-              <p>Automated payment processing, order ledger, invoices, and instant Pro license activation after final pricing and legal review are completed.</p>
+              <p>Automated payment processing, order ledger, invoices, and instant Pro license activation after pricing and legal counsel review conclude.</p>
             </article>
             <article class="mf-card">
               <h3>Code-Signed Windows Installer &amp; Auto-Updater</h3>
-              <p>Public signed installer packaging, update signature verification, and streamlined onboarding once release gates are formally approved.</p>
+              <p>Authenticode-signed public installer, clean multi-PC Windows 10/11 acceptance matrix, and signed auto-update delivery once release gates are approved.</p>
             </article>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- SECTION 4 — PRODUCT DEMONSTRATION -->
-    <section id="demo" class="mf-section mf-section-alt" aria-labelledby="demo-heading">
-      <div class="mf-container">
-        <div class="mf-section-head">
-          <div class="mf-eyebrow">
-            <span class="mf-eyebrow-dot" aria-hidden="true"></span>
-            <span>Product Demonstration</span>
+        <div class="mf-shot-card mf-mt-8 mfc-reveal">
+          <button type="button" class="mf-shot-trigger"
+            data-full-src="../../assets/images/motion-forge/export-workstation.webp"
+            data-title="Export Studio &mdash; LGPL FFmpeg + 6-Bus Mastering"
+            data-alt="Real Motion Forge Export Studio modal showing Free Tier 720p gate banner, Direct3D 11 GPU detection, H.264 Intel QuickSync encoder selector, retiming mode, custom bitrate, output path, and render job status"
+            data-caption="Real Motion Forge Export Studio modal displaying Free tier 720p gating, encoder/profile controls, Direct3D 11 compute status, and render job tracking.">
+            <img src="../../assets/images/motion-forge/export-workstation.webp" alt="Motion Forge Export Studio workstation modal" width="1360" height="840" loading="lazy">
+            <span class="mf-shot-zoom-badge">View full size</span>
+          </button>
+          <div class="mf-shot-body">
+            <h3>Real Capture: Export Studio (LGPL FFmpeg + 6-Bus Mastering)</h3>
+            <p>Profile gating (Free 720p vs authorized 4K), hardware/OS encoder choices, retiming modes, custom bitrate, and render status.</p>
           </div>
-          <h2 id="demo-heading">Real desktop captures from Motion Forge.</h2>
-          <p>Select any screenshot to inspect it full-screen. These captures come directly from actual Windows desktop builds.</p>
-        </div>
-
-        <div class="mf-grid-2">
-          <article class="mf-shot-card">
-            <button type="button" class="mf-shot-trigger"
-              data-full-src="../../assets/images/motion-forge/studio-workspace.png"
-              data-title="Motion Forge Studio Workspace"
-              data-alt="Real Motion Forge desktop studio workspace showing media bin, preview monitor, timeline tracks, inspector, storage telemetry, and Account/Free header status"
-              data-caption="Main desktop studio layout featuring media bin, preview monitor, multi-track timeline, inspector, cache/storage telemetry, and header account status.">
-              <img src="../../assets/images/motion-forge/studio-workspace.png" alt="Motion Forge desktop studio workspace" width="1280" height="720" loading="lazy">
-              <span class="mf-shot-zoom-badge">View full size</span>
-            </button>
-            <div class="mf-shot-body">
-              <h3>1. Desktop Studio Workspace</h3>
-              <p>Media bin, preview monitor, multi-track timeline, inspector, cache telemetry, and live account status in one dark workspace.</p>
-            </div>
-          </article>
-
-          <article class="mf-shot-card">
-            <button type="button" class="mf-shot-trigger"
-              data-full-src="../../assets/images/motion-forge/ai-approval-queue.png"
-              data-title="AI Proposal Approval Queue (FDR-05)"
-              data-alt="Motion Forge AI Proposal Approval Queue showing proposing actor, revision binding, SHA-256 params hash, normalized parameters, parameter diff table, and Approve or Reject buttons"
-              data-caption="Human-in-the-loop approval modal showing the proposing actor, canonical command, SHA-256 parameter hash, revision binding, parameter diff, and Approve/Reject controls.">
-              <img src="../../assets/images/motion-forge/ai-approval-queue.png" alt="Motion Forge AI Proposal Approval Queue" width="1280" height="720" loading="lazy">
-              <span class="mf-shot-zoom-badge">View full size</span>
-            </button>
-            <div class="mf-shot-body">
-              <h3>2. AI Proposal Approval Queue</h3>
-              <p>Review proposing actor, command, SHA-256 parameter hash, expected revision, and diff table before approving or rejecting execution.</p>
-            </div>
-          </article>
-
-          <article class="mf-shot-card">
-            <button type="button" class="mf-shot-trigger"
-              data-full-src="../../assets/images/motion-forge/account-license-modal.png"
-              data-title="Account &amp; License Status Modal"
-              data-alt="Motion Forge Account and License modal displaying Free Tier export gate (Max 720p Watermarked), 30-minute trial policy, 1 Device seat policy with 0s cooldown, and Email/Google sign-in"
-              data-caption="Desktop licensing dialog showing Free tier export rules (Max 720p, Watermarked), 30-minute trial availability, 1-device seat policy, and Email/Password or Google Sign-In.">
-              <img src="../../assets/images/motion-forge/account-license-modal.png" alt="Motion Forge Account and License modal" width="1280" height="720" loading="lazy">
-              <span class="mf-shot-zoom-badge">View full size</span>
-            </button>
-            <div class="mf-shot-body">
-              <h3>3. Account &amp; License Status</h3>
-              <p>Clear display of current plan, verification source, export gate, 1-device seat policy, and 0-second reassignment cooldown.</p>
-            </div>
-          </article>
-
-          <article class="mf-shot-card">
-            <button type="button" class="mf-shot-trigger"
-              data-full-src="../../assets/images/motion-forge/register-offline-token.png"
-              data-title="Account Creation &amp; Offline Ed25519 Token Input"
-              data-alt="Motion Forge registration modal with Email/Password verification flow, Google Sign-In button, and expandable Advanced Paste Offline Ed25519 Token (MFLIC1) field"
-              data-caption="Account creation with email verification, Google Sign-In handoff, and an advanced offline signed Ed25519 license token (MFLIC1) input for verified offline workflows.">
-              <img src="../../assets/images/motion-forge/register-offline-token.png" alt="Motion Forge registration and offline Ed25519 token modal" width="1280" height="720" loading="lazy">
-              <span class="mf-shot-zoom-badge">View full size</span>
-            </button>
-            <div class="mf-shot-body">
-              <h3>4. Registration &amp; Offline Token Support</h3>
-              <p>Supports Email/Password verification, Google Sign-In, and signed Ed25519 offline license tokens (<code>MFLIC1</code>).</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="mf-video-placeholder" aria-label="Demo video status">
-          <div class="mf-video-placeholder-icon" aria-hidden="true">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-          </div>
-          <h3>Guided Walkthrough Video &mdash; Coming Soon</h3>
-          <p class="mf-video-placeholder-desc">A recorded end-to-end walkthrough showing an AI proposal passing through human review into live timeline execution will be published here after the next desktop release build. Join Early Access to be notified.</p>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 5 — FREE VS TRIAL VS PRO -->
-    <section id="plans" class="mf-section" aria-labelledby="plans-heading">
+    <div class="mfc-timecode-divider" aria-hidden="true">
+      <div class="mfc-timecode-inner">
+        <span>00:04:22:08</span>
+        <span>CH 11 &mdash; PLANS &amp; REQUIREMENTS</span>
+        <span>WINDOWS 10/11 64-BIT</span>
+      </div>
+    </div>
+
+    <!-- CHAPTER 11 — PLANS, REQUIREMENTS, LICENSING & DELIVERY -->
+    <section id="plans" class="mfc-chapter" aria-labelledby="plans-heading">
       <div class="mf-container">
-        <div class="mf-section-head">
-          <div class="mf-eyebrow">
-            <span class="mf-eyebrow-dot" aria-hidden="true"></span>
-            <span>Editions &amp; Licensing</span>
-          </div>
-          <h2 id="plans-heading">Transparent tiers backed by cryptographic verification.</h2>
-          <p>Online checkout is planned for a future launch wave. Commercial pricing has not yet been announced.</p>
+        <div class="mfc-ch-head mfc-ch-head-center mfc-reveal">
+          <span class="mfc-ch-tag">Chapter 11 &bull; Plans, Requirements &amp; Availability</span>
+          <h2 id="plans-heading">Honest tiers backed by cryptographic verification.</h2>
+          <p>No automated checkout is active. Commercial pricing is TBA while v0.1.0 remains an approved-access internal preview.</p>
         </div>
 
-        <div class="mf-pricing-banner" role="note">
-          <span>Sales Channel: <strong>Direct via WhatsApp (+91 99258 11505)</strong> &mdash; No automated online checkout or payment gateway is active. Licenses are issued only after independent UPI/bank payment verification.</span>
+        <div class="mf-pricing-banner mfc-reveal" role="note">
+          <span>Sales Channel: <strong>Direct via WhatsApp (+91 99258 11505)</strong> &mdash; Manual offer &amp; independent UPI/bank statement verification. No online payment gateway active.</span>
         </div>
 
-        <div class="mf-grid-3">
+        <!-- 3-Tier Cards -->
+        <div class="mf-grid-3 mfc-reveal">
           <article class="mf-plan-card">
             <div>
               <span class="mf-status mf-status-implemented">Free Tier</span>
-              <h3 class="mf-plan-heading">Free</h3>
+              <h3 class="mf-plan-heading">Starter</h3>
               <div class="mf-plan-price">Free</div>
               <div class="mf-plan-sub">Explore the desktop studio</div>
             </div>
             <ul class="mf-list">
               <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>Max <strong>720p</strong> export resolution</span></li>
               <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>Watermarked export output</span></li>
-              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>Desktop timeline &amp; studio workspace</span></li>
+              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>Multi-track timeline &amp; 6-bus audio DSP</span></li>
               <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>AI Proposal Approval Queue safety</span></li>
             </ul>
-            <a href="#early-access" class="mf-btn mf-btn-secondary mf-mt-auto">Join Early Access</a>
+            <a href="#early-access" class="mf-btn mf-btn-secondary mf-mt-auto">Request Early Access</a>
           </article>
 
           <article class="mf-plan-card">
@@ -475,15 +1070,15 @@
               <span class="mf-status mf-status-dev">Evaluation</span>
               <h3 class="mf-plan-heading">30-Minute Pro Trial</h3>
               <div class="mf-plan-price">30 min</div>
-              <div class="mf-plan-sub">One-time per verified account</div>
+              <div class="mf-plan-sub">One-time per verified account (1800s)</div>
             </div>
             <ul class="mf-list">
-              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span><strong>30 minutes</strong> (1800s) active trial window</span></li>
               <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>Up to <strong>4K (2160p)</strong> export, zero watermark</span></li>
               <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>Verified Email/Password or Google Sign-In</span></li>
-              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>1 active device &bull; non-resetting server ledger</span></li>
+              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>1 active device seat</span></li>
+              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>Non-resetting server trial ledger</span></li>
             </ul>
-            <a href="#early-access" class="mf-btn mf-btn-secondary mf-mt-auto">Request Early Access</a>
+            <a href="#early-access" class="mf-btn mf-btn-secondary mf-mt-auto">Request Demo / Trial Info</a>
           </article>
 
           <article class="mf-plan-card mf-plan-featured">
@@ -495,320 +1090,398 @@
             </div>
             <ul class="mf-list">
               <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>Up to <strong>4K (2160p)</strong> export, zero watermark</span></li>
-              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span><strong>1 active device seat</strong></span></li>
-              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span><strong>0-second</strong> deactivation cooldown</span></li>
+              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span><strong>1 active device seat</strong> &bull; <strong>0s</strong> cooldown</span></li>
               <li><span class="mf-check" aria-hidden="true">&#10003;</span><span><strong>1-day</strong> offline lease &bull; <strong>24h</strong> online refresh</span></li>
-              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>Ed25519 signed token + Windows DPAPI persistence</span></li>
+              <li><span class="mf-check" aria-hidden="true">&#10003;</span><span>Ed25519 token + Windows DPAPI persistence</span></li>
             </ul>
-            <a href="https://wa.me/919925811505?text=Hello%2C%20I%20am%20interested%20in%20purchasing%20Motion%20Forge.%20Please%20share%20the%20current%20commercial%20offer%2C%20installation%20requirements%20and%20payment%20instructions." class="mf-btn mf-btn-whatsapp mf-mt-auto" target="_blank" rel="noopener">Buy via WhatsApp</a>
+            <a href="https://wa.me/919925811505?text=Hello%2C%20I%20would%20like%20to%20request%20the%20current%20commercial%20offer%2C%20pricing%20updates%2C%20and%20availability%20for%20Motion%20Forge%20Pro." class="mf-btn mf-btn-whatsapp mf-mt-auto" target="_blank" rel="noopener noreferrer">Request Commercial Offer</a>
           </article>
         </div>
 
-        <div class="mf-sales-band" aria-label="Direct WhatsApp sales and support options">
-          <h3>Talk Directly with SM Technologies on WhatsApp</h3>
-          <p>Choose a topic below to open WhatsApp with an editable draft message. Nothing is sent automatically.</p>
-          <div class="mf-btn-row">
-            <a href="https://wa.me/919925811505?text=Hello%2C%20I%20am%20interested%20in%20purchasing%20Motion%20Forge.%20Please%20share%20the%20current%20commercial%20offer%2C%20installation%20requirements%20and%20payment%20instructions." class="mf-btn mf-btn-whatsapp mf-btn-sm" target="_blank" rel="noopener">Buy Motion Forge</a>
-            <a href="https://wa.me/919925811505?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20Motion%20Forge%20pricing%2C%20commercial%20editions%2C%20and%20what%20is%20included." class="mf-btn mf-btn-secondary mf-btn-sm" target="_blank" rel="noopener">Ask About Pricing</a>
-            <a href="https://wa.me/919925811505?text=Hello%2C%20I%20would%20like%20to%20request%20a%20walkthrough%20or%20demo%20of%20Motion%20Forge%20before%20purchasing." class="mf-btn mf-btn-secondary mf-btn-sm" target="_blank" rel="noopener">Request Demo</a>
-            <a href="https://wa.me/919925811505?text=Hello%2C%20I%20need%20technical%20support%20or%20Windows%20compatibility%20assistance%20for%20Motion%20Forge." class="mf-btn mf-btn-secondary mf-btn-sm" target="_blank" rel="noopener">Technical Support</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 5B — PRIVACY & SECURITY -->
-    <section id="privacy-security" class="mf-section mf-section-alt" aria-labelledby="priv-heading">
-      <div class="mf-container">
-        <div class="mf-section-head">
-          <div class="mf-eyebrow">
-            <span class="mf-eyebrow-dot" aria-hidden="true"></span>
-            <span>Privacy &amp; Security</span>
-          </div>
-          <h2 id="priv-heading">Local-first media processing with transparent licensing metadata.</h2>
-          <p>Your raw footage and editing timelines remain on your Windows PC. We document exactly what data is transmitted for account authentication and license verification.</p>
-        </div>
-
-        <div class="mf-grid-3">
-          <article class="mf-card">
-            <h3>Your Videos Stay Local</h3>
-            <p>Decoding, previewing, timeline edits, audio mixing, and exports execute locally on your PC. Customer video files and project media are not automatically uploaded to SM Technologies servers.</p>
-          </article>
-          <article class="mf-card">
-            <h3>Minimal Auth &amp; License Metadata</h3>
-            <p>When you sign in or activate a license, only account identity (Firebase Auth UID/email) and a SHA-256 device fingerprint hash are transmitted over TLS 1.2+ to verify entitlements and revocations.</p>
-          </article>
-          <article class="mf-card">
-            <h3>Cryptographic Local Protection</h3>
-            <p>Private Ed25519 signing keys stay server-side in cloud secret management. The desktop app ships only the verify-only public key (<code>mf-prod-k1</code>) and stores local license state encrypted with Windows DPAPI.</p>
-          </article>
-        </div>
-
-        <div class="mf-btn-row mf-mt-8">
-          <a href="privacy.html" class="mf-btn mf-btn-secondary mf-btn-sm">Read Motion Forge Privacy Policy</a>
-          <a href="terms.html" class="mf-btn mf-btn-secondary mf-btn-sm">Read Motion Forge Terms &amp; Licensing Policy</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 5C — INSTALLATION & DELIVERY -->
-    <section id="delivery" class="mf-section" aria-labelledby="delivery-heading">
-      <div class="mf-container">
-        <div class="mf-section-head">
-          <div class="mf-eyebrow">
-            <span class="mf-eyebrow-dot" aria-hidden="true"></span>
-            <span>Purchase, Verification &amp; Delivery</span>
-          </div>
-          <h2 id="delivery-heading">Controlled manual order fulfillment via WhatsApp.</h2>
-          <p>We do not use automated online checkout or accept unverified payment screenshots. Every commercial order is independently verified before license issuance and installer delivery.</p>
-        </div>
-
-        <div class="mf-order-steps" aria-label="Manual WhatsApp order fulfillment steps">
-          <div class="mf-step-card">
-            <span class="mf-step-num">01</span>
-            <h3>Enquire on WhatsApp</h3>
-            <p>Message +91 99258 11505 to confirm your Windows setup, requirements, and edition details.</p>
-          </div>
-          <div class="mf-step-card">
-            <span class="mf-step-num">02</span>
-            <h3>Commercial Offer &amp; Payment</h3>
-            <p>We share the approved offer and official UPI/bank payment instructions directly in WhatsApp.</p>
-          </div>
-          <div class="mf-step-card">
-            <span class="mf-step-num">03</span>
-            <h3>Independent Verification</h3>
-            <p>Payment is confirmed directly in the bank/UPI statement before any order is marked verified.</p>
-          </div>
-          <div class="mf-step-card">
-            <span class="mf-step-num">04</span>
-            <h3>Order Recorded</h3>
-            <p>Your verified order is logged with edition, date, and fulfillment approval by SM Technologies.</p>
-          </div>
-          <div class="mf-step-card">
-            <span class="mf-step-num">05</span>
-            <h3>License Provisioned</h3>
-            <p>Your account entitlement is issued through the official Ed25519 licensing system (1 active device seat).</p>
-          </div>
-          <div class="mf-step-card">
-            <span class="mf-step-num">06</span>
-            <h3>Official Installer &amp; Guide</h3>
-            <p>You receive the versioned installer link (once release-cleared), SHA-256 checksum, and setup guide.</p>
-          </div>
-        </div>
-
-        <div class="mf-download-hold" role="note">
-          <div class="mf-download-hold-text">
-            <strong>Internal Preview &mdash; Access by Approval (v0.1.0 &bull; 2026-12-30) &mdash; Direct Public Download Disabled</strong>
-            <p>Direct public download is <strong>disabled</strong>. The current Windows build (<code>0.1.0</code>, 64-bit) is an <strong>unsigned Level 1 internal release build</strong> with compliant FFmpeg 7.1.6 (LGPLv3). Authenticode signing, clean Windows 10/11 acceptance, Founder interactive auth verification, and legal counsel review remain open before public release. Request approved internal access via WhatsApp.</p>
-          </div>
-          <a href="https://wa.me/919925811505?text=Hello%2C%20I%20would%20like%20to%20request%20approved%20access%20to%20the%20Motion%20Forge%20v0.1.0%20Internal%20Preview." class="mf-btn mf-btn-whatsapp mf-btn-sm" target="_blank" rel="noopener">Request Access</a>
-        </div>
-
-        <div class="mf-table-wrap">
-          <table class="mf-table" aria-label="Internal Preview 0.1.0 release notes, installation steps, and known limitations">
+        <!-- Comparison Matrix Table -->
+        <div class="mf-table-wrap mf-mt-8 mfc-reveal">
+          <table class="mf-table" aria-label="Comparison of Free, 30-Minute Pro Trial, and Pro editions">
             <thead>
               <tr>
-                <th>Release Detail</th>
-                <th>Current Internal Preview (v0.1.0)</th>
+                <th>Capability</th>
+                <th>Free</th>
+                <th>30-Min Pro Trial</th>
+                <th>Pro (Pricing TBA)</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>Release Status &amp; Date</td>
-                <td><strong>Internal Preview &mdash; Access by Approval</strong> (<code>0.1.0</code>, built <code>2026-12-30</code>) &bull; Not commercially approved</td>
+                <td>Max Export Resolution</td>
+                <td>720p (1280&times;720)</td>
+                <td>4K (2160p)</td>
+                <td>4K (2160p)</td>
               </tr>
               <tr>
-                <td>Installer Signing Status</td>
-                <td><strong>Unsigned</strong> (no Authenticode certificate yet). Approved testers receive a SHA-256 checksum to verify with <code>Get-FileHash</code> before launching. Never disable Windows Defender or antivirus.</td>
+                <td>Export Watermark</td>
+                <td>Yes (Watermarked)</td>
+                <td>None</td>
+                <td>None</td>
               </tr>
               <tr>
-                <td>Installation Summary</td>
-                <td>Per-user Windows 10/11 (64-bit) install to <code>%LOCALAPPDATA%\MotionForge Studio</code> (no admin required). Edge WebView2 auto-bootstraps if absent. Uninstall preserves user project folders.</td>
+                <td>Active Window / Duration</td>
+                <td>Ongoing Free Tier</td>
+                <td>30 min (1800s) once/account</td>
+                <td>Per active issued license</td>
               </tr>
               <tr>
-                <td>Known Limitations</td>
-                <td>Unsigned publisher warning expected; clean Windows 10/11 VM matrix pending; Founder live GUI auth pending; legal counsel review of MPL-2.0 crates &amp; EULA pending; Windows 64-bit only.</td>
+                <td>Device Seat Policy</td>
+                <td>1 active device</td>
+                <td>1 active device</td>
+                <td>1 active device (0s cooldown)</td>
               </tr>
               <tr>
-                <td>Public Download Link</td>
-                <td><strong>None published.</strong> No public installer or public Google Drive link is active.</td>
+                <td>Offline Lease</td>
+                <td>Sign-in required</td>
+                <td>Online activation required</td>
+                <td>1-day offline lease (24h refresh)</td>
+              </tr>
+              <tr>
+                <td>MCP AI Bridge &amp; Approval Gate</td>
+                <td>Read-only inspection (editing requires Trial/Pro)</td>
+                <td>Full propose / approve / execute</td>
+                <td>Full propose / approve / execute</td>
+              </tr>
+              <tr>
+                <td>License Verification</td>
+                <td>Server entitlement check</td>
+                <td>Ed25519 + DPAPI</td>
+                <td>Ed25519 + DPAPI + <code>MFREV1</code></td>
               </tr>
             </tbody>
           </table>
         </div>
-      </div>
-    </section>
 
-    <!-- SECTION 6 — SYSTEM REQUIREMENTS -->
-    <section id="requirements" class="mf-section mf-section-alt" aria-labelledby="req-heading">
-      <div class="mf-container">
-        <div class="mf-section-head">
-          <div class="mf-eyebrow">
-            <span class="mf-eyebrow-dot" aria-hidden="true"></span>
-            <span>System Requirements</span>
-          </div>
-          <h2 id="req-heading">Honest hardware notes from verified test systems.</h2>
-          <p>Minimum hardware floors are still undergoing broader QA testing and are marked TBD rather than guessed.</p>
+        <!-- Account & Offline Token Real Screenshots -->
+        <div class="mf-grid-2 mf-mt-8 mfc-reveal">
+          <article class="mf-shot-card">
+            <button type="button" class="mf-shot-trigger"
+              data-full-src="../../assets/images/motion-forge/account-license-modal.webp"
+              data-title="Account &amp; License Status Modal"
+              data-alt="Motion Forge Account and License modal showing Free tier rules, 30-minute trial policy, 1-device seat policy, and Email/Google sign-in"
+              data-caption="Real desktop capture showing Free tier export rules (Max 720p Watermarked), 30-minute trial policy, and 1-device seat policy.">
+              <img src="../../assets/images/motion-forge/account-license-modal.webp" alt="Motion Forge Account and License status modal" width="1360" height="840" loading="lazy">
+              <span class="mf-shot-zoom-badge">View full size</span>
+            </button>
+            <div class="mf-shot-body">
+              <h3>Real Capture: Account &amp; License Dialog</h3>
+              <p>Clear display of plan, export gate, 1-device seat policy, and 0-second reassignment cooldown.</p>
+            </div>
+          </article>
+
+          <article class="mf-shot-card">
+            <button type="button" class="mf-shot-trigger"
+              data-full-src="../../assets/images/motion-forge/register-offline-token.webp"
+              data-title="Account Creation &amp; Offline Ed25519 Token"
+              data-alt="Motion Forge registration modal with Email/Password verification, Google Sign-In, and Advanced Offline Ed25519 Token (MFLIC1) input"
+              data-caption="Real desktop capture showing account registration and signed offline Ed25519 license token (MFLIC1) verification.">
+              <img src="../../assets/images/motion-forge/register-offline-token.webp" alt="Motion Forge registration and offline Ed25519 token input" width="1360" height="840" loading="lazy">
+              <span class="mf-shot-zoom-badge">View full size</span>
+            </button>
+            <div class="mf-shot-body">
+              <h3>Real Capture: Offline <code>MFLIC1</code> Token Support</h3>
+              <p>Supports verified Email/Password, Google Sign-In, and signed Ed25519 offline tokens.</p>
+            </div>
+          </article>
         </div>
 
-        <div class="mf-table-wrap">
-          <table class="mf-table">
+        <!-- 3-Step License Activation Explanation -->
+        <div class="mfc-activation-strip mfc-reveal" aria-label="How license activation works">
+          <div class="mf-step-card">
+            <span class="mf-step-num">01</span>
+            <h3>Sign In Securely</h3>
+            <p>Authenticate inside the Windows app with verified Email/Password or Google Sign-In.</p>
+          </div>
+          <div class="mf-step-card">
+            <span class="mf-step-num">02</span>
+            <h3>Verify Entitlement</h3>
+            <p>Activate your one-time 30-minute trial or receive a server-signed Ed25519 Pro license (<code>mf-prod-k1</code>).</p>
+          </div>
+          <div class="mf-step-card">
+            <span class="mf-step-num">03</span>
+            <h3>Work Locally with DPAPI</h3>
+            <p>State persists encrypted on your Windows user profile with a 1-day offline lease for authorized licenses.</p>
+          </div>
+        </div>
+
+        <!-- Controlled WhatsApp Sales Band & v0.1.0 Internal Preview Notice -->
+        <div class="mf-sales-band mfc-reveal" aria-label="Direct WhatsApp enquiry options">
+          <h3>Talk Directly with SM Technologies on WhatsApp</h3>
+          <p>Select a topic below to open an editable draft message in WhatsApp (+91 99258 11505). Nothing is sent automatically.</p>
+          <div class="mf-btn-row">
+            <a href="https://wa.me/919925811505?text=Hello%2C%20I%20would%20like%20to%20request%20a%20walkthrough%20or%20demo%20of%20Motion%20Forge." class="mf-btn mf-btn-whatsapp mf-btn-sm" target="_blank" rel="noopener noreferrer">Request a Demo</a>
+            <a href="https://wa.me/919925811505?text=Hello%2C%20I%20would%20like%20to%20request%20the%20current%20commercial%20offer%20and%20pricing%20updates%20for%20Motion%20Forge%20Pro." class="mf-btn mf-btn-secondary mf-btn-sm" target="_blank" rel="noopener noreferrer">Request Commercial Offer</a>
+            <a href="https://wa.me/919925811505?text=Hello%2C%20I%20would%20like%20to%20request%20approved%20access%20to%20the%20Motion%20Forge%20v0.1.0%20Internal%20Preview." class="mf-btn mf-btn-secondary mf-btn-sm" target="_blank" rel="noopener noreferrer">Request Preview Access</a>
+            <a href="https://wa.me/919925811505?text=Hello%2C%20I%20need%20technical%20support%20or%20Windows%20compatibility%20assistance%20for%20Motion%20Forge." class="mf-btn mf-btn-secondary mf-btn-sm" target="_blank" rel="noopener noreferrer">Technical Support</a>
+          </div>
+        </div>
+
+        <!-- SECTION A: GET MOTION FORGE OFFICIAL DOWNLOAD PANEL -->
+        <div id="download" class="mfc-download-panel mfc-reveal" role="region" aria-labelledby="mfc-download-heading">
+          <div id="delivery" class="mfc-download-grid">
+            <div>
+              <span class="mfc-ch-tag">Official Windows Download &bull; Internal Preview / Early Access</span>
+              <h2 id="mfc-download-heading" class="mfc-download-heading">GET MOTION FORGE</h2>
+              <p class="mfc-download-sub">Your creative workstation. Ready for Windows.</p>
+              <div class="mfc-win-indicator">
+                <span>Windows 10 / 11 (64-bit)</span>
+                <span>&bull;</span>
+                <span>MotionForge_Setup.exe</span>
+                <span>&bull;</span>
+                <span>Unsigned Preview</span>
+              </div>
+              <div class="mfc-download-ctas">
+                <a href="https://drive.google.com/uc?export=download&amp;id=1d2a7XWNjSws7iQG6a5NCdu27e0uqP9Oa" class="mf-btn mf-btn-primary" id="mf-download-win-btn" target="_blank" rel="noopener noreferrer" aria-label="Download Motion Forge for Windows from Google Drive">DOWNLOAD FOR WINDOWS</a>
+                <a href="#team" class="mf-btn mf-btn-secondary" id="mf-download-sales-btn" aria-label="Contact SM Technologies sales team">CONTACT SALES</a>
+              </div>
+              <p class="mfc-download-alt">Direct download blocked or prefer preview? <a href="https://drive.google.com/file/d/1d2a7XWNjSws7iQG6a5NCdu27e0uqP9Oa/view?usp=sharing" target="_blank" rel="noopener noreferrer" id="mf-download-drive-view">Open on Google Drive &rarr;</a></p>
+            </div>
+
+            <div class="mfc-download-notice" role="note">
+              <strong>Security &amp; Publisher Notice</strong>
+              <p>Windows desktop application. Download only from the official SM Technologies link. Windows may show a security warning if the installer is not digitally signed. Verify the publisher and file source before running.</p>
+              <p class="mfc-drive-tip">Google Drive displays a standard virus-scan confirmation screen for <code>.exe</code> files. Click <strong>&ldquo;Download anyway&rdquo;</strong> on Google Drive, or use <em>Open on Google Drive</em> above. Current status remains <strong>Internal Preview / Early Access</strong> (not a certified or digitally signed commercial release).</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- System Requirements Table -->
+        <div id="requirements" class="mf-table-wrap mf-mt-8 mfc-reveal">
+          <table class="mf-table" aria-label="Motion Forge system requirements and release details">
             <thead>
               <tr>
-                <th>Component</th>
-                <th>Verified / Current Requirement</th>
+                <th>System / Release Detail</th>
+                <th>Verified Specification</th>
                 <th>Status Note</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td>Operating System</td>
-                <td>Windows 64-bit (Windows 10 / 11) with Microsoft Edge WebView2</td>
-                <td>macOS and Linux: <strong>Not yet supported</strong></td>
+                <td>Windows 10 / 11 (64-bit) with Microsoft Edge WebView2</td>
+                <td>macOS &amp; Linux: <strong>Not yet supported</strong></td>
               </tr>
               <tr>
                 <td>Verified Reference Hardware</td>
-                <td><code>Intel Core i7-4770</code> (4 cores / 8 threads), <code>15.89 GB</code> RAM, D3D11 capable graphics</td>
-                <td>Internal development &amp; acceptance machine</td>
+                <td><code>Intel Core i7-4770</code> (4C/8T), <code>15.89 GB</code> RAM, D3D11 GPU</td>
+                <td>Internal development &amp; QA machine</td>
               </tr>
               <tr>
                 <td>Minimum Hardware Floor</td>
-                <td><strong>TBD</strong> &mdash; pending broader multi-machine QA benchmarking</td>
-                <td>Will be published prior to public installer release</td>
+                <td><strong>TBD</strong> &mdash; pending multi-machine QA benchmarking</td>
+                <td>Published before public release</td>
               </tr>
               <tr>
                 <td>Disk / Scratch Space</td>
-                <td><code>&ge; 5 GiB</code> recommended free space (configurable scratch directory; 15% low-space warning threshold)</td>
-                <td>Required for proxy media &amp; preview frame cache</td>
+                <td><code>&ge; 5 GiB</code> recommended free space (15% warning threshold)</td>
+                <td>Proxies, preview cache &amp; waveforms</td>
               </tr>
               <tr>
-                <td>Internet &amp; Offline Lease</td>
-                <td>Internet required for sign-in, 30-min trial activation, and 24-hour online refresh</td>
-                <td><code>1-day</code> offline lease for authorized licenses</td>
+                <td>Installer Signing</td>
+                <td><strong>Unsigned</strong> per-user NSIS (<code>%LOCALAPPDATA%\MotionForge Studio</code>)</td>
+                <td>Approved testers verify SHA-256 via <code>Get-FileHash</code></td>
               </tr>
               <tr>
-                <td>License Security</td>
-                <td>Ed25519 verify-only public key (<code>mf-prod-k1</code>), <code>MFREV1</code> revocation check, Windows DPAPI storage</td>
-                <td>No private signing keys inside desktop app</td>
+                <td>Media Engine</td>
+                <td>Bundled <strong>FFmpeg 7.1.6</strong> shared LGPLv3 (<code>--disable-gpl --disable-nonfree</code>)</td>
+                <td>Implemented; formal legal review pending</td>
+              </tr>
+              <tr>
+                <td>Privacy &amp; Legal Docs</td>
+                <td>Local media processing; minimal auth/device-hash metadata over TLS 1.2+</td>
+                <td><a href="privacy.html" class="mf-accent-link">Privacy Policy</a> &bull; <a href="terms.html" class="mf-accent-link">Terms</a></td>
               </tr>
             </tbody>
           </table>
         </div>
+
+        <!-- 6-Step Manual Fulfillment -->
+        <div class="mf-order-steps mfc-reveal" aria-label="Manual WhatsApp order fulfillment steps">
+          <div class="mf-step-card">
+            <span class="mf-step-num">01</span>
+            <h3>Enquire on WhatsApp</h3>
+            <p>Message +91 99258 11505 to confirm your Windows PC and edition needs.</p>
+          </div>
+          <div class="mf-step-card">
+            <span class="mf-step-num">02</span>
+            <h3>Commercial Offer</h3>
+            <p>Receive the approved offer and official UPI/bank instructions directly in WhatsApp.</p>
+          </div>
+          <div class="mf-step-card">
+            <span class="mf-step-num">03</span>
+            <h3>Bank Verification</h3>
+            <p>Payments are confirmed independently in the bank/UPI statement &mdash; never by screenshot alone.</p>
+          </div>
+          <div class="mf-step-card">
+            <span class="mf-step-num">04</span>
+            <h3>Order Recorded</h3>
+            <p>Verified order logged with edition, date, and fulfillment approval.</p>
+          </div>
+          <div class="mf-step-card">
+            <span class="mf-step-num">05</span>
+            <h3>License Provisioned</h3>
+            <p>Account entitlement issued through the official Ed25519 licensing system (1 device seat).</p>
+          </div>
+          <div class="mf-step-card">
+            <span class="mf-step-num">06</span>
+            <h3>Installer &amp; Checksum</h3>
+            <p>Receive versioned installer link (once release-cleared), SHA-256 checksum, and guide.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- SECTION 7 — FAQ ACCORDION -->
-    <section id="faq" class="mf-section" aria-labelledby="faq-heading">
+    <!-- CHAPTER 12 — FINAL CONVERSION, FAQ & EARLY ACCESS -->
+    <section id="faq" class="mfc-chapter mfc-chapter-alt" aria-labelledby="faq-heading">
       <div class="mf-container">
-        <div class="mf-section-head">
-          <div class="mf-eyebrow">
-            <span class="mf-eyebrow-dot" aria-hidden="true"></span>
-            <span>Frequently Asked Questions</span>
-          </div>
-          <h2 id="faq-heading">Clear answers about how Motion Forge works.</h2>
+        <div class="mfc-ch-head mfc-ch-head-center mfc-reveal">
+          <span class="mfc-ch-tag">Chapter 12 &bull; Frequently Asked Questions</span>
+          <h2 id="faq-heading">Clear answers before you request access.</h2>
         </div>
 
-        <div class="mf-faq-list">
+        <div class="mf-faq-list mfc-reveal">
           <div class="mf-faq-item">
             <button type="button" class="mf-faq-trigger" aria-expanded="false" aria-controls="mf-faq-1">
-              <span>Can an AI agent change or save my project without my permission?</span>
+              <span>Which AI agents can connect to Motion Forge?</span>
               <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </button>
             <div id="mf-faq-1" class="mf-faq-panel" hidden>
-              Sensitive actions require explicit human review through the AI Proposal Approval Queue (<code>ai.propose &rarr; ai.approve &rarr; ai.execute</code>), bound to the normalized parameter SHA-256 hash and expected project revision. Unapproved AI mutations are routed to shadow recovery instead of overwriting your primary project file.
+              Motion Forge bundles a zero-dependency <strong>MCP 2024-11-05</strong> stdio server (<code>motionforge.exe mcp</code>) with 107 structured tools and 6 resources. External MCP-compatible agents such as <strong>Antigravity</strong>, <strong>Claude Desktop</strong>, and <strong>Cursor</strong> connect when you enable the local Live Bridge inside the desktop app.
             </div>
           </div>
 
           <div class="mf-faq-item">
             <button type="button" class="mf-faq-trigger" aria-expanded="false" aria-controls="mf-faq-2">
-              <span>Does Motion Forge require a constant internet connection?</span>
+              <span>Can an AI agent change or save my project without my permission?</span>
               <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </button>
             <div id="mf-faq-2" class="mf-faq-panel" hidden>
-              Core editing and media processing run locally on your Windows desktop. Internet is required for account sign-in, starting the 30-minute trial, and periodic 24-hour online license refreshes. Authorized Pro licenses include a 1-day offline lease persisted with Windows DPAPI.
+              No. Sensitive and mutating operations require explicit human approval in the AI Proposal Approval Queue (<code>ai.propose &rarr; ai.approve &rarr; ai.execute</code>), bound to the normalized parameter SHA-256 hash and expected project revision. Unapproved AI mutations write to shadow recovery instead of overwriting your primary project file.
             </div>
           </div>
 
           <div class="mf-faq-item">
             <button type="button" class="mf-faq-trigger" aria-expanded="false" aria-controls="mf-faq-3">
-              <span>How long is the Pro trial and can it be reset?</span>
+              <span>Does this website connect to Motion Forge on my computer?</span>
               <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </button>
             <div id="mf-faq-3" class="mf-faq-panel" hidden>
-              The Pro evaluation trial is <strong>30 minutes</strong> (1800 seconds), not 30 days. It is issued once per verified Email/Password or Google account and cannot be reset or extended by re-requesting it on the client.
+              No. The interactive walkthrough on this page is strictly a browser-side simulation. Real AI connections stay loopback-only on your PC (<code>127.0.0.1</code>) protected by a 256-bit <code>X-MF-Token</code> and Windows current-user ACLs.
             </div>
           </div>
 
           <div class="mf-faq-item">
             <button type="button" class="mf-faq-trigger" aria-expanded="false" aria-controls="mf-faq-4">
-              <span>What is the difference between Free and Pro?</span>
+              <span>Does Motion Forge have built-in visual scene detection?</span>
               <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </button>
             <div id="mf-faq-4" class="mf-faq-panel" hidden>
-              The Free tier exports up to <strong>720p</strong> with a watermark. The 30-minute Pro Trial and Pro edition unlock up to <strong>4K (2160p)</strong> export without a watermark, backed by server-verified Ed25519 licensing. Commercial pricing will be announced separately.
+              Today, clip organization uses FFprobe metadata, filenames, transcripts (when optional Whisper is installed), shot-list manifests, and text-based semantic indexing. Automated visual scene classification requires an external vision-capable AI agent.
             </div>
           </div>
 
           <div class="mf-faq-item">
             <button type="button" class="mf-faq-trigger" aria-expanded="false" aria-controls="mf-faq-5">
-              <span>How many devices can use one license?</span>
+              <span>Which FFmpeg version and export codecs are packaged?</span>
               <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </button>
             <div id="mf-faq-5" class="mf-faq-panel" hidden>
-              Each account supports <strong>1 active device seat</strong> at a time with a <strong>0-second deactivation cooldown</strong>, allowing straightforward reassignment when moving to another authorized Windows PC.
+              Build <code>v0.1.0</code> packages shared-library <strong>FFmpeg 7.1.6 (LGPLv3)</strong> compiled with <code>--enable-version3 --enable-shared --disable-gpl --disable-nonfree</code>. Export choices include H.264 QuickSync (<code>h264_qsv</code>), H.264/HEVC Media Foundation (<code>h264_mf</code>, <code>hevc_mf</code>), <code>mpeg4</code>, Apple ProRes 422 (<code>prores_ks</code>), and lossless <code>ffv1</code>.
             </div>
           </div>
 
           <div class="mf-faq-item">
             <button type="button" class="mf-faq-trigger" aria-expanded="false" aria-controls="mf-faq-6">
-              <span>How are licenses verified and protected?</span>
+              <span>Does Motion Forge upload my raw videos or projects?</span>
               <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </button>
             <div id="mf-faq-6" class="mf-faq-panel" hidden>
-              Licenses are signed server-side using Ed25519 (private keys remain in cloud secret management and are never shipped inside the desktop app). The Windows client performs verify-only signature checks, device-hash binding, clock-rollback protection, and <code>MFREV1</code> revocation validation, storing local state with Windows DPAPI.
+              No. Media decoding, editing, audio mixing, previews, and exports execute locally on your Windows PC. Only Firebase Auth account identity and a domain-separated SHA-256 device hash are transmitted over TLS 1.2+ for license verification.
             </div>
           </div>
 
           <div class="mf-faq-item">
             <button type="button" class="mf-faq-trigger" aria-expanded="false" aria-controls="mf-faq-7">
-              <span>Where can I download Motion Forge right now?</span>
+              <span>Does it require a constant internet connection?</span>
               <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </button>
             <div id="mf-faq-7" class="mf-faq-panel" hidden>
-              Public download is disabled because a digitally signed commercial installer is not yet published. Internal Preview <code>v0.1.0</code> (unsigned Level 1 build) is available strictly by approval via WhatsApp (<strong>+91 99258 11505</strong>) with SHA-256 verification instructions. No public installer or Drive link is active.
+              Core editing works locally. Internet is required for sign-in, starting the 30-minute trial, and 24-hour online license refreshes. Authorized Pro licenses include a bounded <strong>1-day offline lease</strong> encrypted with Windows DPAPI.
             </div>
           </div>
 
           <div class="mf-faq-item">
             <button type="button" class="mf-faq-trigger" aria-expanded="false" aria-controls="mf-faq-8">
-              <span>How can I contact support or ask a technical question?</span>
+              <span>How long is the Pro trial and can it be reset?</span>
               <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </button>
             <div id="mf-faq-8" class="mf-faq-panel" hidden>
-              Message SM Technologies directly on WhatsApp at <strong>+91 99258 11505</strong> or email <strong>smtechie7@gmail.com</strong>. You can also visit the Veristock Pro Support Center for documentation.
+              The Pro evaluation trial is <strong>30 minutes</strong> (1800 seconds), not 30 days. It is granted once per verified Email/Password or Google account on a non-resetting server ledger.
+            </div>
+          </div>
+
+          <div class="mf-faq-item">
+            <button type="button" class="mf-faq-trigger" aria-expanded="false" aria-controls="mf-faq-9">
+              <span>What is the difference between Free and Pro?</span>
+              <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="mf-faq-9" class="mf-faq-panel" hidden>
+              The Free tier exports up to <strong>720p</strong> with a watermark. The 30-minute Pro Trial and Pro edition unlock up to <strong>4K (2160p)</strong> watermark-free export on 1 active device seat with 0-second deactivation cooldown. Commercial pricing is TBA.
+            </div>
+          </div>
+
+          <div class="mf-faq-item">
+            <button type="button" class="mf-faq-trigger" aria-expanded="false" aria-controls="mf-faq-10">
+              <span>Why might Windows show an unsigned publisher warning on v0.1.0?</span>
+              <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="mf-faq-10" class="mf-faq-panel" hidden>
+              Internal Preview <code>v0.1.0</code> does not yet carry an Authenticode code-signing certificate. Approved preview testers receive an official SHA-256 checksum to verify with <code>Get-FileHash</code> before launching. Never disable Windows Defender or antivirus.
+            </div>
+          </div>
+
+          <div class="mf-faq-item">
+            <button type="button" class="mf-faq-trigger" aria-expanded="false" aria-controls="mf-faq-11">
+              <span>When will commercial pricing and public downloads launch?</span>
+              <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="mf-faq-11" class="mf-faq-panel" hidden>
+              Public downloads and commercial pricing will be announced after Authenticode signing, clean Windows 10/11 acceptance testing, Founder interactive auth verification, and formal legal counsel review are complete. Register for Early Access below to be notified first.
+            </div>
+          </div>
+
+          <div class="mf-faq-item">
+            <button type="button" class="mf-faq-trigger" aria-expanded="false" aria-controls="mf-faq-12">
+              <span>How do I contact SM Technologies or request a demo?</span>
+              <svg class="mf-faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="mf-faq-12" class="mf-faq-panel" hidden>
+              Message Founder Hasnain Raza Memon on WhatsApp at <strong>+91 99258 11505</strong> or email <strong>hasnainrazamemon9@gmail.com</strong>. For marketing, reseller, or commercial discussions, reach Product Manager Harun Pathan at <strong>+91 98240 69400</strong>.
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 8 — EARLY ACCESS -->
-    <section id="early-access" class="mf-section mf-section-alt" aria-labelledby="ea-heading">
+    <!-- Early Access Registration -->
+    <section id="early-access" class="mfc-chapter" aria-labelledby="ea-heading">
       <div class="mf-container">
-        <div class="mf-section-head">
-          <div class="mf-eyebrow">
-            <span class="mf-eyebrow-dot" aria-hidden="true"></span>
-            <span>Early Access</span>
-          </div>
+        <div class="mfc-ch-head mfc-ch-head-center mfc-reveal">
+          <span class="mfc-ch-tag">Early Access &amp; Demo Requests</span>
           <h2 id="ea-heading">Join Motion Forge Early Access.</h2>
-          <p>Share your contact details to receive updates when public early access builds, pricing, and checkout launch.</p>
+          <p>Receive updates when signed builds, commercial pricing, and wider preview slots open.</p>
         </div>
 
-        <div class="mf-form-shell">
+        <div class="mf-form-shell mfc-reveal">
           <div id="mf-form-alert" class="mf-alert" role="alert" aria-live="polite" hidden></div>
 
           <form id="mf-early-access-form" novalidate>
             <input type="text" name="_honey" class="mf-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" id="mf-role-input" name="creator_role" value="">
 
             <div class="mf-form-grid">
               <div class="mf-field">
@@ -827,8 +1500,19 @@
               </div>
 
               <div class="mf-field mf-field-full">
+                <label>Primary Role (Optional)</label>
+                <div class="mfc-role-chips" role="group" aria-label="Select your primary role">
+                  <button type="button" class="mfc-role-chip" data-role="YouTube Creator" aria-pressed="false">YouTube Creator</button>
+                  <button type="button" class="mfc-role-chip" data-role="Client / Agency Editor" aria-pressed="false">Agency Editor</button>
+                  <button type="button" class="mfc-role-chip" data-role="Reels / Short-Form" aria-pressed="false">Reels / Short-Form</button>
+                  <button type="button" class="mfc-role-chip" data-role="AI / MCP Developer" aria-pressed="false">AI / MCP Developer</button>
+                  <button type="button" class="mfc-role-chip" data-role="VeriStock Merchant" aria-pressed="false">VeriStock Merchant</button>
+                </div>
+              </div>
+
+              <div class="mf-field mf-field-full">
                 <label for="mf-usage">Intended Usage (Optional)</label>
-                <textarea id="mf-usage" name="intended_usage" class="mf-input" placeholder="E.g., YouTube documentaries, client video editing, AI-assisted timeline workflows..."></textarea>
+                <textarea id="mf-usage" name="intended_usage" class="mf-input" placeholder="E.g., documentaries, Pulse product reels, MCP-assisted timeline prep..."></textarea>
               </div>
 
               <div class="mf-field mf-field-full">
@@ -844,42 +1528,93 @@
             </div>
           </form>
 
-          <p class="mf-form-note">Prefer direct chat? <a href="https://wa.me/919925811505?text=Hello%2C%20I%20am%20interested%20in%20Motion%20Forge.%20I%20visited%20the%20Veristock%20Pro%20website%20and%20would%20like%20to%20know%20more%20about%20the%20product." target="_blank" rel="noopener" class="mf-accent-link">Message us on WhatsApp (+91 99258 11505)</a>.</p>
+          <p class="mf-form-note">Prefer direct chat? <a href="https://wa.me/919925811505?text=Hello%2C%20I%20am%20interested%20in%20Motion%20Forge.%20I%20visited%20the%20Veristock%20Pro%20website%20and%20would%20like%20to%20know%20more%20about%20the%20product." target="_blank" rel="noopener noreferrer" class="mf-accent-link">Message us on WhatsApp (+91 99258 11505)</a>.</p>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 9 — SUPPORT & SHARE -->
-    <section id="support" class="mf-section" aria-labelledby="support-heading">
+    <!-- SECTION B & C: OFFICIAL SM TECHNOLOGIES TEAM & OFFICE LOCATION -->
+    <section id="team" class="mfc-chapter mfc-chapter-alt" aria-labelledby="team-heading">
       <div class="mf-container">
-        <div class="mf-section-head">
-          <div class="mf-eyebrow">
-            <span class="mf-eyebrow-dot" aria-hidden="true"></span>
-            <span>Support &amp; Official Contact</span>
-          </div>
-          <h2 id="support-heading">Direct help from SM Technologies.</h2>
-          <p>Reach out for early access questions, technical compatibility checks, or sharing this product page.</p>
+        <div class="mfc-ch-head mfc-ch-head-center mfc-reveal">
+          <span class="mfc-ch-tag">Official SM Technologies Team</span>
+          <h2 id="team-heading">Direct access to the people behind Motion Forge.</h2>
+          <p>Reach the Founder for product and technical queries, or our Product Manager for reseller, marketing, and commercial discussions.</p>
         </div>
 
-        <div class="mf-grid-3">
-          <article class="mf-card">
-            <h3>WhatsApp Support</h3>
-            <p>Start a direct chat with SM Technologies pre-filled for Motion Forge inquiries.</p>
-            <a href="https://wa.me/919925811505?text=Hello%2C%20I%20am%20interested%20in%20Motion%20Forge.%20I%20visited%20the%20Veristock%20Pro%20website%20and%20would%20like%20to%20know%20more%20about%20the%20product." class="mf-btn mf-btn-whatsapp mf-btn-sm mf-mt-auto" target="_blank" rel="noopener">+91 99258 11505</a>
+        <div class="mfc-team-grid mfc-reveal">
+          <!-- CARD 1: FOUNDER & DEVELOPER -->
+          <article class="mfc-profile-card mfc-profile-card-founder">
+            <span class="mfc-role-label">FOUNDER &amp; DEVELOPER</span>
+            <h3 class="mfc-profile-name">Hasnain Raza Memon</h3>
+            <p class="mfc-profile-org">SM Technologies</p>
+            <div class="mfc-contact-lines">
+              <span>Phone: +91 99258 11505</span>
+              <span>Email: hasnainrazamemon9@gmail.com</span>
+            </div>
+            <div class="mfc-scope-list" aria-label="Founder contact topics">
+              <span class="mfc-scope-chip">Product &amp; Technical</span>
+              <span class="mfc-scope-chip">MCP &amp; AI Workflows</span>
+              <span class="mfc-scope-chip">Licensing &amp; Support</span>
+            </div>
+            <div class="mfc-profile-actions">
+              <a href="tel:+919925811505" class="mf-btn mf-btn-secondary mf-btn-sm" id="btn-call-founder" aria-label="Call Founder Hasnain Raza Memon at +91 99258 11505">Call Founder</a>
+              <a href="https://wa.me/919925811505" class="mf-btn mf-btn-whatsapp mf-btn-sm" id="btn-wa-founder" target="_blank" rel="noopener noreferrer" aria-label="Chat with Founder Hasnain Raza Memon on WhatsApp">WhatsApp Founder</a>
+              <a href="mailto:hasnainrazamemon9@gmail.com" class="mf-btn mf-btn-primary mf-btn-sm" id="btn-email-founder" aria-label="Email Founder Hasnain Raza Memon">Email Founder</a>
+            </div>
           </article>
 
-          <article class="mf-card">
-            <h3>Email Support</h3>
-            <p>Send detailed workflow questions, hardware specs, or early access requests directly via email.</p>
-            <a href="mailto:smtechie7@gmail.com?subject=Motion%20Forge%20Inquiry" class="mf-btn mf-btn-secondary mf-btn-sm mf-mt-auto">smtechie7@gmail.com</a>
+          <!-- CARD 2: PRODUCT MANAGER -->
+          <article class="mfc-profile-card">
+            <span class="mfc-role-label mfc-role-label-amber">PRODUCT MANAGER &ndash; MARKETING &amp; RESELLER RELATIONS</span>
+            <h3 class="mfc-profile-name">Harun Pathan</h3>
+            <p class="mfc-profile-org">SM Technologies</p>
+            <div class="mfc-contact-lines">
+              <span>Phone: +91 98240 69400</span>
+            </div>
+            <div class="mfc-scope-list" aria-label="Product Manager enquiry areas">
+              <span class="mfc-scope-chip">Product Enquiries</span>
+              <span class="mfc-scope-chip">Reseller Enquiries</span>
+              <span class="mfc-scope-chip">Marketing &amp; Distribution</span>
+              <span class="mfc-scope-chip">Demo Requests</span>
+              <span class="mfc-scope-chip">Commercial Discussions</span>
+              <span class="mfc-scope-chip">Purchase Assistance</span>
+            </div>
+            <div class="mfc-profile-actions">
+              <a href="tel:+919824069400" class="mf-btn mf-btn-secondary mf-btn-sm" id="btn-call-pm" aria-label="Call Product Manager Harun Pathan at +91 98240 69400">Call Product Manager</a>
+              <a href="https://wa.me/919824069400" class="mf-btn mf-btn-whatsapp mf-btn-sm" id="btn-wa-pm" target="_blank" rel="noopener noreferrer" aria-label="Chat with Product Manager Harun Pathan on WhatsApp">WhatsApp Product Manager</a>
+            </div>
           </article>
+        </div>
 
-          <article class="mf-card">
-            <h3>Share / QR Link</h3>
-            <p>Copy the canonical Motion Forge URL for WhatsApp, Instagram bio, YouTube descriptions, or QR codes.</p>
-            <button type="button" id="mf-copy-link-btn" class="mf-btn mf-btn-secondary mf-btn-sm mf-mt-auto">Copy Product Link</button>
-            <div id="mf-copy-status" class="mf-copy-status" aria-live="polite"></div>
-          </article>
+        <!-- SECTION C: OFFICE LOCATION -->
+        <div id="office" class="mfc-office-card mfc-reveal">
+          <div class="mfc-office-info">
+            <span class="mfc-ch-tag">Office Location</span>
+            <h3>SM Technologies</h3>
+            <p>Murlidhar Complex, G-2, Mahendra Shah, Bhalej Road,<br>Anand, Gujarat, India.</p>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Murlidhar+Complex+G-2+Mahendra+Shah+Bhalej+Road+Anand+Gujarat+India" class="mf-btn mf-btn-secondary" id="btn-office-maps" target="_blank" rel="noopener noreferrer" aria-label="Search SM Technologies office address on Google Maps">Open in Google Maps &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Conversion Band & Share -->
+    <section id="support" class="mfc-chapter" aria-labelledby="final-cta-heading">
+      <div class="mf-container">
+        <div class="mfc-final-cta mfc-reveal">
+          <div class="mf-eyebrow">
+            <span class="mf-eyebrow-dot" aria-hidden="true"></span>
+            <span>Ready When You Are</span>
+          </div>
+          <h2 id="final-cta-heading">Edit faster with AI. Keep final control.</h2>
+          <p>Explore the interactive workflow, request an approved v0.1.0 Internal Preview walkthrough, or reach SM Technologies directly on WhatsApp.</p>
+          <div class="mfc-hero-ctas">
+            <a href="https://wa.me/919925811505?text=Hello%2C%20I%20would%20like%20to%20request%20a%20walkthrough%20or%20demo%20of%20Motion%20Forge." class="mf-btn mf-btn-whatsapp" target="_blank" rel="noopener noreferrer">Request Demo on WhatsApp</a>
+            <a href="#ai-workflow" class="mf-btn mf-btn-primary">Replay AI Workflow</a>
+            <button type="button" id="mf-copy-link-btn" class="mf-btn mf-btn-secondary">Copy Product Link</button>
+          </div>
+          <div id="mf-copy-status" class="mf-copy-status" aria-live="polite"></div>
         </div>
       </div>
     </section>
@@ -907,7 +1642,7 @@
       </div>
 
       <div class="footer-col">
-        <h4>Products</h4>
+        <h3>Products</h3>
         <ul>
           <li><a href="../index.html">All Products</a></li>
           <li><a href="index.html">Motion Forge (Desktop)</a></li>
@@ -917,7 +1652,7 @@
       </div>
 
       <div class="footer-col">
-        <h4>Compliance &amp; Help</h4>
+        <h3>Compliance &amp; Help</h3>
         <ul>
           <li><a href="privacy.html">Motion Forge Privacy Policy</a></li>
           <li><a href="terms.html">Motion Forge Terms &amp; Licensing</a></li>
@@ -930,10 +1665,12 @@
       </div>
 
       <div class="footer-col">
-        <h4>Company</h4>
+        <h3>Company</h3>
         <p><strong>SM Technologies</strong></p>
-        <p class="mf-footer-meta">Email: smtechie7@gmail.com</p>
-        <p class="mf-footer-meta-tight">WhatsApp: +91 99258 11505</p>
+        <p class="mf-footer-meta">Email: <a href="mailto:hasnainrazamemon9@gmail.com">hasnainrazamemon9@gmail.com</a></p>
+        <p class="mf-footer-meta-tight">Founder: <a href="tel:+919925811505">+91 99258 11505</a></p>
+        <p class="mf-footer-meta-tight">Product Manager: <a href="tel:+919824069400">+91 98240 69400</a></p>
+        <p class="mf-footer-meta-tight">Anand, Gujarat, India</p>
       </div>
     </div>
 
@@ -957,7 +1694,7 @@
           <button type="button" id="mf-lightbox-close" class="mf-lightbox-btn" aria-label="Close screenshot viewer">&times;</button>
         </div>
       </div>
-      <img id="mf-lightbox-img" class="mf-lightbox-img" src="../../assets/images/motion-forge/studio-workspace.png" alt="Motion Forge screenshot preview">
+      <img id="mf-lightbox-img" class="mf-lightbox-img" src="../../assets/images/motion-forge/studio-workspace.webp" alt="Motion Forge screenshot preview" width="1360" height="840">
       <div id="mf-lightbox-caption" class="mf-lightbox-caption"></div>
     </div>
   </div>
@@ -965,7 +1702,7 @@
   <!-- Floating Motion Forge WhatsApp Button -->
   <div class="whatsapp-float" id="whatsapp-float-widget">
     <span class="whatsapp-float-tooltip">Motion Forge on WhatsApp</span>
-    <a href="https://wa.me/919925811505?text=Hello%2C%20I%20am%20interested%20in%20Motion%20Forge.%20I%20visited%20the%20Veristock%20Pro%20website%20and%20would%20like%20to%20know%20more%20about%20the%20product." class="whatsapp-float-btn" target="_blank" rel="noopener" id="mf-whatsapp-float-btn" aria-label="Chat about Motion Forge on WhatsApp">
+    <a href="https://wa.me/919925811505?text=Hello%2C%20I%20am%20interested%20in%20Motion%20Forge.%20I%20visited%20the%20Veristock%20Pro%20website%20and%20would%20like%20to%20know%20more%20about%20the%20product." class="whatsapp-float-btn" target="_blank" rel="noopener noreferrer" id="mf-whatsapp-float-btn" aria-label="Chat about Motion Forge on WhatsApp">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path>
       </svg>
@@ -974,5 +1711,6 @@
 
   <script src="../../assets/js/main.js" defer></script>
   <script src="../../assets/js/motion-forge.js" defer></script>
+  <script src="../../assets/js/motion-forge-demo.js" defer></script>
 </body>
 </html>

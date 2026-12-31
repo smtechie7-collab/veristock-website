@@ -1,0 +1,356 @@
+{
+  "baseUrl": "http://127.0.0.1:50967",
+  "routes": [
+    {
+      "route": "/",
+      "consoleErrors": [],
+      "pageExceptions": [],
+      "metrics": {
+        "1440x900": {
+          "overflow": false,
+          "scrollW": 1425,
+          "innerW": 1440,
+          "brokenImgs": [],
+          "totalImgs": 4,
+          "menuBtnOk": true
+        },
+        "1280x720": {
+          "overflow": false,
+          "scrollW": 1265,
+          "innerW": 1280,
+          "brokenImgs": [],
+          "totalImgs": 4,
+          "menuBtnOk": true
+        },
+        "768x1024": {
+          "overflow": false,
+          "scrollW": 768,
+          "innerW": 768,
+          "brokenImgs": [],
+          "totalImgs": 4,
+          "menuBtnOk": true
+        },
+        "375x812": {
+          "overflow": false,
+          "scrollW": 375,
+          "innerW": 375,
+          "brokenImgs": [],
+          "totalImgs": 4,
+          "menuBtnOk": true
+        }
+      }
+    },
+    {
+      "route": "/products/",
+      "consoleErrors": [],
+      "pageExceptions": [],
+      "metrics": {
+        "1440x900": {
+          "overflow": false,
+          "scrollW": 1425,
+          "innerW": 1440,
+          "brokenImgs": [],
+          "totalImgs": 2,
+          "menuBtnOk": true
+        },
+        "1280x720": {
+          "overflow": false,
+          "scrollW": 1265,
+          "innerW": 1280,
+          "brokenImgs": [],
+          "totalImgs": 2,
+          "menuBtnOk": true
+        },
+        "768x1024": {
+          "overflow": false,
+          "scrollW": 768,
+          "innerW": 768,
+          "brokenImgs": [],
+          "totalImgs": 2,
+          "menuBtnOk": true
+        },
+        "375x812": {
+          "overflow": false,
+          "scrollW": 375,
+          "innerW": 375,
+          "brokenImgs": [],
+          "totalImgs": 2,
+          "menuBtnOk": true
+        }
+      }
+    },
+    {
+      "route": "/products/motion-forge/",
+      "consoleErrors": [],
+      "pageExceptions": [],
+      "metrics": {
+        "1440x900": {
+          "overflow": false,
+          "scrollW": 1425,
+          "innerW": 1440,
+          "brokenImgs": [],
+          "totalImgs": 19,
+          "menuBtnOk": true
+        },
+        "1280x720": {
+          "overflow": false,
+          "scrollW": 1265,
+          "innerW": 1280,
+          "brokenImgs": [],
+          "totalImgs": 19,
+          "menuBtnOk": true
+        },
+        "768x1024": {
+          "overflow": false,
+          "scrollW": 768,
+          "innerW": 768,
+          "brokenImgs": [],
+          "totalImgs": 19,
+          "menuBtnOk": true
+        },
+        "375x812": {
+          "overflow": false,
+          "scrollW": 375,
+          "innerW": 375,
+          "brokenImgs": [],
+          "totalImgs": 19,
+          "menuBtnOk": true
+        }
+      }
+    },
+    {
+      "route": "/products/motion-forge/privacy.html",
+      "consoleErrors": [],
+      "pageExceptions": [],
+      "metrics": {
+        "1440x900": {
+          "overflow": false,
+          "scrollW": 1425,
+          "innerW": 1440,
+          "brokenImgs": [],
+          "totalImgs": 1,
+          "menuBtnOk": true
+        },
+        "1280x720": {
+          "overflow": false,
+          "scrollW": 1265,
+          "innerW": 1280,
+          "brokenImgs": [],
+          "totalImgs": 1,
+          "menuBtnOk": true
+        },
+        "768x1024": {
+          "overflow": false,
+          "scrollW": 768,
+          "innerW": 768,
+          "brokenImgs": [],
+          "totalImgs": 1,
+          "menuBtnOk": true
+        },
+        "375x812": {
+          "overflow": false,
+          "scrollW": 375,
+          "innerW": 375,
+          "brokenImgs": [],
+          "totalImgs": 1,
+          "menuBtnOk": true
+        }
+      }
+    },
+    {
+      "route": "/products/motion-forge/terms.html",
+      "consoleErrors": [],
+      "pageExceptions": [],
+      "metrics": {
+        "1440x900": {
+          "overflow": false,
+          "scrollW": 1425,
+          "innerW": 1440,
+          "brokenImgs": [],
+          "totalImgs": 1,
+          "menuBtnOk": true
+        },
+        "1280x720": {
+          "overflow": false,
+          "scrollW": 1265,
+          "innerW": 1280,
+          "brokenImgs": [],
+          "totalImgs": 1,
+          "menuBtnOk": true
+        },
+        "768x1024": {
+          "overflow": false,
+          "scrollW": 768,
+          "innerW": 768,
+          "brokenImgs": [],
+          "totalImgs": 1,
+          "menuBtnOk": true
+        },
+        "375x812": {
+          "overflow": false,
+          "scrollW": 375,
+          "innerW": 375,
+          "brokenImgs": [],
+          "totalImgs": 1,
+          "menuBtnOk": true
+        }
+      }
+    },
+    {
+      "route": "/privacy.html",
+      "consoleErrors": [],
+      "pageExceptions": [],
+      "metrics": {
+        "1440x900": {
+          "overflow": false,
+          "scrollW": 1425,
+          "innerW": 1440,
+          "brokenImgs": [],
+          "totalImgs": 0,
+          "menuBtnOk": true
+        },
+        "1280x720": {
+          "overflow": false,
+          "scrollW": 1265,
+          "innerW": 1280,
+          "brokenImgs": [],
+          "totalImgs": 0,
+          "menuBtnOk": true
+        },
+        "768x1024": {
+          "overflow": false,
+          "scrollW": 768,
+          "innerW": 768,
+          "brokenImgs": [],
+          "totalImgs": 0,
+          "menuBtnOk": true
+        },
+        "375x812": {
+          "overflow": false,
+          "scrollW": 375,
+          "innerW": 375,
+          "brokenImgs": [],
+          "totalImgs": 0,
+          "menuBtnOk": true
+        }
+      }
+    },
+    {
+      "route": "/terms.html",
+      "consoleErrors": [],
+      "pageExceptions": [],
+      "metrics": {
+        "1440x900": {
+          "overflow": false,
+          "scrollW": 1425,
+          "innerW": 1440,
+          "brokenImgs": [],
+          "totalImgs": 0,
+          "menuBtnOk": true
+        },
+        "1280x720": {
+          "overflow": false,
+          "scrollW": 1265,
+          "innerW": 1280,
+          "brokenImgs": [],
+          "totalImgs": 0,
+          "menuBtnOk": true
+        },
+        "768x1024": {
+          "overflow": false,
+          "scrollW": 768,
+          "innerW": 768,
+          "brokenImgs": [],
+          "totalImgs": 0,
+          "menuBtnOk": true
+        },
+        "375x812": {
+          "overflow": false,
+          "scrollW": 375,
+          "innerW": 375,
+          "brokenImgs": [],
+          "totalImgs": 0,
+          "menuBtnOk": true
+        }
+      }
+    },
+    {
+      "route": "/account-deletion/",
+      "consoleErrors": [],
+      "pageExceptions": [],
+      "metrics": {
+        "1440x900": {
+          "overflow": false,
+          "scrollW": 1425,
+          "innerW": 1440,
+          "brokenImgs": [],
+          "totalImgs": 0,
+          "menuBtnOk": true
+        },
+        "1280x720": {
+          "overflow": false,
+          "scrollW": 1265,
+          "innerW": 1280,
+          "brokenImgs": [],
+          "totalImgs": 0,
+          "menuBtnOk": true
+        },
+        "768x1024": {
+          "overflow": false,
+          "scrollW": 768,
+          "innerW": 768,
+          "brokenImgs": [],
+          "totalImgs": 0,
+          "menuBtnOk": true
+        },
+        "375x812": {
+          "overflow": false,
+          "scrollW": 375,
+          "innerW": 375,
+          "brokenImgs": [],
+          "totalImgs": 0,
+          "menuBtnOk": true
+        }
+      }
+    }
+  ],
+  "interactions": {
+    "workspaceTourSwitch": true,
+    "aiDemo": {
+      "approve": {
+        "step": "6",
+        "decision": "approved"
+      },
+      "reject": {
+        "step": "6",
+        "decision": "rejected"
+      }
+    },
+    "compareSlider": "80",
+    "faqAccordion": {
+      "open": true,
+      "closed": true
+    },
+    "earlyAccessForm": {
+      "roleSet": "AI / MCP Developer",
+      "noConsentMsg": "Please confirm the privacy consent checkbox so we may contact you regarding Motion Forge early access.",
+      "failMsg": "Submission failed due to a network or connection error. Your request was NOT sent—please retry or reach us directly: Message us on WhatsApp (+91 99258 11505) or email smtechie7@gmail.com.",
+      "nameKept": "QA Test User"
+    },
+    "lightbox": {
+      "opened": true,
+      "closedOnEsc": true
+    },
+    "reducedMotionBarAnim": "none"
+  },
+  "validation": {
+    "jsonLdCount": [
+      "SoftwareApplication",
+      "FAQPage"
+    ],
+    "manifestOk": true,
+    "sitemapHasMotionForge": true,
+    "missingMfLocalRefs": []
+  },
+  "errors": []
+}
