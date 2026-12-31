@@ -14,7 +14,7 @@
    * - Never invent unverified SHA-256 hashes or unapproved commercial commitments.
    * - `installer.filename`, `installer.reportedSize`, and `installer.sha256` are
    *   cryptographically verified directly against the live Google Drive binary
-   *   (`id=1t0_Of3kXxPeloq6dQo14UIvyRW2ajvfG`, 45,573,834 bytes, MZ PE executable).
+   *   (`id=123dc-XDjc4FaSWsCBO4LO8sY5T4CqodK`, 45,578,036 bytes, MZ PE executable).
    * - `proOffer.termsVerified` remains `false` until Founder confirms exact license
    *   duration, GST treatment, and formal refund policy.
    */
@@ -31,17 +31,17 @@
 
     installer: Object.freeze({
       filename: 'MotionForge Studio_0.1.0_x64-setup.exe',
-      reportedSize: '43.46 MB (45,573,834 bytes)',
+      reportedSize: '43.47 MB (45,578,036 bytes)',
       architecture: 'x86_64 Per-User NSIS (%LOCALAPPDATA%\\MotionForge Studio)',
       codeSigned: false,
       signingStatusText: 'Unsigned Preview — Windows SmartScreen confirmation expected',
-      sha256: '3c18f5e43ce03a5c404010eb817620949b3584beb83bc648021c62110e366665',
+      sha256: 'b37f5fc36306d2361102a2695fb78404f5a961a6e13e63006beedd01e0d495f8',
       sha256PendingText:
         'Pending publication — verify publisher source and run Get-FileHash locally after download',
       directDownloadUrl:
-        'https://drive.google.com/uc?export=download&id=1t0_Of3kXxPeloq6dQo14UIvyRW2ajvfG',
+        'https://drive.google.com/uc?export=download&id=123dc-XDjc4FaSWsCBO4LO8sY5T4CqodK',
       driveViewUrl:
-        'https://drive.google.com/file/d/1t0_Of3kXxPeloq6dQo14UIvyRW2ajvfG/view?usp=drive_link'
+        'https://drive.google.com/file/d/123dc-XDjc4FaSWsCBO4LO8sY5T4CqodK/view?usp=drive_link'
     }),
 
     freeEdition: Object.freeze({

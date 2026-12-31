@@ -13,9 +13,9 @@
    - Because final commercial terms (license duration, GST treatment, and formal refund policy) require Founder authorization before binding online commitments (Section 7.1), `proOffer.termsVerified` is cleanly isolated as `false` in `assets/js/motion-forge-config.js`, displaying **`Early Bird Inquiry`** alongside an honest commercial notice noting the assisted `₹1,000` promotional tier inquiry via official WhatsApp (`+91 99258 11505`).
 2. **Download-First Experience (`#download`):**
    - Placed at the top of `/products/motion-forge/pricing/` so visitors never scroll 24,000 px or fill out an Early Access waitlist to download the Free Starter or 30-Minute Pro Trial.
-   - Updated to the **fresh Founder-authorized Google Drive `.exe` installer** (`id=1t0_Of3kXxPeloq6dQo14UIvyRW2ajvfG`), verified live via HTTPS (`200 OK`, `MZ` PE header, `NotSigned` Authenticode status) with exact filename **`MotionForge Studio_0.1.0_x64-setup.exe`** and exact byte size **`43.46 MB (45,573,834 bytes)`**, completely removing the legacy mismatched `MotionForge_Setup.exe` label.
-   - **Cryptographically Verified SHA-256 Checksum:** Calculated directly from the exact `45,573,834`-byte binary hosted at `1t0_Of3kXxPeloq6dQo14UIvyRW2ajvfG`:
-     - `SHA-256`: `3c18f5e43ce03a5c404010eb817620949b3584beb83bc648021c62110e366665`
+   - Updated to the **fresh Founder-authorized Google Drive `.exe` installer** (`id=123dc-XDjc4FaSWsCBO4LO8sY5T4CqodK`), verified live via HTTPS (`200 OK`, `MZ` PE header, `NotSigned` Authenticode status) with exact filename **`MotionForge Studio_0.1.0_x64-setup.exe`** and exact byte size **`43.47 MB (45,578,036 bytes)`**, completely removing the legacy mismatched `MotionForge_Setup.exe` label.
+   - **Cryptographically Verified SHA-256 Checksum:** Calculated directly from the exact `45,578,036`-byte binary hosted at `123dc-XDjc4FaSWsCBO4LO8sY5T4CqodK`:
+     - `SHA-256`: `b37f5fc36306d2361102a2695fb78404f5a961a6e13e63006beedd01e0d495f8`
      - Provides one-click **`Copy SHA-256`** and **`Copy PowerShell Command`** (`Get-FileHash "$HOME\Downloads\MotionForge Studio_0.1.0_x64-setup.exe" -Algorithm SHA256`) buttons.
    - **Honest Security & SmartScreen Disclosure:** Clearly explains both Google Drive's `.exe` virus-scan confirmation step and Windows SmartScreen's unsigned preview prompt without exaggerating publisher signing status.
 3. **Free, 30-Minute Trial & Pro Editions (`#plans`):**

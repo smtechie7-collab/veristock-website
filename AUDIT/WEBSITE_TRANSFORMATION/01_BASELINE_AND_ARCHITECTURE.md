@@ -27,7 +27,7 @@ To transform Motion Forge from a 1,731-line documentation monolith into a fast, 
 
 To satisfy **Section 7.1** (*"Use one central commercial configuration source. Do not duplicate pricing literals across several files... If any mandatory commercial decision remains unverified, do not invent it. Use an honest pending state and report the exact blocker"*):
 
-- `window.MF_STUDIO_CONFIG` holds all version, binary filename (`MotionForge Studio_0.1.0_x64-setup.exe`), exact binary size (`43.46 MB (45,573,834 bytes)`), fresh Founder-provided Google Drive download URLs (`id=1t0_Of3kXxPeloq6dQo14UIvyRW2ajvfG`), signing flag (`false`), cryptographically verified SHA-256 digest (`3c18f5e43ce03a5c404010eb817620949b3584beb83bc648021c62110e366665` — calculated directly from the live `45,573,834`-byte PE binary), and commercial Pro offer inquiry metadata (`+91 99258 11505`).
+- `window.MF_STUDIO_CONFIG` holds all version, binary filename (`MotionForge Studio_0.1.0_x64-setup.exe`), exact binary size (`43.47 MB (45,578,036 bytes)`), fresh Founder-provided Google Drive download URLs (`id=123dc-XDjc4FaSWsCBO4LO8sY5T4CqodK`), signing flag (`false`), cryptographically verified SHA-256 digest (`b37f5fc36306d2361102a2695fb78404f5a961a6e13e63006beedd01e0d495f8` — calculated directly from the live `45,578,036`-byte PE binary), and commercial Pro offer inquiry metadata (`+91 99258 11505`).
 - All three HTML pages bind commercial labels, filenames, sizes, download hrefs, and WhatsApp offer inquiry URLs from `MF_STUDIO_CONFIG` (with truthful static HTML defaults for non-JS crawlers so zero `TBA` vs `₹1,000` contradiction ever appears even with JS disabled).
 
 ---
